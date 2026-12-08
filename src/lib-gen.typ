@@ -1,4 +1,4 @@
-// Generated based on Tabler Icons v3.44.0
+// Generated based on Tabler Icons v3.56.0
 
 #import "lib-impl.typ": tabler-icon
 
@@ -34,8 +34,10 @@
   "adjustments-dollar":"\u{f800}",
   "adjustments-down":"\u{f801}",
   "adjustments-exclamation":"\u{f802}",
+  "adjustments-flame":"\u{102f6}",
   "adjustments-heart":"\u{f803}",
   "adjustments-horizontal":"\u{ec38}",
+  "adjustments-key":"\u{102f5}",
   "adjustments-minus":"\u{f804}",
   "adjustments-off":"\u{f0a8}",
   "adjustments-pause":"\u{f805}",
@@ -58,6 +60,8 @@
   "air-conditioning":"\u{f3a2}",
   "air-conditioning-disabled":"\u{f542}",
   "air-traffic-control":"\u{fb01}",
+  "airpods-l":"\u{102a0}",
+  "airpods-r":"\u{1029f}",
   "alarm":"\u{ea04}",
   "alarm-average":"\u{fc9e}",
   "alarm-minus":"\u{f630}",
@@ -99,17 +103,24 @@
   "align-box-top-left":"\u{f53a}",
   "align-box-top-right":"\u{f53b}",
   "align-center":"\u{ea07}",
-  "align-justified":"\u{ea08}",
+  "align-center-justified":"\u{103f8}",
   "align-left":"\u{ea09}",
   "align-left-2":"\u{ff00}",
+  "align-left-justified":"\u{ea08}",
   "align-right":"\u{ea0a}",
-  "align-right-2":"\u{feff}",
+  "align-right-2":"\u{1028e}",
+  "align-right-justified":"\u{103f7}",
   "alpha":"\u{f543}",
   "alphabet-arabic":"\u{ff2f}",
   "alphabet-bangla":"\u{ff2e}",
+  "alphabet-chinese":"\u{102c5}",
   "alphabet-cyrillic":"\u{f1df}",
+  "alphabet-devanagari":"\u{102c4}",
+  "alphabet-ethiopic":"\u{102c3}",
+  "alphabet-georgian":"\u{102c2}",
   "alphabet-greek":"\u{f1e0}",
   "alphabet-hebrew":"\u{ff2d}",
+  "alphabet-japanese":"\u{102c1}",
   "alphabet-korean":"\u{ff2c}",
   "alphabet-latin":"\u{f1e1}",
   "alphabet-polish":"\u{101b1}",
@@ -140,12 +151,17 @@
   "api-book":"\u{1020b}",
   "api-off":"\u{f0f8}",
   "app-window":"\u{efe6}",
+  "app-window-bottom":"\u{10278}",
+  "app-window-bottom-left":"\u{1027a}",
+  "app-window-bottom-right":"\u{10279}",
+  "app-window-center":"\u{10277}",
   "apple":"\u{ef21}",
   "apps":"\u{ebb6}",
   "apps-off":"\u{f0ac}",
   "archery-arrow":"\u{fc55}",
   "archive":"\u{ea0b}",
   "archive-off":"\u{f0ad}",
+  "archive-restore":"\u{102d8}",
   "armchair":"\u{ef9e}",
   "armchair-2":"\u{efe7}",
   "armchair-2-off":"\u{f3bd}",
@@ -213,6 +229,7 @@
   "arrow-elbow-left":"\u{f9ed}",
   "arrow-elbow-right":"\u{f9ee}",
   "arrow-fork":"\u{f04a}",
+  "arrow-fork-triple":"\u{10276}",
   "arrow-forward":"\u{ea17}",
   "arrow-forward-up":"\u{eb78}",
   "arrow-forward-up-double":"\u{f9ef}",
@@ -239,9 +256,13 @@
   "arrow-merge-left":"\u{f23c}",
   "arrow-merge-right":"\u{f23d}",
   "arrow-move-down":"\u{f2ba}",
+  "arrow-move-down-x":"\u{102f4}",
   "arrow-move-left":"\u{f2bb}",
+  "arrow-move-left-x":"\u{102f3}",
   "arrow-move-right":"\u{f2bc}",
+  "arrow-move-right-x":"\u{102f2}",
   "arrow-move-up":"\u{f2bd}",
+  "arrow-move-up-x":"\u{102f1}",
   "arrow-narrow-down":"\u{ea1a}",
   "arrow-narrow-down-dashed":"\u{10068}",
   "arrow-narrow-left":"\u{ea1b}",
@@ -432,7 +453,9 @@
   "basket-dollar":"\u{fb49}",
   "basket-down":"\u{fb4a}",
   "basket-exclamation":"\u{fb4b}",
+  "basket-flame":"\u{103f6}",
   "basket-heart":"\u{fb4c}",
+  "basket-key":"\u{103f5}",
   "basket-minus":"\u{fb4d}",
   "basket-off":"\u{f0b6}",
   "basket-pause":"\u{fb4e}",
@@ -441,6 +464,7 @@
   "basket-question":"\u{fb51}",
   "basket-search":"\u{fb52}",
   "basket-share":"\u{fb53}",
+  "basket-spark":"\u{103f4}",
   "basket-star":"\u{fb54}",
   "basket-up":"\u{fb55}",
   "basket-x":"\u{fb56}",
@@ -470,10 +494,12 @@
   "battery-vertical-exclamation":"\u{ff15}",
   "battery-vertical-off":"\u{ff14}",
   "beach":"\u{ef3d}",
+  "beach-bag":"\u{102d7}",
   "beach-off":"\u{f0b7}",
   "bed":"\u{eb5c}",
   "bed-flat":"\u{fca1}",
   "bed-off":"\u{f100}",
+  "bed-pin":"\u{1040a}",
   "beer":"\u{efa1}",
   "beer-off":"\u{f101}",
   "bell":"\u{ea35}",
@@ -485,7 +511,9 @@
   "bell-dollar":"\u{f817}",
   "bell-down":"\u{f818}",
   "bell-exclamation":"\u{f819}",
+  "bell-flame":"\u{103f3}",
   "bell-heart":"\u{f81a}",
+  "bell-key":"\u{103f2}",
   "bell-minus":"\u{ede2}",
   "bell-off":"\u{ece9}",
   "bell-pause":"\u{f81b}",
@@ -497,6 +525,7 @@
   "bell-school":"\u{f05e}",
   "bell-search":"\u{f81e}",
   "bell-share":"\u{f81f}",
+  "bell-spark":"\u{103f1}",
   "bell-star":"\u{f820}",
   "bell-up":"\u{f821}",
   "bell-x":"\u{ede5}",
@@ -505,6 +534,7 @@
   "bible":"\u{efc4}",
   "bike":"\u{ea36}",
   "bike-off":"\u{f0b8}",
+  "bike-pin":"\u{10409}",
   "binary":"\u{ee08}",
   "binary-off":"\u{f3c5}",
   "binary-tree":"\u{f5d4}",
@@ -521,6 +551,7 @@
   "blender":"\u{fca2}",
   "blind":"\u{101af}",
   "blob":"\u{feaf}",
+  "blob-dashed":"\u{102c0}",
   "blockquote":"\u{ee09}",
   "blocks":"\u{100b2}",
   "bluetooth":"\u{ea37}",
@@ -542,16 +573,33 @@
   "bong-off":"\u{f3c7}",
   "book":"\u{ea39}",
   "book-2":"\u{efc5}",
+  "book-clone":"\u{102d6}",
   "book-download":"\u{f070}",
   "book-off":"\u{f0bc}",
   "book-upload":"\u{f071}",
   "bookmark":"\u{ea3a}",
   "bookmark-ai":"\u{fc8a}",
+  "bookmark-bolt":"\u{103f0}",
+  "bookmark-cancel":"\u{103ef}",
+  "bookmark-check":"\u{103ee}",
+  "bookmark-code":"\u{103ed}",
+  "bookmark-cog":"\u{103ec}",
+  "bookmark-dollar":"\u{103eb}",
+  "bookmark-down":"\u{103ea}",
   "bookmark-edit":"\u{fa5e}",
+  "bookmark-exclamation":"\u{103e9}",
+  "bookmark-heart":"\u{103e8}",
   "bookmark-minus":"\u{fa5f}",
   "bookmark-off":"\u{eced}",
+  "bookmark-pause":"\u{103e7}",
+  "bookmark-pin":"\u{103e6}",
   "bookmark-plus":"\u{fa60}",
   "bookmark-question":"\u{fa61}",
+  "bookmark-search":"\u{103e5}",
+  "bookmark-share":"\u{103e4}",
+  "bookmark-star":"\u{103e3}",
+  "bookmark-up":"\u{103e2}",
+  "bookmark-x":"\u{103e1}",
   "bookmarks":"\u{ed08}",
   "bookmarks-off":"\u{f0bd}",
   "books":"\u{eff2}",
@@ -618,6 +666,7 @@
   "box-off":"\u{f102}",
   "box-padding":"\u{ee18}",
   "braces":"\u{ebcc}",
+  "braces-if":"\u{1056b}",
   "braces-off":"\u{f0bf}",
   "brackets":"\u{ebcd}",
   "brackets-angle":"\u{fcb2}",
@@ -628,10 +677,12 @@
   "brackets-off":"\u{f0c0}",
   "braille":"\u{f545}",
   "brain":"\u{f59f}",
+  "brain-ai":"\u{1041a}",
+  "brain-circuit":"\u{10419}",
   "brand-4chan":"\u{f494}",
   "brand-abstract":"\u{f495}",
   "brand-adobe":"\u{f0dc}",
-  "brand-adobe-after-effect":"\u{ff2a}",
+  "brand-adobe-after-effects":"\u{ff2a}",
   "brand-adobe-illustrator":"\u{ff29}",
   "brand-adobe-indesign":"\u{ff28}",
   "brand-adobe-photoshop":"\u{ff27}",
@@ -651,6 +702,7 @@
   "brand-android":"\u{ec16}",
   "brand-angular":"\u{ef6b}",
   "brand-ansible":"\u{fa70}",
+  "brand-anthropic":"\u{1056a}",
   "brand-ao3":"\u{f5e8}",
   "brand-appgallery":"\u{f231}",
   "brand-apple":"\u{ec17}",
@@ -695,10 +747,12 @@
   "brand-chrome":"\u{ec18}",
   "brand-cinema-4d":"\u{fa71}",
   "brand-citymapper":"\u{f5fc}",
+  "brand-claude":"\u{10569}",
   "brand-cloudflare":"\u{fa4e}",
   "brand-codecov":"\u{f329}",
   "brand-codepen":"\u{ec6f}",
   "brand-codesandbox":"\u{ed6a}",
+  "brand-cohere":"\u{10568}",
   "brand-cohost":"\u{f5d5}",
   "brand-coinbase":"\u{f209}",
   "brand-comedy-central":"\u{f217}",
@@ -718,6 +772,7 @@
   "brand-days-counter":"\u{f4d2}",
   "brand-dcos":"\u{f32a}",
   "brand-debian":"\u{ef57}",
+  "brand-deepseek":"\u{10567}",
   "brand-deezer":"\u{f78b}",
   "brand-deliveroo":"\u{f4d3}",
   "brand-deno":"\u{f24f}",
@@ -773,6 +828,7 @@
   "brand-google-big-query":"\u{f612}",
   "brand-google-drive":"\u{ec1e}",
   "brand-google-fit":"\u{f297}",
+  "brand-google-gemini":"\u{10566}",
   "brand-google-home":"\u{f601}",
   "brand-google-maps":"\u{fa4f}",
   "brand-google-one":"\u{f232}",
@@ -783,6 +839,7 @@
   "brand-graphql":"\u{f32c}",
   "brand-gravatar":"\u{edcc}",
   "brand-grindr":"\u{f20d}",
+  "brand-grok":"\u{10565}",
   "brand-guardian":"\u{f4fb}",
   "brand-gumroad":"\u{f5d6}",
   "brand-hackerrank":"\u{ff23}",
@@ -791,6 +848,7 @@
   "brand-hexo":"\u{fa50}",
   "brand-hipchat":"\u{edcd}",
   "brand-html5":"\u{ed6c}",
+  "brand-hugging-face":"\u{10564}",
   "brand-inertia":"\u{f34a}",
   "brand-infakt":"\u{1020a}",
   "brand-instagram":"\u{ec20}",
@@ -799,7 +857,7 @@
   "brand-javascript":"\u{ef0c}",
   "brand-jira":"\u{10231}",
   "brand-juejin":"\u{f7b0}",
-  "brand-kako-talk":"\u{fd2d}",
+  "brand-kakao-talk":"\u{fd2d}",
   "brand-kbin":"\u{fad0}",
   "brand-kick":"\u{fa23}",
   "brand-kickstarter":"\u{edce}",
@@ -826,8 +884,10 @@
   "brand-messenger":"\u{ec71}",
   "brand-meta":"\u{efb0}",
   "brand-metabrainz":"\u{ff12}",
+  "brand-midjourney":"\u{10563}",
   "brand-minecraft":"\u{faef}",
   "brand-miniprogram":"\u{f602}",
+  "brand-misskey":"\u{102d5}",
   "brand-mixpanel":"\u{f397}",
   "brand-monday":"\u{f219}",
   "brand-mongodb":"\u{f613}",
@@ -878,6 +938,7 @@
   "brand-pushover":"\u{f20e}",
   "brand-python":"\u{ed01}",
   "brand-qq":"\u{f606}",
+  "brand-qwen":"\u{10562}",
   "brand-radix-ui":"\u{f790}",
   "brand-react":"\u{f34c}",
   "brand-react-native":"\u{ef73}",
@@ -895,6 +956,7 @@
   "brand-sharik":"\u{f4dc}",
   "brand-shazam":"\u{edd6}",
   "brand-shopee":"\u{f252}",
+  "brand-signal":"\u{10275}",
   "brand-sketch":"\u{ec24}",
   "brand-skype":"\u{ed02}",
   "brand-slack":"\u{ec72}",
@@ -907,6 +969,7 @@
   "brand-spacehey":"\u{f4fc}",
   "brand-speedtest":"\u{fa77}",
   "brand-spotify":"\u{ed03}",
+  "brand-stability-ai":"\u{10561}",
   "brand-stackoverflow":"\u{ef58}",
   "brand-stackshare":"\u{f607}",
   "brand-steam":"\u{ed6f}",
@@ -960,6 +1023,7 @@
   "brand-valorant":"\u{f39f}",
   "brand-vechain":"\u{10242}",
   "brand-vercel":"\u{ef24}",
+  "brand-viber":"\u{102d4}",
   "brand-vimeo":"\u{ed06}",
   "brand-vinted":"\u{f20f}",
   "brand-visa":"\u{f380}",
@@ -1008,6 +1072,7 @@
   "briefcase":"\u{ea46}",
   "briefcase-2":"\u{fb03}",
   "briefcase-off":"\u{f3cc}",
+  "briefcase-pin":"\u{10408}",
   "brightness":"\u{eb7f}",
   "brightness-2":"\u{ee19}",
   "brightness-auto":"\u{fd99}",
@@ -1043,36 +1108,54 @@
   "building-airport":"\u{ffa9}",
   "building-arch":"\u{ea49}",
   "building-bank":"\u{ebe2}",
+  "building-bolt":"\u{103e0}",
   "building-bridge":"\u{ea4b}",
   "building-bridge-2":"\u{ea4a}",
   "building-broadcast-tower":"\u{f4be}",
   "building-burj-al-arab":"\u{ff50}",
+  "building-cancel":"\u{103df}",
   "building-carousel":"\u{ed87}",
   "building-castle":"\u{ed88}",
+  "building-check":"\u{103de}",
   "building-church":"\u{ea4c}",
   "building-circus":"\u{f4bf}",
+  "building-code":"\u{103dd}",
   "building-cog":"\u{10062}",
   "building-community":"\u{ebf6}",
   "building-cottage":"\u{ee1b}",
+  "building-dollar":"\u{103dc}",
+  "building-down":"\u{103db}",
   "building-eiffel-tower":"\u{10251}",
   "building-estate":"\u{f5a5}",
+  "building-exclamation":"\u{103da}",
   "building-factory":"\u{ee1c}",
   "building-factory-2":"\u{f082}",
   "building-fortress":"\u{ed89}",
+  "building-heart":"\u{103d9}",
   "building-hospital":"\u{ea4d}",
+  "building-hospital-pin":"\u{10407}",
   "building-lighthouse":"\u{ed8a}",
   "building-minus":"\u{10061}",
   "building-monument":"\u{ed26}",
   "building-mosque":"\u{fa57}",
   "building-off":"\u{fefd}",
+  "building-pause":"\u{103d8}",
   "building-pavilion":"\u{ebf7}",
+  "building-pin":"\u{103d7}",
   "building-plus":"\u{10060}",
+  "building-question":"\u{103d6}",
+  "building-search":"\u{103d5}",
+  "building-share":"\u{103d4}",
   "building-skyscraper":"\u{ec39}",
   "building-stadium":"\u{f641}",
+  "building-star":"\u{103d3}",
   "building-store":"\u{ea4e}",
+  "building-store-pin":"\u{10406}",
   "building-tunnel":"\u{f5a6}",
+  "building-up":"\u{103d2}",
   "building-warehouse":"\u{ebe3}",
   "building-wind-turbine":"\u{f4c0}",
+  "building-x":"\u{103d1}",
   "buildings":"\u{ff40}",
   "bulb":"\u{ea51}",
   "bulb-off":"\u{ea50}",
@@ -1080,6 +1163,7 @@
   "burger":"\u{fcb4}",
   "bus":"\u{ebe4}",
   "bus-off":"\u{f3ce}",
+  "bus-pin":"\u{10405}",
   "bus-stop":"\u{f2d4}",
   "businessplan":"\u{ee1e}",
   "butterfly":"\u{efd9}",
@@ -1103,7 +1187,9 @@
   "calendar-due":"\u{f621}",
   "calendar-event":"\u{ea52}",
   "calendar-exclamation":"\u{f829}",
+  "calendar-flame":"\u{103d0}",
   "calendar-heart":"\u{f82a}",
+  "calendar-key":"\u{103cf}",
   "calendar-minus":"\u{ebb9}",
   "calendar-month":"\u{fd2f}",
   "calendar-off":"\u{ee1f}",
@@ -1116,6 +1202,7 @@
   "calendar-search":"\u{f82e}",
   "calendar-share":"\u{f82f}",
   "calendar-smile":"\u{fd1e}",
+  "calendar-spark":"\u{103ce}",
   "calendar-star":"\u{f830}",
   "calendar-stats":"\u{ee20}",
   "calendar-time":"\u{ee21}",
@@ -1134,7 +1221,9 @@
   "camera-dollar":"\u{f838}",
   "camera-down":"\u{f839}",
   "camera-exclamation":"\u{f83a}",
+  "camera-flame":"\u{102f0}",
   "camera-heart":"\u{f83b}",
+  "camera-key":"\u{102ef}",
   "camera-minus":"\u{ec3a}",
   "camera-moon":"\u{ffa6}",
   "camera-off":"\u{ecee}",
@@ -1180,6 +1269,7 @@
   "car-lifter":"\u{1024f}",
   "car-off":"\u{f0c7}",
   "car-off-road":"\u{10230}",
+  "car-pin":"\u{10404}",
   "car-suspension":"\u{1022f}",
   "car-suv":"\u{fc8b}",
   "car-turbine":"\u{f4fd}",
@@ -1200,21 +1290,54 @@
   "carrot-off":"\u{f3d0}",
   "cash":"\u{ea55}",
   "cash-banknote":"\u{ee25}",
+  "cash-banknote-bolt":"\u{103cd}",
+  "cash-banknote-cancel":"\u{103cc}",
+  "cash-banknote-check":"\u{103cb}",
+  "cash-banknote-code":"\u{103ca}",
+  "cash-banknote-cog":"\u{103c9}",
+  "cash-banknote-dollar":"\u{103c8}",
+  "cash-banknote-down":"\u{103c7}",
   "cash-banknote-edit":"\u{10149}",
+  "cash-banknote-exclamation":"\u{103c6}",
   "cash-banknote-heart":"\u{10148}",
   "cash-banknote-minus":"\u{10147}",
   "cash-banknote-move":"\u{10145}",
   "cash-banknote-move-back":"\u{10146}",
   "cash-banknote-off":"\u{ee24}",
+  "cash-banknote-pause":"\u{103c5}",
+  "cash-banknote-pin":"\u{103c4}",
   "cash-banknote-plus":"\u{10144}",
+  "cash-banknote-question":"\u{103c3}",
+  "cash-banknote-search":"\u{103c2}",
+  "cash-banknote-share":"\u{103c1}",
+  "cash-banknote-star":"\u{103c0}",
+  "cash-banknote-up":"\u{103bf}",
+  "cash-banknote-x":"\u{103be}",
+  "cash-bolt":"\u{103bd}",
+  "cash-cancel":"\u{103bc}",
+  "cash-check":"\u{103bb}",
+  "cash-code":"\u{103ba}",
+  "cash-cog":"\u{103b9}",
+  "cash-coin":"\u{1029e}",
+  "cash-dollar":"\u{103b8}",
+  "cash-down":"\u{103b7}",
   "cash-edit":"\u{10143}",
+  "cash-exclamation":"\u{103b6}",
   "cash-heart":"\u{10142}",
   "cash-minus":"\u{10141}",
   "cash-move":"\u{1013f}",
   "cash-move-back":"\u{10140}",
   "cash-off":"\u{f105}",
+  "cash-pause":"\u{103b5}",
+  "cash-pin":"\u{103b4}",
   "cash-plus":"\u{1013e}",
+  "cash-question":"\u{103b3}",
   "cash-register":"\u{fee6}",
+  "cash-search":"\u{103b2}",
+  "cash-share":"\u{103b1}",
+  "cash-star":"\u{103b0}",
+  "cash-up":"\u{103af}",
+  "cash-x":"\u{103ae}",
   "cast":"\u{ea56}",
   "cast-off":"\u{f0c9}",
   "cat":"\u{f65b}",
@@ -1263,6 +1386,7 @@
   "chart-dots-2":"\u{f097}",
   "chart-dots-3":"\u{f098}",
   "chart-funnel":"\u{fef5}",
+  "chart-gantt":"\u{10418}",
   "chart-grid-dots":"\u{f4c2}",
   "chart-histogram":"\u{f65c}",
   "chart-infographic":"\u{ee30}",
@@ -1416,6 +1540,7 @@
   "circle-half":"\u{ee3f}",
   "circle-half-2":"\u{eff3}",
   "circle-half-vertical":"\u{ee3e}",
+  "circle-heart":"\u{102bf}",
   "circle-key":"\u{f633}",
   "circle-letter-a":"\u{f441}",
   "circle-letter-b":"\u{f442}",
@@ -1460,16 +1585,20 @@
   "circle-open-arrow-left":"\u{10208}",
   "circle-open-arrow-right":"\u{10207}",
   "circle-open-arrow-up":"\u{10206}",
+  "circle-pause":"\u{102be}",
   "circle-percentage":"\u{fd7b}",
+  "circle-play":"\u{102bd}",
   "circle-plus":"\u{ea69}",
   "circle-plus-2":"\u{fc8d}",
   "circle-plus-minus":"\u{10205}",
   "circle-rectangle":"\u{f010}",
   "circle-rectangle-off":"\u{f0cd}",
   "circle-square":"\u{ece4}",
+  "circle-stop":"\u{102bc}",
   "circle-triangle":"\u{f011}",
   "circle-x":"\u{ea6a}",
   "circles":"\u{ece5}",
+  "circles-dots":"\u{10560}",
   "circles-relation":"\u{f4c3}",
   "circuit-ammeter":"\u{f271}",
   "circuit-battery":"\u{f272}",
@@ -1487,6 +1616,7 @@
   "circuit-motor":"\u{f27e}",
   "circuit-pushbutton":"\u{f27f}",
   "circuit-resistor":"\u{f280}",
+  "circuit-resistor-iec":"\u{1055f}",
   "circuit-switch-closed":"\u{f281}",
   "circuit-switch-open":"\u{f282}",
   "circuit-voltmeter":"\u{f283}",
@@ -1523,6 +1653,7 @@
   "clock-down":"\u{f7c3}",
   "clock-edit":"\u{f547}",
   "clock-exclamation":"\u{f847}",
+  "clock-flame":"\u{103ad}",
   "clock-heart":"\u{f7c4}",
   "clock-hour-1":"\u{f313}",
   "clock-hour-10":"\u{f314}",
@@ -1536,6 +1667,7 @@
   "clock-hour-7":"\u{f31c}",
   "clock-hour-8":"\u{f31d}",
   "clock-hour-9":"\u{f31e}",
+  "clock-key":"\u{103ac}",
   "clock-minus":"\u{f848}",
   "clock-off":"\u{f0cf}",
   "clock-pause":"\u{f548}",
@@ -1547,6 +1679,7 @@
   "clock-search":"\u{f7c7}",
   "clock-share":"\u{f84a}",
   "clock-shield":"\u{f7c8}",
+  "clock-spark":"\u{103ab}",
   "clock-star":"\u{f7c9}",
   "clock-stop":"\u{f54b}",
   "clock-up":"\u{f7ca}",
@@ -1566,8 +1699,10 @@
   "cloud-down":"\u{f851}",
   "cloud-download":"\u{ea71}",
   "cloud-exclamation":"\u{f852}",
+  "cloud-flame":"\u{103aa}",
   "cloud-fog":"\u{ecd9}",
   "cloud-heart":"\u{f853}",
+  "cloud-key":"\u{103a9}",
   "cloud-lock":"\u{efdb}",
   "cloud-lock-open":"\u{efda}",
   "cloud-minus":"\u{f854}",
@@ -1581,6 +1716,7 @@
   "cloud-search":"\u{f859}",
   "cloud-share":"\u{f85a}",
   "cloud-snow":"\u{ea73}",
+  "cloud-spark":"\u{103a8}",
   "cloud-star":"\u{f85b}",
   "cloud-storm":"\u{ea74}",
   "cloud-up":"\u{f85c}",
@@ -1604,6 +1740,7 @@
   "codeblock":"\u{101f4}",
   "coffee":"\u{ef0e}",
   "coffee-off":"\u{f106}",
+  "coffee-pin":"\u{10403}",
   "coffin":"\u{f579}",
   "coin":"\u{eb82}",
   "coin-bitcoin":"\u{f2be}",
@@ -1628,7 +1765,9 @@
   "columns-1":"\u{f6d4}",
   "columns-2":"\u{f6d5}",
   "columns-3":"\u{f6d6}",
+  "columns-balanced":"\u{10417}",
   "columns-off":"\u{f0d4}",
+  "columns-unbalanced":"\u{10416}",
   "comet":"\u{ec76}",
   "command":"\u{ea78}",
   "command-off":"\u{f3d7}",
@@ -1782,7 +1921,7 @@
   "currency-renminbi":"\u{ee64}",
   "currency-ripple":"\u{ee65}",
   "currency-riyal":"\u{ee66}",
-  "currency-rubel":"\u{ee67}",
+  "currency-ruble":"\u{ee67}",
   "currency-rufiyaa":"\u{f37a}",
   "currency-rupee":"\u{ebad}",
   "currency-rupee-nepalese":"\u{f37b}",
@@ -1811,8 +1950,13 @@
   "dashboard":"\u{ea87}",
   "dashboard-off":"\u{f3e1}",
   "database":"\u{ea88}",
+  "database-bolt":"\u{103a7}",
+  "database-cancel":"\u{103a6}",
+  "database-check":"\u{103a5}",
+  "database-code":"\u{103a4}",
   "database-cog":"\u{fa10}",
   "database-dollar":"\u{fa11}",
+  "database-down":"\u{103a3}",
   "database-edit":"\u{fa12}",
   "database-exclamation":"\u{fa13}",
   "database-export":"\u{ee6e}",
@@ -1821,13 +1965,18 @@
   "database-leak":"\u{fa15}",
   "database-minus":"\u{fa16}",
   "database-off":"\u{ee70}",
+  "database-pause":"\u{103a2}",
+  "database-pin":"\u{103a1}",
   "database-plus":"\u{fa17}",
+  "database-question":"\u{103a0}",
   "database-search":"\u{fa18}",
   "database-share":"\u{fa19}",
   "database-smile":"\u{fd9b}",
   "database-star":"\u{fa1a}",
+  "database-up":"\u{1039f}",
   "database-x":"\u{fa1b}",
   "deaf":"\u{101ac}",
+  "decagram":"\u{102d3}",
   "decimal":"\u{fa26}",
   "deer":"\u{f4c5}",
   "delta":"\u{f53c}",
@@ -1861,7 +2010,9 @@
   "device-desktop-dollar":"\u{f863}",
   "device-desktop-down":"\u{f864}",
   "device-desktop-exclamation":"\u{f865}",
+  "device-desktop-flame":"\u{1039e}",
   "device-desktop-heart":"\u{f866}",
+  "device-desktop-key":"\u{1039d}",
   "device-desktop-minus":"\u{f867}",
   "device-desktop-off":"\u{ee78}",
   "device-desktop-pause":"\u{f868}",
@@ -1870,6 +2021,7 @@
   "device-desktop-question":"\u{f86b}",
   "device-desktop-search":"\u{f86c}",
   "device-desktop-share":"\u{f86d}",
+  "device-desktop-spark":"\u{1039c}",
   "device-desktop-star":"\u{f86e}",
   "device-desktop-up":"\u{f86f}",
   "device-desktop-x":"\u{f870}",
@@ -1887,7 +2039,9 @@
   "device-imac-dollar":"\u{f876}",
   "device-imac-down":"\u{f877}",
   "device-imac-exclamation":"\u{f878}",
+  "device-imac-flame":"\u{1039b}",
   "device-imac-heart":"\u{f879}",
+  "device-imac-key":"\u{1039a}",
   "device-imac-minus":"\u{f87a}",
   "device-imac-off":"\u{f87b}",
   "device-imac-pause":"\u{f87c}",
@@ -1896,6 +2050,7 @@
   "device-imac-question":"\u{f87f}",
   "device-imac-search":"\u{f880}",
   "device-imac-share":"\u{f881}",
+  "device-imac-spark":"\u{10399}",
   "device-imac-star":"\u{f882}",
   "device-imac-up":"\u{f883}",
   "device-imac-x":"\u{f884}",
@@ -1908,6 +2063,7 @@
   "device-ipad-dollar":"\u{f88a}",
   "device-ipad-down":"\u{f88b}",
   "device-ipad-exclamation":"\u{f88c}",
+  "device-ipad-flame":"\u{10398}",
   "device-ipad-heart":"\u{f88d}",
   "device-ipad-horizontal":"\u{f647}",
   "device-ipad-horizontal-bolt":"\u{f88e}",
@@ -1918,7 +2074,9 @@
   "device-ipad-horizontal-dollar":"\u{f893}",
   "device-ipad-horizontal-down":"\u{f894}",
   "device-ipad-horizontal-exclamation":"\u{f895}",
+  "device-ipad-horizontal-flame":"\u{10397}",
   "device-ipad-horizontal-heart":"\u{f896}",
+  "device-ipad-horizontal-key":"\u{10396}",
   "device-ipad-horizontal-minus":"\u{f897}",
   "device-ipad-horizontal-off":"\u{f898}",
   "device-ipad-horizontal-pause":"\u{f899}",
@@ -1927,9 +2085,11 @@
   "device-ipad-horizontal-question":"\u{f89c}",
   "device-ipad-horizontal-search":"\u{f89d}",
   "device-ipad-horizontal-share":"\u{f89e}",
+  "device-ipad-horizontal-spark":"\u{10395}",
   "device-ipad-horizontal-star":"\u{f89f}",
   "device-ipad-horizontal-up":"\u{f8a0}",
   "device-ipad-horizontal-x":"\u{f8a1}",
+  "device-ipad-key":"\u{10394}",
   "device-ipad-minus":"\u{f8a2}",
   "device-ipad-off":"\u{f8a3}",
   "device-ipad-pause":"\u{f8a4}",
@@ -1938,6 +2098,7 @@
   "device-ipad-question":"\u{f8a7}",
   "device-ipad-search":"\u{f8a8}",
   "device-ipad-share":"\u{f8a9}",
+  "device-ipad-spark":"\u{10393}",
   "device-ipad-star":"\u{f8aa}",
   "device-ipad-up":"\u{f8ab}",
   "device-ipad-x":"\u{f8ac}",
@@ -1954,7 +2115,9 @@
   "device-mobile-dollar":"\u{f8b2}",
   "device-mobile-down":"\u{f8b3}",
   "device-mobile-exclamation":"\u{f8b4}",
+  "device-mobile-flame":"\u{10392}",
   "device-mobile-heart":"\u{f8b5}",
+  "device-mobile-key":"\u{10391}",
   "device-mobile-message":"\u{ee79}",
   "device-mobile-minus":"\u{f8b6}",
   "device-mobile-off":"\u{f062}",
@@ -1965,6 +2128,7 @@
   "device-mobile-rotated":"\u{ecdb}",
   "device-mobile-search":"\u{f8bb}",
   "device-mobile-share":"\u{f8bc}",
+  "device-mobile-spark":"\u{10390}",
   "device-mobile-star":"\u{f8bd}",
   "device-mobile-up":"\u{f8be}",
   "device-mobile-vibration":"\u{eb86}",
@@ -1990,7 +2154,9 @@
   "device-tablet-dollar":"\u{f8c5}",
   "device-tablet-down":"\u{f8c6}",
   "device-tablet-exclamation":"\u{f8c7}",
+  "device-tablet-flame":"\u{1038f}",
   "device-tablet-heart":"\u{f8c8}",
+  "device-tablet-key":"\u{1038e}",
   "device-tablet-minus":"\u{f8c9}",
   "device-tablet-off":"\u{f063}",
   "device-tablet-pause":"\u{f8ca}",
@@ -1999,6 +2165,7 @@
   "device-tablet-question":"\u{f8cd}",
   "device-tablet-search":"\u{f8ce}",
   "device-tablet-share":"\u{f8cf}",
+  "device-tablet-spark":"\u{1038d}",
   "device-tablet-star":"\u{f8d0}",
   "device-tablet-up":"\u{f8d1}",
   "device-tablet-x":"\u{f8d2}",
@@ -2008,6 +2175,7 @@
   "device-unknown":"\u{fef4}",
   "device-usb":"\u{fc59}",
   "device-vision-pro":"\u{fae7}",
+  "device-vision-pro-wifi":"\u{10274}",
   "device-watch":"\u{ebf9}",
   "device-watch-bolt":"\u{f8d3}",
   "device-watch-cancel":"\u{f8d4}",
@@ -2017,7 +2185,9 @@
   "device-watch-dollar":"\u{f8d8}",
   "device-watch-down":"\u{f8d9}",
   "device-watch-exclamation":"\u{f8da}",
+  "device-watch-flame":"\u{1038c}",
   "device-watch-heart":"\u{f8db}",
+  "device-watch-key":"\u{1038b}",
   "device-watch-minus":"\u{f8dc}",
   "device-watch-off":"\u{f065}",
   "device-watch-pause":"\u{f8dd}",
@@ -2026,11 +2196,13 @@
   "device-watch-question":"\u{f8e0}",
   "device-watch-search":"\u{f8e1}",
   "device-watch-share":"\u{f8e2}",
+  "device-watch-spark":"\u{1038a}",
   "device-watch-star":"\u{f8e3}",
   "device-watch-stats":"\u{ef7d}",
   "device-watch-stats-2":"\u{ef7c}",
   "device-watch-up":"\u{f8e4}",
   "device-watch-x":"\u{f8e5}",
+  "device-workstation":"\u{10273}",
   "devices":"\u{eb87}",
   "devices-2":"\u{ed29}",
   "devices-bolt":"\u{f8e6}",
@@ -2041,7 +2213,9 @@
   "devices-dollar":"\u{f8eb}",
   "devices-down":"\u{f8ec}",
   "devices-exclamation":"\u{f8ed}",
+  "devices-flame":"\u{10389}",
   "devices-heart":"\u{f8ee}",
+  "devices-key":"\u{10388}",
   "devices-minus":"\u{f8ef}",
   "devices-off":"\u{f3e4}",
   "devices-pause":"\u{f8f0}",
@@ -2052,6 +2226,7 @@
   "devices-question":"\u{f8f3}",
   "devices-search":"\u{f8f4}",
   "devices-share":"\u{f8f5}",
+  "devices-spark":"\u{10387}",
   "devices-star":"\u{f8f6}",
   "devices-up":"\u{f8f7}",
   "devices-x":"\u{f8f8}",
@@ -2108,6 +2283,8 @@
   "download-off":"\u{f11c}",
   "drag-drop":"\u{eb89}",
   "drag-drop-2":"\u{eb88}",
+  "dragon":"\u{10272}",
+  "drawbar-trailer":"\u{10415}",
   "drone":"\u{ed79}",
   "drone-off":"\u{ee7e}",
   "drop-circle":"\u{efde}",
@@ -2120,9 +2297,11 @@
   "droplet-dollar":"\u{f8fe}",
   "droplet-down":"\u{f8ff}",
   "droplet-exclamation":"\u{f900}",
+  "droplet-flame":"\u{10386}",
   "droplet-half":"\u{ee82}",
   "droplet-half-2":"\u{ee81}",
   "droplet-heart":"\u{f901}",
+  "droplet-key":"\u{10385}",
   "droplet-minus":"\u{f902}",
   "droplet-off":"\u{ee83}",
   "droplet-pause":"\u{f903}",
@@ -2131,6 +2310,7 @@
   "droplet-question":"\u{f906}",
   "droplet-search":"\u{f907}",
   "droplet-share":"\u{f908}",
+  "droplet-spark":"\u{10384}",
   "droplet-star":"\u{f909}",
   "droplet-up":"\u{f90a}",
   "droplet-x":"\u{f90b}",
@@ -2138,6 +2318,7 @@
   "dual-screen":"\u{fa59}",
   "dumbbell":"\u{1024d}",
   "dumpling":"\u{feb5}",
+  "duplicate":"\u{102b2}",
   "e-passport":"\u{f4df}",
   "ear":"\u{ebce}",
   "ear-off":"\u{ee84}",
@@ -2150,6 +2331,7 @@
   "ease-out":"\u{f575}",
   "ease-out-control-point":"\u{f574}",
   "edit":"\u{ea98}",
+  "edit-bulk":"\u{1029d}",
   "edit-circle":"\u{ee85}",
   "edit-circle-off":"\u{f11d}",
   "edit-off":"\u{f11e}",
@@ -2208,7 +2390,9 @@
   "eye-down":"\u{fb72}",
   "eye-edit":"\u{f7ee}",
   "eye-exclamation":"\u{f7ef}",
+  "eye-flame":"\u{102ee}",
   "eye-heart":"\u{f7f0}",
+  "eye-key":"\u{102ed}",
   "eye-minus":"\u{fb73}",
   "eye-off":"\u{ecf0}",
   "eye-pause":"\u{fb74}",
@@ -2274,6 +2458,7 @@
   "file-isr":"\u{feac}",
   "file-lambda":"\u{f53f}",
   "file-like":"\u{ed2b}",
+  "file-lock":"\u{102bb}",
   "file-minus":"\u{ea9e}",
   "file-music":"\u{ea9f}",
   "file-neutral":"\u{fd22}",
@@ -2300,8 +2485,27 @@
   "file-symlink":"\u{ed53}",
   "file-text":"\u{eaa2}",
   "file-text-ai":"\u{fa27}",
+  "file-text-bolt":"\u{10383}",
+  "file-text-cancel":"\u{10382}",
+  "file-text-check":"\u{10381}",
+  "file-text-code":"\u{10380}",
+  "file-text-cog":"\u{1037f}",
+  "file-text-dollar":"\u{1037e}",
+  "file-text-down":"\u{1037d}",
+  "file-text-exclamation":"\u{1037c}",
+  "file-text-heart":"\u{1037b}",
+  "file-text-minus":"\u{1037a}",
+  "file-text-pause":"\u{10379}",
+  "file-text-pin":"\u{10378}",
+  "file-text-plus":"\u{10377}",
+  "file-text-question":"\u{10376}",
+  "file-text-search":"\u{10375}",
+  "file-text-share":"\u{10374}",
   "file-text-shield":"\u{100f2}",
   "file-text-spark":"\u{ffb8}",
+  "file-text-star":"\u{10373}",
+  "file-text-up":"\u{10372}",
+  "file-text-x":"\u{10371}",
   "file-time":"\u{f040}",
   "file-type-bmp":"\u{fb07}",
   "file-type-css":"\u{fb08}",
@@ -2347,6 +2551,8 @@
   "filter-2-down":"\u{10158}",
   "filter-2-edit":"\u{10157}",
   "filter-2-exclamation":"\u{10156}",
+  "filter-2-flame":"\u{102ec}",
+  "filter-2-key":"\u{102eb}",
   "filter-2-minus":"\u{10155}",
   "filter-2-pause":"\u{10154}",
   "filter-2-pin":"\u{10153}",
@@ -2367,7 +2573,9 @@
   "filter-down":"\u{fb81}",
   "filter-edit":"\u{fa00}",
   "filter-exclamation":"\u{fb82}",
+  "filter-flame":"\u{102ea}",
   "filter-heart":"\u{fb83}",
+  "filter-key":"\u{102e9}",
   "filter-minus":"\u{fa01}",
   "filter-off":"\u{ed2c}",
   "filter-pause":"\u{fb84}",
@@ -2412,7 +2620,9 @@
   "flag-dollar":"\u{fb90}",
   "flag-down":"\u{fb91}",
   "flag-exclamation":"\u{fb92}",
+  "flag-flame":"\u{102e8}",
   "flag-heart":"\u{fb93}",
+  "flag-key":"\u{102e7}",
   "flag-minus":"\u{fb94}",
   "flag-off":"\u{f12d}",
   "flag-pause":"\u{fb95}",
@@ -2450,6 +2660,8 @@
   "fold-down":"\u{ed54}",
   "fold-up":"\u{ed55}",
   "folder":"\u{eaad}",
+  "folder-ai":"\u{102b1}",
+  "folder-arrow-right":"\u{10414}",
   "folder-bolt":"\u{f90c}",
   "folder-cancel":"\u{f90d}",
   "folder-check":"\u{f90e}",
@@ -2458,7 +2670,10 @@
   "folder-dollar":"\u{f911}",
   "folder-down":"\u{f912}",
   "folder-exclamation":"\u{f913}",
+  "folder-flame":"\u{10370}",
   "folder-heart":"\u{f914}",
+  "folder-key":"\u{1036f}",
+  "folder-lock":"\u{102ba}",
   "folder-minus":"\u{eaaa}",
   "folder-off":"\u{ed14}",
   "folder-open":"\u{faf7}",
@@ -2469,13 +2684,17 @@
   "folder-root":"\u{fd43}",
   "folder-search":"\u{f918}",
   "folder-share":"\u{f919}",
+  "folder-spark":"\u{1036e}",
+  "folder-sparkle":"\u{102b0}",
   "folder-star":"\u{f91a}",
+  "folder-stats":"\u{1029c}",
   "folder-symlink":"\u{f91b}",
   "folder-up":"\u{f91c}",
+  "folder-user":"\u{1029b}",
   "folder-x":"\u{eaac}",
   "folders":"\u{eaae}",
   "folders-off":"\u{f133}",
-  "foodsteps":"\u{10265}",
+  "footsteps":"\u{10265}",
   "forbid":"\u{ebd5}",
   "forbid-2":"\u{ebd4}",
   "forklift":"\u{ebe9}",
@@ -2502,6 +2721,7 @@
   "garden-cart-off":"\u{f3f1}",
   "gas-station":"\u{ec7d}",
   "gas-station-off":"\u{f137}",
+  "gas-station-pin":"\u{10402}",
   "gauge":"\u{eab1}",
   "gauge-off":"\u{f138}",
   "gavel":"\u{ef90}",
@@ -2522,7 +2742,7 @@
   "gender-neutrois":"\u{f0ef}",
   "gender-third":"\u{f0f0}",
   "gender-transgender":"\u{f0f1}",
-  "gender-trasvesti":"\u{f0f2}",
+  "gender-travesti":"\u{f0f2}",
   "geometry":"\u{ee90}",
   "ghost":"\u{eb8e}",
   "ghost-2":"\u{f57c}",
@@ -2532,17 +2752,27 @@
   "gift":"\u{eb68}",
   "gift-card":"\u{f3aa}",
   "gift-off":"\u{f3f3}",
+  "gift-open":"\u{1055e}",
   "git-branch":"\u{eab2}",
+  "git-branch-check":"\u{102af}",
   "git-branch-deleted":"\u{f57d}",
+  "git-branch-x":"\u{102ae}",
   "git-cherry-pick":"\u{f57e}",
   "git-commit":"\u{eab3}",
   "git-compare":"\u{eab4}",
   "git-fork":"\u{eb8f}",
   "git-merge":"\u{eab5}",
+  "git-merge-ai":"\u{102d2}",
+  "git-merge-queue":"\u{102ad}",
   "git-pull-request":"\u{eab6}",
   "git-pull-request-closed":"\u{ef7f}",
+  "git-pull-request-closed-ai":"\u{102d1}",
   "git-pull-request-conflict":"\u{10264}",
   "git-pull-request-draft":"\u{efb7}",
+  "git-pull-request-draft-ai":"\u{102d0}",
+  "git-pull-request-locked":"\u{102ac}",
+  "git-pull-request-locked-ai":"\u{102cf}",
+  "git-pull-request-unlisted":"\u{102ab}",
   "gizmo":"\u{f02b}",
   "glass":"\u{eab8}",
   "glass-champagne":"\u{fd9c}",
@@ -2556,6 +2786,8 @@
   "golf":"\u{ed8c}",
   "golf-off":"\u{f13a}",
   "gps":"\u{ed7a}",
+  "gpu":"\u{10299}",
+  "gpu-2":"\u{1029a}",
   "gradienter":"\u{f3ab}",
   "grain":"\u{ee92}",
   "grape":"\u{10239}",
@@ -2631,7 +2863,9 @@
   "heart-dollar":"\u{fba4}",
   "heart-down":"\u{fba5}",
   "heart-exclamation":"\u{fba6}",
+  "heart-flame":"\u{102e6}",
   "heart-handshake":"\u{f0f3}",
+  "heart-key":"\u{102e5}",
   "heart-minus":"\u{f140}",
   "heart-off":"\u{f141}",
   "heart-pause":"\u{fba7}",
@@ -2738,14 +2972,17 @@
   "home-eco":"\u{f351}",
   "home-edit":"\u{f352}",
   "home-exclamation":"\u{f33c}",
+  "home-flame":"\u{102e4}",
   "home-hand":"\u{f504}",
   "home-heart":"\u{f353}",
   "home-infinity":"\u{f505}",
+  "home-key":"\u{102e3}",
   "home-link":"\u{f354}",
   "home-lock":"\u{10204}",
   "home-minus":"\u{f33d}",
   "home-move":"\u{f33e}",
   "home-off":"\u{f145}",
+  "home-pin":"\u{10401}",
   "home-plus":"\u{f33f}",
   "home-question":"\u{f340}",
   "home-ribbon":"\u{f355}",
@@ -2800,12 +3037,12 @@
   "iceberg":"\u{1022a}",
   "icons":"\u{f1d4}",
   "icons-off":"\u{f3fc}",
+  "icosahedron":"\u{fec6}",
   "id":"\u{eac3}",
   "id-badge":"\u{eff7}",
   "id-badge-2":"\u{f076}",
   "id-badge-off":"\u{f3fd}",
   "id-off":"\u{f149}",
-  "ikosaedr":"\u{fec6}",
   "image-generation":"\u{101ef}",
   "image-in-picture":"\u{fd9f}",
   "inbox":"\u{eac4}",
@@ -2847,6 +3084,7 @@
   "irregular-polyhedron-off":"\u{faa9}",
   "irregular-polyhedron-plus":"\u{faaa}",
   "italic":"\u{eb93}",
+  "italic-off":"\u{10271}",
   "jacket":"\u{f661}",
   "jetpack":"\u{f581}",
   "jetski":"\u{10229}",
@@ -2951,6 +3189,8 @@
   "lego-off":"\u{f401}",
   "lemon":"\u{ef10}",
   "lemon-2":"\u{ef81}",
+  "lens-concave":"\u{102b9}",
+  "lens-convex":"\u{102b8}",
   "letter-a":"\u{ec50}",
   "letter-a-small":"\u{fcc7}",
   "letter-b":"\u{ec51}",
@@ -3023,9 +3263,26 @@
   "line-height":"\u{eb94}",
   "line-scan":"\u{fcb8}",
   "link":"\u{eade}",
+  "link-bolt":"\u{1036d}",
+  "link-cancel":"\u{1036c}",
+  "link-check":"\u{1036b}",
+  "link-code":"\u{1036a}",
+  "link-cog":"\u{10369}",
+  "link-dollar":"\u{10368}",
+  "link-down":"\u{10367}",
+  "link-exclamation":"\u{10366}",
+  "link-heart":"\u{10365}",
   "link-minus":"\u{fd16}",
   "link-off":"\u{f402}",
+  "link-pause":"\u{10364}",
+  "link-pin":"\u{10363}",
   "link-plus":"\u{fd17}",
+  "link-question":"\u{10362}",
+  "link-search":"\u{10361}",
+  "link-share":"\u{10360}",
+  "link-star":"\u{1035f}",
+  "link-up":"\u{1035e}",
+  "link-x":"\u{1035d}",
   "list":"\u{eb6b}",
   "list-check":"\u{eb6a}",
   "list-details":"\u{ef40}",
@@ -3053,7 +3310,9 @@
   "location-dollar":"\u{fbb5}",
   "location-down":"\u{fbb6}",
   "location-exclamation":"\u{fbb7}",
+  "location-flame":"\u{1035c}",
   "location-heart":"\u{fbb8}",
+  "location-key":"\u{1035b}",
   "location-minus":"\u{fbb9}",
   "location-off":"\u{f155}",
   "location-pause":"\u{fbba}",
@@ -3062,6 +3321,7 @@
   "location-question":"\u{fbbd}",
   "location-search":"\u{fbbe}",
   "location-share":"\u{fbbf}",
+  "location-spark":"\u{1035a}",
   "location-star":"\u{fbc0}",
   "location-up":"\u{fbc1}",
   "location-x":"\u{fbc2}",
@@ -3077,7 +3337,9 @@
   "lock-dollar":"\u{f929}",
   "lock-down":"\u{f92a}",
   "lock-exclamation":"\u{f92b}",
+  "lock-flame":"\u{10359}",
   "lock-heart":"\u{f92c}",
+  "lock-key":"\u{10358}",
   "lock-minus":"\u{f92d}",
   "lock-off":"\u{ed1e}",
   "lock-open":"\u{eae1}",
@@ -3090,6 +3352,7 @@
   "lock-question":"\u{f931}",
   "lock-search":"\u{f932}",
   "lock-share":"\u{f933}",
+  "lock-spark":"\u{10357}",
   "lock-square":"\u{ef51}",
   "lock-square-rounded":"\u{f636}",
   "lock-star":"\u{f934}",
@@ -3110,6 +3373,7 @@
   "logs":"\u{fea7}",
   "lollipop":"\u{efcc}",
   "lollipop-off":"\u{f157}",
+  "loop":"\u{102ce}",
   "luggage":"\u{efad}",
   "luggage-off":"\u{f158}",
   "lungs":"\u{ef62}",
@@ -3131,8 +3395,10 @@
   "mail-down":"\u{f93d}",
   "mail-exclamation":"\u{f93e}",
   "mail-fast":"\u{f069}",
+  "mail-flame":"\u{102e2}",
   "mail-forward":"\u{eeac}",
   "mail-heart":"\u{f93f}",
+  "mail-key":"\u{102e1}",
   "mail-minus":"\u{f940}",
   "mail-off":"\u{f15a}",
   "mail-opened":"\u{eae4}",
@@ -3162,7 +3428,9 @@
   "map-down":"\u{fbca}",
   "map-east":"\u{fc5d}",
   "map-exclamation":"\u{fbcb}",
+  "map-flame":"\u{10356}",
   "map-heart":"\u{fbcc}",
+  "map-key":"\u{10355}",
   "map-lock":"\u{10203}",
   "map-minus":"\u{fbcd}",
   "map-north":"\u{fc5e}",
@@ -3178,7 +3446,9 @@
   "map-pin-dollar":"\u{f94f}",
   "map-pin-down":"\u{f950}",
   "map-pin-exclamation":"\u{f951}",
+  "map-pin-flame":"\u{10354}",
   "map-pin-heart":"\u{f952}",
+  "map-pin-key":"\u{10353}",
   "map-pin-minus":"\u{f953}",
   "map-pin-off":"\u{ecf3}",
   "map-pin-pause":"\u{f954}",
@@ -3187,10 +3457,13 @@
   "map-pin-question":"\u{f957}",
   "map-pin-search":"\u{f958}",
   "map-pin-share":"\u{f795}",
+  "map-pin-spark":"\u{10352}",
   "map-pin-star":"\u{f959}",
   "map-pin-up":"\u{f95a}",
   "map-pin-x":"\u{f95b}",
+  "map-pinned":"\u{10298}",
   "map-pins":"\u{ed5e}",
+  "map-pins-off":"\u{102cd}",
   "map-plus":"\u{fbcf}",
   "map-question":"\u{fbd0}",
   "map-route":"\u{fc79}",
@@ -3198,6 +3471,7 @@
   "map-share":"\u{fbd1}",
   "map-shield":"\u{10202}",
   "map-south":"\u{fc5f}",
+  "map-spark":"\u{10351}",
   "map-star":"\u{fbd2}",
   "map-up":"\u{fbd3}",
   "map-west":"\u{fc60}",
@@ -3255,6 +3529,7 @@
   "matrix":"\u{100bc}",
   "maximize":"\u{eaea}",
   "maximize-off":"\u{f15f}",
+  "mcp":"\u{102cc}",
   "meat":"\u{ef12}",
   "meat-off":"\u{f40a}",
   "medal":"\u{ec78}",
@@ -3265,6 +3540,7 @@
   "medicine-syrup":"\u{ef63}",
   "meeple":"\u{f514}",
   "melon":"\u{fc7a}",
+  "memory":"\u{102b7}",
   "menorah":"\u{f58c}",
   "menu":"\u{eaeb}",
   "menu-2":"\u{ec42}",
@@ -3275,6 +3551,7 @@
   "mesh":"\u{10201}",
   "message":"\u{eaef}",
   "message-2":"\u{eaec}",
+  "message-2-ai":"\u{102aa}",
   "message-2-bolt":"\u{f95c}",
   "message-2-cancel":"\u{f95d}",
   "message-2-check":"\u{f95e}",
@@ -3283,7 +3560,9 @@
   "message-2-dollar":"\u{f960}",
   "message-2-down":"\u{f961}",
   "message-2-exclamation":"\u{f962}",
+  "message-2-flame":"\u{10350}",
   "message-2-heart":"\u{f963}",
+  "message-2-key":"\u{1034f}",
   "message-2-minus":"\u{f964}",
   "message-2-off":"\u{f40b}",
   "message-2-pause":"\u{f965}",
@@ -3292,9 +3571,12 @@
   "message-2-question":"\u{f968}",
   "message-2-search":"\u{f969}",
   "message-2-share":"\u{f077}",
+  "message-2-spark":"\u{1034e}",
+  "message-2-sparkle":"\u{102a9}",
   "message-2-star":"\u{f96a}",
   "message-2-up":"\u{f96b}",
   "message-2-x":"\u{f96c}",
+  "message-ai":"\u{102a8}",
   "message-bolt":"\u{f96d}",
   "message-cancel":"\u{f96e}",
   "message-chatbot":"\u{f38a}",
@@ -3308,7 +3590,9 @@
   "message-circle-dollar":"\u{f975}",
   "message-circle-down":"\u{f976}",
   "message-circle-exclamation":"\u{f977}",
+  "message-circle-flame":"\u{1034d}",
   "message-circle-heart":"\u{f978}",
+  "message-circle-key":"\u{1034c}",
   "message-circle-minus":"\u{f979}",
   "message-circle-off":"\u{ed40}",
   "message-circle-pause":"\u{f97a}",
@@ -3317,6 +3601,7 @@
   "message-circle-question":"\u{f97d}",
   "message-circle-search":"\u{f97e}",
   "message-circle-share":"\u{f97f}",
+  "message-circle-spark":"\u{1034b}",
   "message-circle-star":"\u{f980}",
   "message-circle-up":"\u{f981}",
   "message-circle-user":"\u{fec5}",
@@ -3327,8 +3612,10 @@
   "message-dots":"\u{eaee}",
   "message-down":"\u{f985}",
   "message-exclamation":"\u{f986}",
+  "message-flame":"\u{1034a}",
   "message-forward":"\u{f28f}",
   "message-heart":"\u{f987}",
+  "message-key":"\u{10349}",
   "message-language":"\u{efae}",
   "message-minus":"\u{f988}",
   "message-off":"\u{ed41}",
@@ -3340,6 +3627,8 @@
   "message-report":"\u{ec9b}",
   "message-search":"\u{f98c}",
   "message-share":"\u{f078}",
+  "message-spark":"\u{10348}",
+  "message-sparkle":"\u{102a7}",
   "message-star":"\u{f98d}",
   "message-up":"\u{f98e}",
   "message-user":"\u{fec4}",
@@ -3377,6 +3666,7 @@
   "mist-off":"\u{f410}",
   "mobiledata":"\u{f9f5}",
   "mobiledata-off":"\u{f9f4}",
+  "model-ai":"\u{102a6}",
   "moneybag":"\u{f506}",
   "moneybag-edit":"\u{1013d}",
   "moneybag-heart":"\u{1013c}",
@@ -3392,7 +3682,7 @@
   "mood-boy":"\u{ed2d}",
   "mood-check":"\u{f7b3}",
   "mood-cog":"\u{f7b4}",
-  "mood-confuzed":"\u{eaf3}",
+  "mood-confused":"\u{eaf3}",
   "mood-crazy-happy":"\u{ed90}",
   "mood-cry":"\u{ecbb}",
   "mood-dollar":"\u{f7b5}",
@@ -3470,7 +3760,9 @@
   "music-dollar":"\u{fbdb}",
   "music-down":"\u{fbdc}",
   "music-exclamation":"\u{fbdd}",
+  "music-flame":"\u{10347}",
   "music-heart":"\u{fbde}",
+  "music-key":"\u{10346}",
   "music-minus":"\u{fbdf}",
   "music-off":"\u{f166}",
   "music-pause":"\u{fbe0}",
@@ -3479,6 +3771,7 @@
   "music-question":"\u{fbe3}",
   "music-search":"\u{fbe4}",
   "music-share":"\u{fbe5}",
+  "music-spark":"\u{10345}",
   "music-star":"\u{fbe6}",
   "music-up":"\u{fbe7}",
   "music-x":"\u{fbe8}",
@@ -3493,7 +3786,9 @@
   "navigation-down":"\u{fbf0}",
   "navigation-east":"\u{fcba}",
   "navigation-exclamation":"\u{fbf1}",
+  "navigation-flame":"\u{10344}",
   "navigation-heart":"\u{fbf2}",
+  "navigation-key":"\u{10343}",
   "navigation-minus":"\u{fbf3}",
   "navigation-north":"\u{fcbb}",
   "navigation-off":"\u{f413}",
@@ -3504,6 +3799,7 @@
   "navigation-search":"\u{fbf8}",
   "navigation-share":"\u{fbf9}",
   "navigation-south":"\u{fcbc}",
+  "navigation-spark":"\u{10342}",
   "navigation-star":"\u{fbfa}",
   "navigation-top":"\u{faec}",
   "navigation-up":"\u{fbfb}",
@@ -3539,6 +3835,7 @@
   "number-1-small":"\u{fce2}",
   "number-10":"\u{1005e}",
   "number-10-small":"\u{fce3}",
+  "number-100-dots":"\u{1055d}",
   "number-100-small":"\u{10005}",
   "number-11":"\u{1005d}",
   "number-11-small":"\u{fce4}",
@@ -3666,7 +3963,11 @@
   "olympics-off":"\u{f416}",
   "om":"\u{f58d}",
   "omega":"\u{eb97}",
+  "opacity":"\u{102cb}",
   "option":"\u{1019f}",
+  "orbit":"\u{10296}",
+  "orbit-vertical":"\u{10297}",
+  "orbits":"\u{10295}",
   "outbound":"\u{f249}",
   "outlet":"\u{ebd7}",
   "oval":"\u{f02e}",
@@ -3676,6 +3977,7 @@
   "package-export":"\u{f07a}",
   "package-import":"\u{f07b}",
   "package-off":"\u{f16c}",
+  "package-pin":"\u{10400}",
   "packages":"\u{f2c9}",
   "pacman":"\u{eebc}",
   "page-break":"\u{ec81}",
@@ -3698,6 +4000,7 @@
   "parking-circle":"\u{fd5a}",
   "parking-meter":"\u{10227}",
   "parking-off":"\u{f172}",
+  "parking-pin":"\u{103ff}",
   "password":"\u{f4ca}",
   "password-fingerprint":"\u{fc7b}",
   "password-mobile-phone":"\u{fc7c}",
@@ -3708,6 +4011,7 @@
   "pdf":"\u{f7ac}",
   "peace":"\u{ecbe}",
   "pencil":"\u{eb04}",
+  "pencil-ai":"\u{102a5}",
   "pencil-bolt":"\u{fbfd}",
   "pencil-cancel":"\u{fbfe}",
   "pencil-check":"\u{fbff}",
@@ -3717,15 +4021,19 @@
   "pencil-dollar":"\u{fc03}",
   "pencil-down":"\u{fc04}",
   "pencil-exclamation":"\u{fc05}",
+  "pencil-flame":"\u{10341}",
   "pencil-heart":"\u{fc06}",
+  "pencil-key":"\u{10340}",
   "pencil-minus":"\u{f1eb}",
   "pencil-off":"\u{f173}",
   "pencil-pause":"\u{fc07}",
   "pencil-pin":"\u{fc08}",
   "pencil-plus":"\u{f1ec}",
   "pencil-question":"\u{fc09}",
+  "pencil-ruler":"\u{102ca}",
   "pencil-search":"\u{fc0a}",
   "pencil-share":"\u{fc0b}",
+  "pencil-spark":"\u{1033f}",
   "pencil-star":"\u{fc0c}",
   "pencil-up":"\u{fc0d}",
   "pencil-x":"\u{fc0e}",
@@ -3780,6 +4088,7 @@
   "phone-off":"\u{ecf5}",
   "phone-outgoing":"\u{eb07}",
   "phone-pause":"\u{eb08}",
+  "phone-pin":"\u{103fe}",
   "phone-plus":"\u{ec06}",
   "phone-ringing":"\u{ff9c}",
   "phone-spark":"\u{ffb1}",
@@ -3796,12 +4105,15 @@
   "photo-circle-plus":"\u{fc63}",
   "photo-code":"\u{f991}",
   "photo-cog":"\u{f992}",
+  "photo-compare":"\u{10413}",
   "photo-dollar":"\u{f993}",
   "photo-down":"\u{f35f}",
   "photo-edit":"\u{f360}",
   "photo-exclamation":"\u{f994}",
+  "photo-flame":"\u{102e0}",
   "photo-heart":"\u{f361}",
   "photo-hexagon":"\u{fc4b}",
+  "photo-key":"\u{102df}",
   "photo-minus":"\u{f362}",
   "photo-off":"\u{ecf6}",
   "photo-pause":"\u{f995}",
@@ -3822,7 +4134,7 @@
   "photo-up":"\u{f38b}",
   "photo-video":"\u{fc95}",
   "photo-x":"\u{f367}",
-  "physotherapist":"\u{eebe}",
+  "physiotherapist":"\u{eebe}",
   "piano":"\u{fad3}",
   "pick":"\u{fafc}",
   "picnic-table":"\u{fed6}",
@@ -3855,6 +4167,7 @@
   "plane-departure":"\u{eb9a}",
   "plane-inflight":"\u{ef98}",
   "plane-off":"\u{f17a}",
+  "plane-pin":"\u{103fd}",
   "plane-tilt":"\u{f1ed}",
   "planet":"\u{ec08}",
   "planet-off":"\u{f17b}",
@@ -3863,6 +4176,8 @@
   "plant-2-off":"\u{f17c}",
   "plant-off":"\u{f17d}",
   "play-basketball":"\u{fa66}",
+  "play-bug":"\u{1028d}",
+  "play-bugs":"\u{1028c}",
   "play-card":"\u{eebf}",
   "play-card-1":"\u{1005c}",
   "play-card-10":"\u{1005b}",
@@ -3926,7 +4241,9 @@
   "pointer-dollar":"\u{f99e}",
   "pointer-down":"\u{f99f}",
   "pointer-exclamation":"\u{f9a0}",
+  "pointer-flame":"\u{1033e}",
   "pointer-heart":"\u{f9a1}",
+  "pointer-key":"\u{1033d}",
   "pointer-minus":"\u{f9a2}",
   "pointer-off":"\u{f9a3}",
   "pointer-pause":"\u{f9a4}",
@@ -3935,6 +4252,7 @@
   "pointer-question":"\u{f9a7}",
   "pointer-search":"\u{f9a8}",
   "pointer-share":"\u{f9a9}",
+  "pointer-spark":"\u{1033c}",
   "pointer-star":"\u{f9aa}",
   "pointer-up":"\u{f9ab}",
   "pointer-x":"\u{f9ac}",
@@ -4033,6 +4351,8 @@
   "rectangular-prism-plus":"\u{fab4}",
   "recycle":"\u{eb9b}",
   "recycle-off":"\u{f18c}",
+  "reduce-motion":"\u{10294}",
+  "reference-image":"\u{10293}",
   "refresh":"\u{eb13}",
   "refresh-alert":"\u{ed57}",
   "refresh-dot":"\u{efbf}",
@@ -4044,6 +4364,7 @@
   "relation-one-to-many":"\u{ed80}",
   "relation-one-to-one":"\u{ed81}",
   "reload":"\u{f3ae}",
+  "remote-control":"\u{1028b}",
   "reorder":"\u{fc15}",
   "repeat":"\u{eb72}",
   "repeat-off":"\u{f18e}",
@@ -4090,6 +4411,7 @@
   "robot-off":"\u{f192}",
   "rocket":"\u{ec45}",
   "rocket-off":"\u{f193}",
+  "rocking-chair":"\u{1028a}",
   "roller-skating":"\u{efd1}",
   "rollercoaster":"\u{f0a2}",
   "rollercoaster-off":"\u{f423}",
@@ -4116,6 +4438,7 @@
   "rotate-clockwise":"\u{eb15}",
   "rotate-clockwise-2":"\u{ebb5}",
   "rotate-dot":"\u{efe5}",
+  "rotate-key":"\u{1055c}",
   "rotate-rectangle":"\u{ec15}",
   "roulette":"\u{1025e}",
   "route":"\u{eb17}",
@@ -4145,6 +4468,7 @@
   "ruler-measure-2":"\u{ff0f}",
   "ruler-off":"\u{f196}",
   "run":"\u{ec82}",
+  "run-sprint":"\u{10289}",
   "rv-truck":"\u{fcc0}",
   "s-turn-down":"\u{f516}",
   "s-turn-left":"\u{f517}",
@@ -4175,6 +4499,7 @@
   "school":"\u{ecf7}",
   "school-bell":"\u{f64a}",
   "school-off":"\u{f19a}",
+  "school-pin":"\u{103fc}",
   "scissors":"\u{eb1b}",
   "scissors-off":"\u{f19b}",
   "scooter":"\u{ec6c}",
@@ -4196,6 +4521,7 @@
   "sdk":"\u{f3af}",
   "search":"\u{eb1c}",
   "search-off":"\u{f19c}",
+  "secret-phrases":"\u{10292}",
   "section":"\u{eed5}",
   "section-sign":"\u{f019}",
   "seedling":"\u{ed51}",
@@ -4204,6 +4530,7 @@
   "select":"\u{ec9e}",
   "select-all":"\u{f9f7}",
   "selector":"\u{eb1d}",
+  "semi-trailer":"\u{10412}",
   "send":"\u{eb1e}",
   "send-2":"\u{fd5d}",
   "send-off":"\u{f429}",
@@ -4231,7 +4558,9 @@
   "settings-dollar":"\u{f9b2}",
   "settings-down":"\u{f9b3}",
   "settings-exclamation":"\u{f9b4}",
+  "settings-flame":"\u{102de}",
   "settings-heart":"\u{f9b5}",
+  "settings-key":"\u{102dd}",
   "settings-minus":"\u{f9b6}",
   "settings-off":"\u{f19f}",
   "settings-pause":"\u{f9b7}",
@@ -4266,8 +4595,10 @@
   "shield-dollar":"\u{f9c4}",
   "shield-down":"\u{f9c5}",
   "shield-exclamation":"\u{f9c6}",
+  "shield-flame":"\u{1033b}",
   "shield-half":"\u{f358}",
   "shield-heart":"\u{f9c7}",
+  "shield-key":"\u{1033a}",
   "shield-lock":"\u{ed58}",
   "shield-minus":"\u{f9c8}",
   "shield-off":"\u{ecf8}",
@@ -4277,6 +4608,7 @@
   "shield-question":"\u{f9cc}",
   "shield-search":"\u{f9cd}",
   "shield-share":"\u{f9ce}",
+  "shield-spark":"\u{10339}",
   "shield-star":"\u{f9cf}",
   "shield-up":"\u{f9d0}",
   "shield-x":"\u{eb23}",
@@ -4288,14 +4620,26 @@
   "shoe":"\u{efd2}",
   "shoe-off":"\u{f1a4}",
   "shopping-bag":"\u{f5f8}",
+  "shopping-bag-bolt":"\u{10338}",
+  "shopping-bag-cancel":"\u{10337}",
   "shopping-bag-check":"\u{fc16}",
+  "shopping-bag-code":"\u{10336}",
+  "shopping-bag-cog":"\u{10335}",
   "shopping-bag-discount":"\u{fc17}",
+  "shopping-bag-dollar":"\u{10334}",
+  "shopping-bag-down":"\u{10333}",
   "shopping-bag-edit":"\u{fc18}",
   "shopping-bag-exclamation":"\u{fc19}",
   "shopping-bag-heart":"\u{fda2}",
   "shopping-bag-minus":"\u{fc1a}",
+  "shopping-bag-pause":"\u{10332}",
+  "shopping-bag-pin":"\u{10331}",
   "shopping-bag-plus":"\u{fc1b}",
+  "shopping-bag-question":"\u{10330}",
   "shopping-bag-search":"\u{fc1c}",
+  "shopping-bag-share":"\u{1032f}",
+  "shopping-bag-star":"\u{1032e}",
+  "shopping-bag-up":"\u{1032d}",
   "shopping-bag-x":"\u{fc1d}",
   "shopping-cart":"\u{eb25}",
   "shopping-cart-bolt":"\u{fb57}",
@@ -4308,7 +4652,9 @@
   "shopping-cart-dollar":"\u{fb5e}",
   "shopping-cart-down":"\u{fb5f}",
   "shopping-cart-exclamation":"\u{fb60}",
+  "shopping-cart-flame":"\u{1032c}",
   "shopping-cart-heart":"\u{fb61}",
+  "shopping-cart-key":"\u{1032b}",
   "shopping-cart-minus":"\u{fb62}",
   "shopping-cart-off":"\u{eedc}",
   "shopping-cart-pause":"\u{fb63}",
@@ -4317,6 +4663,7 @@
   "shopping-cart-question":"\u{fb66}",
   "shopping-cart-search":"\u{fb67}",
   "shopping-cart-share":"\u{fb68}",
+  "shopping-cart-spark":"\u{1032a}",
   "shopping-cart-star":"\u{fb69}",
   "shopping-cart-up":"\u{fb6a}",
   "shopping-cart-x":"\u{fb6b}",
@@ -4339,7 +4686,9 @@
   "signature":"\u{eee0}",
   "signature-off":"\u{f1a5}",
   "sitemap":"\u{eb9d}",
+  "sitemap-minus":"\u{102dc}",
   "sitemap-off":"\u{f1a6}",
+  "sitemap-plus":"\u{102db}",
   "skateboard":"\u{ecc2}",
   "skateboard-off":"\u{f42b}",
   "skateboarding":"\u{faca}",
@@ -4357,9 +4706,11 @@
   "smart-home-off":"\u{f1a7}",
   "smoking":"\u{ecc4}",
   "smoking-no":"\u{ecc3}",
+  "snail":"\u{102c9}",
   "snowboarding":"\u{fd4f}",
   "snowflake":"\u{ec0b}",
   "snowflake-off":"\u{f1a8}",
+  "snowflake-sun":"\u{10411}",
   "snowman":"\u{f26d}",
   "soccer-field":"\u{ed92}",
   "social":"\u{ebec}",
@@ -4377,14 +4728,17 @@
   "sort-ascending-2":"\u{eee2}",
   "sort-ascending-letters":"\u{ef18}",
   "sort-ascending-numbers":"\u{ef19}",
+  "sort-ascending-off":"\u{10410}",
   "sort-ascending-shapes":"\u{fd94}",
   "sort-ascending-small-big":"\u{fd95}",
   "sort-descending":"\u{eb27}",
   "sort-descending-2":"\u{eee3}",
   "sort-descending-letters":"\u{ef1a}",
   "sort-descending-numbers":"\u{ef1b}",
+  "sort-descending-off":"\u{1040f}",
   "sort-descending-shapes":"\u{fd97}",
   "sort-descending-small-big":"\u{fd96}",
+  "sort-off":"\u{1040e}",
   "sort-z-a":"\u{f550}",
   "sos":"\u{f24a}",
   "soup":"\u{ef2e}",
@@ -4401,6 +4755,7 @@
   "sparkle-highlight":"\u{1025a}",
   "sparkles":"\u{f6d7}",
   "sparkles-2":"\u{101a6}",
+  "sparkles-2-off":"\u{10288}",
   "speakerphone":"\u{ed61}",
   "speedboat":"\u{ed93}",
   "sphere":"\u{fab8}",
@@ -4410,7 +4765,7 @@
   "spider":"\u{f293}",
   "spiral":"\u{f294}",
   "spiral-off":"\u{f42e}",
-  "sport-billard":"\u{eee4}",
+  "sport-billiard":"\u{eee4}",
   "spray":"\u{f50b}",
   "spy":"\u{f227}",
   "spy-off":"\u{f42f}",
@@ -4431,6 +4786,8 @@
   "square-chevrons-right":"\u{f64d}",
   "square-chevrons-up":"\u{f64e}",
   "square-dashed":"\u{100bb}",
+  "square-dashed-top-solid":"\u{102b6}",
+  "square-dashed-x":"\u{102b5}",
   "square-dot":"\u{ed59}",
   "square-f0":"\u{f526}",
   "square-f1":"\u{f527}",
@@ -4562,11 +4919,15 @@
   "stack-3":"\u{ef9d}",
   "stack-back":"\u{fd26}",
   "stack-backward":"\u{fd27}",
+  "stack-check":"\u{102a4}",
   "stack-forward":"\u{fd28}",
   "stack-front":"\u{fd29}",
   "stack-middle":"\u{fd2a}",
+  "stack-minus":"\u{102a3}",
+  "stack-plus":"\u{102a2}",
   "stack-pop":"\u{f234}",
   "stack-push":"\u{f235}",
+  "stack-x":"\u{102a1}",
   "stairs":"\u{eca6}",
   "stairs-down":"\u{eca4}",
   "stairs-up":"\u{eca5}",
@@ -4586,6 +4947,7 @@
   "stethoscope-off":"\u{f432}",
   "sticker":"\u{eb2f}",
   "sticker-2":"\u{fd3d}",
+  "sticker-smile":"\u{10291}",
   "stopwatch":"\u{ff9b}",
   "storm":"\u{f24c}",
   "storm-off":"\u{f433}",
@@ -4605,6 +4967,7 @@
   "sum":"\u{eb73}",
   "sum-off":"\u{f1ab}",
   "sun":"\u{eb30}",
+  "sun-arrow-up":"\u{1055b}",
   "sun-electricity":"\u{fcc2}",
   "sun-high":"\u{f236}",
   "sun-low":"\u{f237}",
@@ -4631,28 +4994,65 @@
   "sword":"\u{f030}",
   "sword-off":"\u{f434}",
   "swords":"\u{f132}",
+  "tab-close":"\u{10270}",
   "table":"\u{eba1}",
   "table-alias":"\u{f25b}",
+  "table-bolt":"\u{10329}",
+  "table-cancel":"\u{10328}",
+  "table-check":"\u{10327}",
+  "table-code":"\u{10326}",
+  "table-cog":"\u{10325}",
   "table-column":"\u{faff}",
   "table-dashed":"\u{100ba}",
+  "table-dollar":"\u{10324}",
   "table-down":"\u{fa1c}",
+  "table-exclamation":"\u{10323}",
   "table-export":"\u{eef8}",
   "table-heart":"\u{fa1d}",
   "table-import":"\u{eef9}",
   "table-minus":"\u{fa1e}",
   "table-off":"\u{eefa}",
   "table-options":"\u{f25c}",
+  "table-pause":"\u{10322}",
+  "table-pin":"\u{10321}",
   "table-plus":"\u{fa1f}",
+  "table-question":"\u{10320}",
   "table-row":"\u{fb00}",
+  "table-search":"\u{1031f}",
   "table-share":"\u{fa20}",
   "table-shortcut":"\u{f25d}",
   "table-spark":"\u{ffad}",
+  "table-star":"\u{1031e}",
+  "table-up":"\u{1031d}",
+  "table-x":"\u{1031c}",
+  "tabs":"\u{10287}",
   "tag":"\u{10096}",
+  "tag-bolt":"\u{1031b}",
+  "tag-cancel":"\u{1031a}",
+  "tag-check":"\u{10319}",
+  "tag-code":"\u{10318}",
+  "tag-cog":"\u{10317}",
+  "tag-dollar":"\u{10316}",
+  "tag-down":"\u{10315}",
+  "tag-exclamation":"\u{10314}",
+  "tag-heart":"\u{10313}",
   "tag-minus":"\u{eb34}",
   "tag-off":"\u{efc0}",
+  "tag-pause":"\u{10312}",
+  "tag-pin":"\u{10311}",
   "tag-plus":"\u{10097}",
+  "tag-question":"\u{10310}",
+  "tag-search":"\u{1030f}",
+  "tag-share":"\u{1030e}",
+  "tag-star":"\u{1030d}",
   "tag-starred":"\u{fc99}",
+  "tag-up":"\u{1030c}",
+  "tag-x":"\u{1030b}",
   "tags":"\u{ef86}",
+  "tags-chevron-down":"\u{10286}",
+  "tags-chevron-left":"\u{10285}",
+  "tags-chevron-right":"\u{10284}",
+  "tags-chevron-up":"\u{10283}",
   "tags-off":"\u{efc1}",
   "taiwan-dollar":"\u{10246}",
   "tallymark-1":"\u{ec46}",
@@ -4683,6 +5083,7 @@
   "template-off":"\u{f1b0}",
   "tent":"\u{eefb}",
   "tent-off":"\u{f435}",
+  "tent-pin":"\u{103fb}",
   "terminal":"\u{ebdc}",
   "terminal-2":"\u{ebef}",
   "test-pipe":"\u{eb3a}",
@@ -4695,21 +5096,32 @@
   "text-direction-ltr":"\u{eefc}",
   "text-direction-rtl":"\u{eefd}",
   "text-grammar":"\u{fd6d}",
+  "text-height":"\u{1040d}",
   "text-increase":"\u{f203}",
   "text-orientation":"\u{f2a4}",
+  "text-outline":"\u{1026f}",
   "text-plus":"\u{f2a5}",
   "text-recognition":"\u{f204}",
+  "text-regex-asterisk":"\u{1026e}",
+  "text-regex-end":"\u{1026d}",
+  "text-regex-plus":"\u{1026c}",
+  "text-regex-question":"\u{1026b}",
+  "text-regex-start":"\u{1026a}",
   "text-resize":"\u{ef87}",
   "text-scan-2":"\u{fcc3}",
   "text-scan-ai":"\u{10257}",
   "text-size":"\u{f2b1}",
   "text-spellcheck":"\u{f2a6}",
+  "text-width":"\u{1040c}",
   "text-wrap":"\u{ebdd}",
   "text-wrap-column":"\u{feb2}",
   "text-wrap-disabled":"\u{eca7}",
   "texture":"\u{f51b}",
   "theater":"\u{f79b}",
   "thermometer":"\u{ef67}",
+  "thinking-high":"\u{10282}",
+  "thinking-low":"\u{10281}",
+  "thinking-medium":"\u{10280}",
   "thumb-down":"\u{eb3b}",
   "thumb-down-off":"\u{f436}",
   "thumb-up":"\u{eb3c}",
@@ -4752,6 +5164,7 @@
   "tools-kitchen":"\u{ed64}",
   "tools-kitchen-2":"\u{eeff}",
   "tools-kitchen-2-off":"\u{f1b5}",
+  "tools-kitchen-2-pin":"\u{103fa}",
   "tools-kitchen-3":"\u{fd2b}",
   "tools-kitchen-off":"\u{f1b6}",
   "tools-off":"\u{f1b7}",
@@ -4807,6 +5220,7 @@
   "trash-off":"\u{ed65}",
   "trash-x":"\u{ef88}",
   "treadmill":"\u{fa6e}",
+  "treasure-chest":"\u{1027f}",
   "tree":"\u{ef01}",
   "trees":"\u{ec10}",
   "trekking":"\u{f5ad}",
@@ -4818,6 +5232,7 @@
   "trending-up-3":"\u{edc4}",
   "trending-up-down":"\u{101fb}",
   "triangle":"\u{eb44}",
+  "triangle-dashed":"\u{102b4}",
   "triangle-inverted":"\u{f01d}",
   "triangle-minus":"\u{fc9b}",
   "triangle-minus-2":"\u{fc9a}",
@@ -4833,9 +5248,11 @@
   "trowel":"\u{f368}",
   "truck":"\u{ebc4}",
   "truck-delivery":"\u{ec4b}",
+  "truck-delivery-pin":"\u{103f9}",
   "truck-loading":"\u{f1da}",
   "truck-off":"\u{ef03}",
   "truck-return":"\u{ec4c}",
+  "twig":"\u{1027e}",
   "txt":"\u{f3b1}",
   "typeface":"\u{fdab}",
   "typography":"\u{ebc5}",
@@ -4851,6 +5268,7 @@
   "umbrella-closed-2":"\u{ff0d}",
   "umbrella-off":"\u{f1bb}",
   "underline":"\u{eba2}",
+  "underline-off":"\u{10269}",
   "unicycle":"\u{10244}",
   "universe":"\u{fcc4}",
   "unlink":"\u{eb46}",
@@ -4869,6 +5287,7 @@
   "user-down":"\u{f9d6}",
   "user-edit":"\u{f7cc}",
   "user-exclamation":"\u{ec12}",
+  "user-flame":"\u{102da}",
   "user-heart":"\u{f7cd}",
   "user-hexagon":"\u{fc4e}",
   "user-key":"\u{101ea}",
@@ -4884,15 +5303,34 @@
   "user-search":"\u{ef89}",
   "user-share":"\u{f9d8}",
   "user-shield":"\u{f7d0}",
+  "user-spark":"\u{102d9}",
   "user-square":"\u{fc51}",
   "user-square-rounded":"\u{fc50}",
   "user-star":"\u{f7d1}",
   "user-up":"\u{f7d2}",
   "user-x":"\u{eb4c}",
   "users":"\u{ebf2}",
+  "users-bolt":"\u{1030a}",
+  "users-cancel":"\u{10309}",
+  "users-check":"\u{10308}",
+  "users-code":"\u{10307}",
+  "users-cog":"\u{10306}",
+  "users-dollar":"\u{10305}",
+  "users-down":"\u{10304}",
+  "users-exclamation":"\u{10303}",
   "users-group":"\u{fa21}",
+  "users-heart":"\u{10302}",
   "users-minus":"\u{fa0e}",
+  "users-pause":"\u{10301}",
+  "users-pin":"\u{10300}",
   "users-plus":"\u{fa0f}",
+  "users-question":"\u{102ff}",
+  "users-search":"\u{102fe}",
+  "users-share":"\u{102fd}",
+  "users-star":"\u{102fc}",
+  "users-up":"\u{102fb}",
+  "users-x":"\u{102fa}",
+  "utility-trailer":"\u{1040b}",
   "uv-index":"\u{f3b2}",
   "ux-circle":"\u{f369}",
   "vaccine":"\u{ef04}",
@@ -4904,6 +5342,7 @@
   "variable-minus":"\u{f36a}",
   "variable-off":"\u{f1bd}",
   "variable-plus":"\u{f36b}",
+  "vault":"\u{1027d}",
   "vector":"\u{eca9}",
   "vector-bezier":"\u{ef1d}",
   "vector-bezier-2":"\u{f1a3}",
@@ -4917,6 +5356,7 @@
   "versions":"\u{ed52}",
   "versions-off":"\u{f1c0}",
   "video":"\u{ed22}",
+  "video-conference":"\u{1055a}",
   "video-minus":"\u{ed1f}",
   "video-off":"\u{ed20}",
   "video-plus":"\u{ed21}",
@@ -4935,11 +5375,14 @@
   "vip":"\u{f3b3}",
   "vip-2":"\u{101fa}",
   "vip-off":"\u{f43a}",
+  "virtual-space":"\u{10268}",
   "virus":"\u{eb74}",
   "virus-off":"\u{ed66}",
   "virus-search":"\u{ed67}",
   "vocabulary":"\u{ef1e}",
   "vocabulary-off":"\u{f43b}",
+  "voice":"\u{1028f}",
+  "voice-2":"\u{10290}",
   "volcano":"\u{f79c}",
   "volume":"\u{eb51}",
   "volume-2":"\u{eb4f}",
@@ -4990,6 +5433,7 @@
   "wave-saw-tool":"\u{ecd3}",
   "wave-sine":"\u{ecd4}",
   "wave-square":"\u{ecd5}",
+  "waveform":"\u{102c6}",
   "waves-electricity":"\u{fcc5}",
   "webhook":"\u{f01e}",
   "webhook-off":"\u{f43d}",
@@ -5030,10 +5474,13 @@
   "world-down":"\u{f9df}",
   "world-download":"\u{ef8a}",
   "world-exclamation":"\u{f9e0}",
+  "world-flame":"\u{102f9}",
   "world-heart":"\u{f9e1}",
+  "world-key":"\u{102f8}",
   "world-latitude":"\u{ed2e}",
   "world-longitude":"\u{ed2f}",
   "world-map":"\u{101e9}",
+  "world-map-off":"\u{102c8}",
   "world-minus":"\u{f9e2}",
   "world-off":"\u{f1ca}",
   "world-pause":"\u{f9e3}",
@@ -5042,6 +5489,7 @@
   "world-question":"\u{f9e6}",
   "world-search":"\u{f9e7}",
   "world-share":"\u{f9e8}",
+  "world-spark":"\u{102f7}",
   "world-star":"\u{f9e9}",
   "world-up":"\u{f9ea}",
   "world-upload":"\u{ef8b}",
@@ -5061,6 +5509,7 @@
   "xbox-y":"\u{f2b9}",
   "xd":"\u{fa33}",
   "xxx":"\u{fc20}",
+  "yarn":"\u{1027c}",
   "yin-yang":"\u{ec35}",
   "yoga":"\u{f01f}",
   "zeppelin":"\u{f270}",
@@ -5094,6 +5543,7 @@
   "zoom-replace":"\u{f2a7}",
   "zoom-reset":"\u{f295}",
   "zoom-scan":"\u{fcb0}",
+  "zsh":"\u{102c7}",
   "zzz":"\u{f228}",
   "zzz-off":"\u{f440}",
   "accessible-filled":"\u{f6ea}",
@@ -5104,10 +5554,12 @@
   "aerial-lift-filled":"\u{10101}",
   "affiliate-filled":"\u{f6ed}",
   "air-balloon-filled":"\u{10100}",
+  "air-conditioning-disabled-filled":"\u{10559}",
   "alarm-filled":"\u{f709}",
   "alarm-minus-filled":"\u{f70a}",
   "alarm-plus-filled":"\u{f70b}",
   "alarm-snooze-filled":"\u{f70c}",
+  "album-filled":"\u{10558}",
   "alert-circle-filled":"\u{f6ee}",
   "alert-hexagon-filled":"\u{fa34}",
   "alert-octagon-filled":"\u{f6ef}",
@@ -5118,17 +5570,23 @@
   "align-box-bottom-center-filled":"\u{f70e}",
   "align-box-bottom-left-filled":"\u{f70f}",
   "align-box-bottom-right-filled":"\u{f710}",
+  "align-box-center-bottom-filled":"\u{10557}",
   "align-box-center-middle-filled":"\u{f7d4}",
+  "align-box-center-stretch-filled":"\u{10556}",
+  "align-box-center-top-filled":"\u{10555}",
   "align-box-left-bottom-filled":"\u{f711}",
   "align-box-left-middle-filled":"\u{f712}",
+  "align-box-left-stretch-filled":"\u{10554}",
   "align-box-left-top-filled":"\u{f713}",
   "align-box-right-bottom-filled":"\u{f714}",
   "align-box-right-middle-filled":"\u{f7d5}",
+  "align-box-right-stretch-filled":"\u{10553}",
   "align-box-right-top-filled":"\u{f715}",
   "align-box-top-center-filled":"\u{f716}",
   "align-box-top-left-filled":"\u{f717}",
   "align-box-top-right-filled":"\u{f718}",
   "analyze-filled":"\u{f719}",
+  "aperture-filled":"\u{10552}",
   "app-window-filled":"\u{f71a}",
   "apple-filled":"\u{10017}",
   "apps-filled":"\u{f6f1}",
@@ -5180,12 +5638,15 @@
   "asset-filled":"\u{fe9d}",
   "atom-2-filled":"\u{f71b}",
   "automatic-gearbox-filled":"\u{1002a}",
+  "avocado-filled":"\u{10551}",
   "award-filled":"\u{f71c}",
   "baby-carriage-filled":"\u{fe9c}",
   "backspace-filled":"\u{f7dc}",
   "badge-filled":"\u{f667}",
+  "badge-2k-filled":"\u{10550}",
   "badge-3d-filled":"\u{fe9b}",
   "badge-4k-filled":"\u{fe9a}",
+  "badge-5k-filled":"\u{1054f}",
   "badge-8k-filled":"\u{fe99}",
   "badge-ad-filled":"\u{fe98}",
   "badge-ar-filled":"\u{fe97}",
@@ -5197,13 +5658,20 @@
   "badge-vr-filled":"\u{fe91}",
   "badge-wc-filled":"\u{fe90}",
   "badges-filled":"\u{f7dd}",
+  "ball-american-football-filled":"\u{1054e}",
+  "ball-basketball-filled":"\u{1054d}",
   "ball-bowling-filled":"\u{101c5}",
+  "ball-tennis-filled":"\u{1054c}",
+  "ball-volleyball-filled":"\u{1054b}",
   "balloon-filled":"\u{fa84}",
   "ballpen-filled":"\u{fa85}",
+  "ban-filled":"\u{1054a}",
+  "banana-filled":"\u{10549}",
   "bandage-filled":"\u{f7de}",
   "barbell-filled":"\u{fe8f}",
   "barrier-block-filled":"\u{fe8e}",
   "basket-filled":"\u{f7df}",
+  "bat-filled":"\u{10548}",
   "bath-filled":"\u{f71d}",
   "battery-filled":"\u{f668}",
   "battery-1-filled":"\u{f71e}",
@@ -5216,6 +5684,7 @@
   "battery-vertical-2-filled":"\u{10027}",
   "battery-vertical-3-filled":"\u{10026}",
   "battery-vertical-4-filled":"\u{10025}",
+  "battery-vertical-charging-filled":"\u{10547}",
   "bed-filled":"\u{f7e0}",
   "bed-flat-filled":"\u{fe8d}",
   "beer-filled":"\u{f7e1}",
@@ -5232,13 +5701,16 @@
   "binoculars-filled":"\u{ff0b}",
   "biohazard-filled":"\u{fe8c}",
   "blade-filled":"\u{f7e2}",
+  "bleach-chlorine-filled":"\u{10546}",
   "blender-filled":"\u{10022}",
   "blob-filled":"\u{feb1}",
+  "blur-filled":"\u{10545}",
   "bolt-filled":"\u{10021}",
   "bomb-filled":"\u{fa86}",
   "bone-filled":"\u{fe8b}",
   "bong-filled":"\u{10020}",
   "book-filled":"\u{fa87}",
+  "book-2-filled":"\u{10544}",
   "bookmark-filled":"\u{fa88}",
   "bookmarks-filled":"\u{fb1f}",
   "boom-filled":"\u{fe8a}",
@@ -5249,6 +5721,7 @@
   "bowl-filled":"\u{fb22}",
   "bowl-chopsticks-filled":"\u{fe88}",
   "bowl-spoon-filled":"\u{fe87}",
+  "box-filled":"\u{10542}",
   "box-align-bottom-filled":"\u{fa8a}",
   "box-align-bottom-left-filled":"\u{fa8b}",
   "box-align-bottom-right-filled":"\u{fa8c}",
@@ -5257,6 +5730,7 @@
   "box-align-top-filled":"\u{fa8f}",
   "box-align-top-left-filled":"\u{fa90}",
   "box-align-top-right-filled":"\u{fa91}",
+  "box-model-2-filled":"\u{10543}",
   "box-multiple-filled":"\u{1001f}",
   "brand-angular-filled":"\u{10095}",
   "brand-apple-filled":"\u{fd74}",
@@ -5275,6 +5749,7 @@
   "brand-patreon-filled":"\u{fcff}",
   "brand-paypal-filled":"\u{f7e9}",
   "brand-pinterest-filled":"\u{1008f}",
+  "brand-signal-filled":"\u{1027b}",
   "brand-sketch-filled":"\u{1008e}",
   "brand-snapchat-filled":"\u{1008d}",
   "brand-spotify-filled":"\u{fe86}",
@@ -5296,14 +5771,20 @@
   "briefcase-filled":"\u{fd00}",
   "briefcase-2-filled":"\u{fe84}",
   "brightness-filled":"\u{fe82}",
+  "brightness-2-filled":"\u{10541}",
   "brightness-auto-filled":"\u{fe83}",
   "brightness-down-filled":"\u{fb23}",
+  "brightness-half-filled":"\u{10540}",
   "brightness-up-filled":"\u{fb24}",
+  "browser-filled":"\u{1053d}",
+  "browser-check-filled":"\u{1053f}",
+  "browser-x-filled":"\u{1053e}",
   "bubble-filled":"\u{fec3}",
   "bubble-text-filled":"\u{100a5}",
   "bug-filled":"\u{fd01}",
   "building-bridge-2-filled":"\u{10189}",
   "building-broadcast-tower-filled":"\u{fe81}",
+  "building-castle-filled":"\u{1053c}",
   "bulb-filled":"\u{f66a}",
   "bus-filled":"\u{100ff}",
   "butterfly-filled":"\u{10016}",
@@ -5314,6 +5795,8 @@
   "calendar-month-filled":"\u{100b8}",
   "calendar-week-filled":"\u{100b7}",
   "camera-filled":"\u{fa37}",
+  "camera-rotate-filled":"\u{1053b}",
+  "camera-selfie-filled":"\u{1053a}",
   "campfire-filled":"\u{fb28}",
   "candle-filled":"\u{fc23}",
   "cannabis-filled":"\u{10015}",
@@ -5323,6 +5806,7 @@
   "car-filled":"\u{1004c}",
   "car-4wd-filled":"\u{1001e}",
   "car-crane-filled":"\u{100fe}",
+  "car-door-filled":"\u{10539}",
   "car-fan-filled":"\u{1001d}",
   "car-suv-filled":"\u{1004d}",
   "carambola-filled":"\u{10014}",
@@ -5339,12 +5823,16 @@
   "carousel-vertical-filled":"\u{fa93}",
   "cash-banknote-filled":"\u{fe80}",
   "category-filled":"\u{fb2e}",
+  "category-2-filled":"\u{10538}",
+  "cell-signal-1-filled":"\u{10537}",
   "charging-pile-filled":"\u{1001b}",
   "chart-area-filled":"\u{f66b}",
   "chart-area-line-filled":"\u{f66c}",
   "chart-bubble-filled":"\u{f66d}",
   "chart-candle-filled":"\u{f66e}",
   "chart-donut-filled":"\u{f66f}",
+  "chart-donut-2-filled":"\u{10536}",
+  "chart-donut-3-filled":"\u{10535}",
   "chart-dots-filled":"\u{fd04}",
   "chart-dots-2-filled":"\u{100dd}",
   "chart-dots-3-filled":"\u{100dc}",
@@ -5354,6 +5842,7 @@
   "chart-pie-2-filled":"\u{100da}",
   "chart-pie-3-filled":"\u{100d9}",
   "chart-pie-4-filled":"\u{100d8}",
+  "chart-treemap-filled":"\u{10534}",
   "check-filled":"\u{101e6}",
   "chef-hat-filled":"\u{100d7}",
   "cherry-filled":"\u{f728}",
@@ -5365,6 +5854,7 @@
   "chess-rook-filled":"\u{f72e}",
   "chevron-down-filled":"\u{101e5}",
   "chevron-right-filled":"\u{101e4}",
+  "chocolate-filled":"\u{10533}",
   "christmas-tree-filled":"\u{1001a}",
   "circle-filled":"\u{f671}",
   "circle-arrow-down-filled":"\u{f6f4}",
@@ -5375,6 +5865,7 @@
   "circle-arrow-up-filled":"\u{f6fe}",
   "circle-arrow-up-left-filled":"\u{f6ff}",
   "circle-arrow-up-right-filled":"\u{f701}",
+  "circle-asterisk-filled":"\u{10532}",
   "circle-caret-down-filled":"\u{100d6}",
   "circle-caret-left-filled":"\u{100d5}",
   "circle-caret-right-filled":"\u{100d4}",
@@ -5389,6 +5880,8 @@
   "circle-chevrons-right-filled":"\u{100ed}",
   "circle-chevrons-up-filled":"\u{100ec}",
   "circle-dot-filled":"\u{f705}",
+  "circle-half-2-filled":"\u{10531}",
+  "circle-heart-filled":"\u{10530}",
   "circle-key-filled":"\u{f706}",
   "circle-letter-a-filled":"\u{fe7f}",
   "circle-letter-b-filled":"\u{fe7e}",
@@ -5416,6 +5909,7 @@
   "circle-letter-x-filled":"\u{fe68}",
   "circle-letter-y-filled":"\u{fe67}",
   "circle-letter-z-filled":"\u{fe66}",
+  "circle-minus-filled":"\u{1052f}",
   "circle-number-0-filled":"\u{f72f}",
   "circle-number-1-filled":"\u{f730}",
   "circle-number-2-filled":"\u{f731}",
@@ -5426,9 +5920,14 @@
   "circle-number-7-filled":"\u{f736}",
   "circle-number-8-filled":"\u{f737}",
   "circle-number-9-filled":"\u{f738}",
+  "circle-pause-filled":"\u{1052e}",
   "circle-percentage-filled":"\u{fed5}",
+  "circle-play-filled":"\u{1052d}",
   "circle-plus-filled":"\u{fef9}",
+  "circle-plus-minus-filled":"\u{1052c}",
   "circle-rectangle-filled":"\u{ff63}",
+  "circle-stop-filled":"\u{1052b}",
+  "circle-triangle-filled":"\u{1052a}",
   "circle-x-filled":"\u{f739}",
   "circles-filled":"\u{f672}",
   "click-filled":"\u{101e3}",
@@ -5442,6 +5941,7 @@
   "clipboard-typography-filled":"\u{100e8}",
   "clipboard-x-filled":"\u{100cd}",
   "clock-filled":"\u{f73a}",
+  "clock-2-filled":"\u{10529}",
   "clock-hour-1-filled":"\u{fe65}",
   "clock-hour-10-filled":"\u{fe64}",
   "clock-hour-11-filled":"\u{fe63}",
@@ -5474,12 +5974,14 @@
   "columns-2-filled":"\u{10187}",
   "columns-3-filled":"\u{10186}",
   "compass-filled":"\u{fd10}",
+  "components-filled":"\u{10528}",
   "cone-filled":"\u{fe58}",
   "cone-2-filled":"\u{fe59}",
   "confetti-filled":"\u{10185}",
   "container-filled":"\u{10184}",
   "contrast-filled":"\u{fe56}",
   "contrast-2-filled":"\u{fe57}",
+  "cooker-filled":"\u{10527}",
   "cookie-filled":"\u{fe54}",
   "cookie-man-filled":"\u{fe55}",
   "copy-filled":"\u{101e2}",
@@ -5489,6 +5991,12 @@
   "copy-x-filled":"\u{fe50}",
   "copyleft-filled":"\u{f73b}",
   "copyright-filled":"\u{f73c}",
+  "creative-commons-filled":"\u{10521}",
+  "creative-commons-by-filled":"\u{10526}",
+  "creative-commons-nc-filled":"\u{10525}",
+  "creative-commons-nd-filled":"\u{10524}",
+  "creative-commons-sa-filled":"\u{10523}",
+  "creative-commons-zero-filled":"\u{10522}",
   "credit-card-filled":"\u{fd11}",
   "crop-1-1-filled":"\u{fe4f}",
   "crop-16-9-filled":"\u{fe4e}",
@@ -5499,9 +6007,17 @@
   "crop-portrait-filled":"\u{fe49}",
   "cross-filled":"\u{f675}",
   "crown-filled":"\u{101c4}",
+  "cube-unfolded-filled":"\u{10520}",
   "current-location-filled":"\u{10125}",
   "dashboard-filled":"\u{10019}",
   "database-filled":"\u{101e1}",
+  "decagram-filled":"\u{1051f}",
+  "dental-filled":"\u{1051d}",
+  "dental-broken-filled":"\u{1051e}",
+  "device-3d-camera-filled":"\u{1051c}",
+  "device-airpods-filled":"\u{1051a}",
+  "device-airpods-case-filled":"\u{1051b}",
+  "device-airtag-filled":"\u{10519}",
   "device-cctv-filled":"\u{1004b}",
   "device-desktop-filled":"\u{1004a}",
   "device-floppy-filled":"\u{101e0}",
@@ -5511,8 +6027,17 @@
   "device-heart-monitor-filled":"\u{fa38}",
   "device-imac-filled":"\u{10048}",
   "device-ipad-filled":"\u{10047}",
+  "device-ipad-horizontal-filled":"\u{10518}",
   "device-mobile-filled":"\u{fa39}",
+  "device-mobile-charging-filled":"\u{10517}",
+  "device-mobile-rotated-filled":"\u{10516}",
   "device-remote-filled":"\u{10046}",
+  "device-screen-filled":"\u{10515}",
+  "device-sd-card-filled":"\u{10514}",
+  "device-sim-filled":"\u{10510}",
+  "device-sim-1-filled":"\u{10513}",
+  "device-sim-2-filled":"\u{10512}",
+  "device-sim-3-filled":"\u{10511}",
   "device-speaker-filled":"\u{10045}",
   "device-tablet-filled":"\u{fa3a}",
   "device-tv-filled":"\u{10043}",
@@ -5536,7 +6061,9 @@
   "directions-filled":"\u{1003f}",
   "disc-filled":"\u{1003e}",
   "discount-filled":"\u{1003d}",
+  "door-hanger-filled":"\u{1050f}",
   "dots-filled":"\u{101dd}",
+  "dots-circle-horizontal-filled":"\u{1050e}",
   "dots-vertical-filled":"\u{101de}",
   "download-filled":"\u{101dc}",
   "drop-circle-filled":"\u{10137}",
@@ -5546,6 +6073,7 @@
   "droplets-filled":"\u{100c9}",
   "dual-screen-filled":"\u{10136}",
   "dumpling-filled":"\u{10135}",
+  "e-passport-filled":"\u{1050d}",
   "ease-in-control-point-filled":"\u{10174}",
   "ease-in-out-control-points-filled":"\u{10173}",
   "ease-out-control-point-filled":"\u{10172}",
@@ -5554,6 +6082,8 @@
   "egg-cracked-filled":"\u{10012}",
   "egg-fried-filled":"\u{10134}",
   "elevator-filled":"\u{1003c}",
+  "email-stamp-filled":"\u{1050c}",
+  "empathize-filled":"\u{1050b}",
   "engine-filled":"\u{100fc}",
   "escalator-filled":"\u{10131}",
   "escalator-down-filled":"\u{10133}",
@@ -5574,7 +6104,12 @@
   "ferry-filled":"\u{100fb}",
   "fidget-spinner-filled":"\u{1011f}",
   "file-filled":"\u{f747}",
+  "file-alert-filled":"\u{1050a}",
   "file-analytics-filled":"\u{10171}",
+  "file-arrow-left-filled":"\u{10509}",
+  "file-arrow-right-filled":"\u{10508}",
+  "file-barcode-filled":"\u{10507}",
+  "file-chart-filled":"\u{10506}",
   "file-check-filled":"\u{1012e}",
   "file-code-filled":"\u{10170}",
   "file-code-2-filled":"\u{1012d}",
@@ -5587,6 +6122,7 @@
   "file-dots-filled":"\u{1016e}",
   "file-download-filled":"\u{1012a}",
   "file-euro-filled":"\u{1019a}",
+  "file-excel-filled":"\u{10505}",
   "file-function-filled":"\u{1016d}",
   "file-horizontal-filled":"\u{1011c}",
   "file-info-filled":"\u{1016c}",
@@ -5598,6 +6134,7 @@
   "file-pencil-filled":"\u{10198}",
   "file-percent-filled":"\u{10128}",
   "file-phone-filled":"\u{10127}",
+  "file-plus-filled":"\u{10504}",
   "file-power-filled":"\u{10118}",
   "file-rss-filled":"\u{10126}",
   "file-sad-filled":"\u{10117}",
@@ -5605,6 +6142,7 @@
   "file-settings-filled":"\u{10196}",
   "file-signal-filled":"\u{10195}",
   "file-smile-filled":"\u{10116}",
+  "file-spreadsheet-filled":"\u{10503}",
   "file-star-filled":"\u{10115}",
   "file-text-filled":"\u{10114}",
   "file-time-filled":"\u{10194}",
@@ -5612,6 +6150,7 @@
   "file-unknown-filled":"\u{10193}",
   "file-upload-filled":"\u{10192}",
   "file-vector-filled":"\u{10191}",
+  "file-word-filled":"\u{10502}",
   "file-x-filled":"\u{f748}",
   "files-filled":"\u{10190}",
   "filter-filled":"\u{fc27}",
@@ -5624,17 +6163,27 @@
   "flare-filled":"\u{100c5}",
   "flask-filled":"\u{fd13}",
   "flask-2-filled":"\u{fd12}",
+  "flip-flops-filled":"\u{10501}",
   "flower-filled":"\u{10010}",
   "folder-filled":"\u{f749}",
   "folder-open-filled":"\u{101c3}",
+  "folder-root-filled":"\u{10500}",
   "folders-filled":"\u{100c4}",
+  "footsteps-filled":"\u{104ff}",
   "forbid-filled":"\u{fc29}",
   "forbid-2-filled":"\u{fc28}",
   "fountain-filled":"\u{fc2a}",
+  "free-rights-filled":"\u{104fe}",
+  "freeze-column-filled":"\u{104fd}",
+  "freeze-row-filled":"\u{104fb}",
+  "freeze-row-column-filled":"\u{104fc}",
+  "fridge-filled":"\u{104fa}",
+  "frustum-filled":"\u{104f9}",
   "function-filled":"\u{fc2b}",
   "garden-cart-filled":"\u{100c3}",
   "gas-station-filled":"\u{100fa}",
   "gauge-filled":"\u{fc2c}",
+  "gender-agender-filled":"\u{104f8}",
   "ghost-filled":"\u{f74b}",
   "ghost-2-filled":"\u{f74a}",
   "ghost-3-filled":"\u{100a4}",
@@ -5663,6 +6212,7 @@
   "help-square-rounded-filled":"\u{fa41}",
   "help-triangle-filled":"\u{fa42}",
   "hexagon-filled":"\u{f67d}",
+  "hexagon-asterisk-filled":"\u{104f7}",
   "hexagon-letter-a-filled":"\u{fe47}",
   "hexagon-letter-b-filled":"\u{fe46}",
   "hexagon-letter-c-filled":"\u{fe45}",
@@ -5701,12 +6251,22 @@
   "hexagon-number-8-filled":"\u{f754}",
   "hexagon-number-9-filled":"\u{f755}",
   "hexagon-plus-filled":"\u{fe2c}",
-  "home-filled":"\u{fe2b}",
+  "hexagonal-pyramid-filled":"\u{104f6}",
+  "highlight-filled":"\u{104f5}",
+  "home-filled":"\u{102b3}",
   "home-2-filled":"\u{101d7}",
+  "horseshoe-filled":"\u{104f4}",
+  "hospital-filled":"\u{104f3}",
   "hospital-circle-filled":"\u{fed2}",
+  "hotel-service-filled":"\u{104f2}",
   "hourglass-filled":"\u{f756}",
+  "hourglass-empty-filled":"\u{104f1}",
+  "hourglass-high-filled":"\u{104f0}",
+  "hourglass-low-filled":"\u{104ef}",
   "icons-filled":"\u{10070}",
   "id-filled":"\u{101d6}",
+  "id-badge-filled":"\u{104ee}",
+  "inbox-filled":"\u{104ed}",
   "info-circle-filled":"\u{f6d8}",
   "info-hexagon-filled":"\u{fa43}",
   "info-octagon-filled":"\u{fa44}",
@@ -5726,6 +6286,7 @@
   "ironing-2-filled":"\u{1006e}",
   "ironing-3-filled":"\u{1006d}",
   "ironing-steam-filled":"\u{1006c}",
+  "irregular-polyhedron-filled":"\u{104ec}",
   "jetpack-filled":"\u{fe29}",
   "jewish-star-filled":"\u{f67e}",
   "key-filled":"\u{fe28}",
@@ -5742,6 +6303,8 @@
   "laurel-wreath-1-filled":"\u{10169}",
   "laurel-wreath-2-filled":"\u{10168}",
   "laurel-wreath-3-filled":"\u{10167}",
+  "layers-difference-filled":"\u{104eb}",
+  "layers-union-filled":"\u{104ea}",
   "layout-filled":"\u{fe17}",
   "layout-2-filled":"\u{fe27}",
   "layout-align-bottom-filled":"\u{fe26}",
@@ -5755,7 +6318,10 @@
   "layout-bottombar-filled":"\u{fc37}",
   "layout-bottombar-collapse-filled":"\u{fc35}",
   "layout-bottombar-expand-filled":"\u{fc36}",
+  "layout-bottombar-inactive-filled":"\u{104e9}",
   "layout-cards-filled":"\u{fe20}",
+  "layout-collage-filled":"\u{104e8}",
+  "layout-columns-filled":"\u{104e7}",
   "layout-dashboard-filled":"\u{fe1f}",
   "layout-distribute-horizontal-filled":"\u{fe1e}",
   "layout-distribute-vertical-filled":"\u{fe1d}",
@@ -5765,16 +6331,23 @@
   "layout-navbar-filled":"\u{fc3a}",
   "layout-navbar-collapse-filled":"\u{fc38}",
   "layout-navbar-expand-filled":"\u{fc39}",
+  "layout-navbar-inactive-filled":"\u{104e6}",
+  "layout-rows-filled":"\u{104e5}",
   "layout-sidebar-filled":"\u{fe18}",
+  "layout-sidebar-inactive-filled":"\u{104e4}",
   "layout-sidebar-left-collapse-filled":"\u{fc3b}",
   "layout-sidebar-left-expand-filled":"\u{fc3c}",
   "layout-sidebar-right-filled":"\u{fe19}",
   "layout-sidebar-right-collapse-filled":"\u{fc3d}",
   "layout-sidebar-right-expand-filled":"\u{fc3e}",
+  "layout-sidebar-right-inactive-filled":"\u{104e3}",
   "leaf-filled":"\u{101c2}",
   "lego-filled":"\u{fe16}",
   "lemon-2-filled":"\u{100bf}",
+  "lens-concave-filled":"\u{104e2}",
+  "lens-convex-filled":"\u{104e1}",
   "library-filled":"\u{10180}",
+  "library-photo-filled":"\u{104e0}",
   "library-plus-filled":"\u{10181}",
   "lifebuoy-filled":"\u{100be}",
   "link-filled":"\u{101d5}",
@@ -5785,6 +6358,7 @@
   "live-view-filled":"\u{100a1}",
   "location-filled":"\u{f67f}",
   "lock-filled":"\u{fe15}",
+  "lock-square-filled":"\u{104df}",
   "lock-square-rounded-filled":"\u{f6da}",
   "lungs-filled":"\u{fe14}",
   "macro-filled":"\u{fe13}",
@@ -5793,15 +6367,29 @@
   "mail-opened-filled":"\u{fa48}",
   "man-filled":"\u{fe11}",
   "manual-gearbox-filled":"\u{fe10}",
+  "map-filled":"\u{104d9}",
+  "map-east-filled":"\u{104de}",
+  "map-north-filled":"\u{104dd}",
   "map-pin-filled":"\u{f680}",
+  "map-pins-filled":"\u{104dc}",
+  "map-route-filled":"\u{104db}",
+  "map-west-filled":"\u{104da}",
+  "markdown-filled":"\u{104d8}",
+  "mask-filled":"\u{104d7}",
   "medical-cross-filled":"\u{f681}",
+  "medical-cross-circle-filled":"\u{104d6}",
   "meeple-filled":"\u{100a0}",
   "melon-filled":"\u{1000e}",
   "menu-2-filled":"\u{101d1}",
+  "mesh-filled":"\u{104d5}",
   "message-filled":"\u{fecd}",
   "message-2-filled":"\u{1009f}",
   "message-chatbot-filled":"\u{fed0}",
   "message-circle-filled":"\u{fecf}",
+  "message-dots-filled":"\u{104d4}",
+  "message-forward-filled":"\u{104d3}",
+  "message-language-filled":"\u{104d2}",
+  "message-reply-filled":"\u{104d1}",
   "message-report-filled":"\u{fece}",
   "messages-filled":"\u{101d0}",
   "meteor-filled":"\u{1000d}",
@@ -5813,49 +6401,112 @@
   "military-rank-filled":"\u{ff5e}",
   "milk-filled":"\u{1000b}",
   "mood-angry-filled":"\u{ff0a}",
-  "mood-confuzed-filled":"\u{f7f2}",
+  "mood-annoyed-filled":"\u{104cf}",
+  "mood-annoyed-2-filled":"\u{104d0}",
+  "mood-confused-filled":"\u{f7f2}",
   "mood-crazy-happy-filled":"\u{ff09}",
   "mood-empty-filled":"\u{f7f3}",
   "mood-happy-filled":"\u{f7f4}",
   "mood-kid-filled":"\u{f7f5}",
+  "mood-look-down-filled":"\u{104ce}",
+  "mood-look-left-filled":"\u{104cd}",
+  "mood-look-right-filled":"\u{104cc}",
+  "mood-look-up-filled":"\u{104cb}",
+  "mood-nervous-filled":"\u{104ca}",
   "mood-neutral-filled":"\u{f7f6}",
   "mood-sad-filled":"\u{f7f7}",
+  "mood-sad-2-filled":"\u{104c9}",
+  "mood-sad-dizzy-filled":"\u{104c8}",
+  "mood-sad-squint-filled":"\u{104c7}",
+  "mood-sick-filled":"\u{104c6}",
+  "mood-silence-filled":"\u{104c5}",
+  "mood-sing-filled":"\u{104c4}",
   "mood-smile-filled":"\u{f7f8}",
+  "mood-smile-beam-filled":"\u{104c3}",
+  "mood-smile-dizzy-filled":"\u{104c2}",
+  "mood-surprised-filled":"\u{104c1}",
+  "mood-tongue-filled":"\u{104be}",
+  "mood-tongue-wink-filled":"\u{104bf}",
+  "mood-tongue-wink-2-filled":"\u{104c0}",
+  "mood-unamused-filled":"\u{104bd}",
+  "mood-wink-filled":"\u{104bb}",
+  "mood-wink-2-filled":"\u{104bc}",
   "mood-wrrr-filled":"\u{ff08}",
+  "mood-xd-filled":"\u{104ba}",
   "moon-filled":"\u{f684}",
   "motorbike-filled":"\u{100f8}",
   "mountain-filled":"\u{1000a}",
   "mouse-filled":"\u{fb2f}",
+  "mouse-2-filled":"\u{104b9}",
+  "moustache-filled":"\u{104b8}",
+  "movie-filled":"\u{104b7}",
   "mug-filled":"\u{10009}",
   "mushroom-filled":"\u{f7f9}",
   "navigation-filled":"\u{f685}",
+  "needle-filled":"\u{104b6}",
+  "nfc-filled":"\u{104b5}",
+  "no-copyright-filled":"\u{104b4}",
+  "no-creative-commons-filled":"\u{104b3}",
+  "no-derivatives-filled":"\u{104b2}",
+  "noise-reduction-filled":"\u{104b1}",
+  "notes-filled":"\u{104b0}",
   "nurse-filled":"\u{1009e}",
+  "nut-filled":"\u{104af}",
   "octagon-filled":"\u{f686}",
   "octagon-minus-filled":"\u{1017f}",
   "octagon-plus-filled":"\u{1017e}",
+  "olympic-torch-filled":"\u{104ae}",
+  "opacity-filled":"\u{104ad}",
+  "outbound-filled":"\u{104ac}",
   "oval-filled":"\u{f687}",
   "oval-vertical-filled":"\u{f688}",
+  "package-filled":"\u{104ab}",
   "pacman-filled":"\u{101c1}",
   "paint-filled":"\u{f75f}",
   "palette-filled":"\u{1009d}",
   "panorama-horizontal-filled":"\u{fecc}",
   "panorama-vertical-filled":"\u{fecb}",
+  "parking-filled":"\u{1041c}",
   "parking-circle-filled":"\u{feca}",
   "paw-filled":"\u{f689}",
+  "peace-filled":"\u{104aa}",
   "pencil-filled":"\u{101cf}",
+  "pencil-cancel-filled":"\u{104a9}",
+  "pencil-pin-filled":"\u{104a8}",
+  "pencil-spark-filled":"\u{104a7}",
   "pennant-filled":"\u{f68b}",
   "pennant-2-filled":"\u{f68a}",
   "pentagon-filled":"\u{f68c}",
+  "pentagon-number-0-filled":"\u{104a6}",
+  "pentagon-number-1-filled":"\u{104a5}",
+  "pentagon-number-2-filled":"\u{104a4}",
+  "pentagon-number-3-filled":"\u{104a3}",
+  "pentagon-number-4-filled":"\u{104a2}",
+  "pentagon-number-5-filled":"\u{104a1}",
+  "pentagon-number-6-filled":"\u{104a0}",
+  "pentagon-number-7-filled":"\u{1049f}",
+  "pentagon-number-8-filled":"\u{1049e}",
+  "pentagon-number-9-filled":"\u{1049d}",
+  "pentagon-x-filled":"\u{1049c}",
+  "perspective-filled":"\u{1049b}",
   "phone-filled":"\u{fa49}",
   "phone-call-filled":"\u{101c0}",
   "phone-calling-filled":"\u{101bf}",
   "phone-check-filled":"\u{101be}",
   "phone-x-filled":"\u{101bd}",
   "photo-filled":"\u{fa4a}",
+  "photo-circle-filled":"\u{1049a}",
+  "photo-compare-filled":"\u{1041b}",
+  "photo-hexagon-filled":"\u{10499}",
+  "photo-pentagon-filled":"\u{10498}",
+  "photo-square-rounded-filled":"\u{10497}",
+  "piano-filled":"\u{10496}",
   "picture-in-picture-filled":"\u{fec1}",
   "picture-in-picture-top-filled":"\u{fec2}",
   "pig-filled":"\u{1010a}",
   "pill-filled":"\u{ff07}",
+  "pillow-filled":"\u{10495}",
+  "pills-filled":"\u{10494}",
   "pin-filled":"\u{f68d}",
   "pinned-filled":"\u{f68e}",
   "pizza-filled":"\u{10008}",
@@ -5889,25 +6540,43 @@
   "player-track-next-filled":"\u{f696}",
   "player-track-prev-filled":"\u{f697}",
   "playlist-filled":"\u{101b7}",
+  "playstation-circle-filled":"\u{10493}",
+  "playstation-square-filled":"\u{10492}",
+  "playstation-triangle-filled":"\u{10491}",
+  "playstation-x-filled":"\u{10490}",
   "plus-filled":"\u{101ce}",
   "point-filled":"\u{f698}",
   "pointer-filled":"\u{fb30}",
+  "pointer-2-filled":"\u{1048f}",
+  "pokeball-filled":"\u{1048e}",
   "polaroid-filled":"\u{fa4b}",
   "poo-filled":"\u{fec9}",
+  "premium-rights-filled":"\u{1048d}",
   "presentation-filled":"\u{ff5c}",
   "presentation-analytics-filled":"\u{ff5d}",
   "puzzle-filled":"\u{f699}",
+  "puzzle-2-filled":"\u{1048c}",
   "quote-filled":"\u{1009c}",
   "radar-filled":"\u{fe0d}",
   "radioactive-filled":"\u{f760}",
+  "rating-12-plus-filled":"\u{1048b}",
+  "rating-14-plus-filled":"\u{1048a}",
+  "rating-16-plus-filled":"\u{10489}",
+  "rating-18-plus-filled":"\u{10488}",
+  "rating-21-plus-filled":"\u{10487}",
   "receipt-filled":"\u{ff06}",
+  "receipt-2-filled":"\u{10486}",
+  "receipt-bitcoin-filled":"\u{10485}",
   "receipt-dollar-filled":"\u{1017d}",
   "receipt-euro-filled":"\u{1017c}",
   "receipt-pound-filled":"\u{1017b}",
+  "receipt-refund-filled":"\u{10484}",
   "receipt-rupee-filled":"\u{1017a}",
   "receipt-yen-filled":"\u{10179}",
   "receipt-yuan-filled":"\u{10178}",
   "rectangle-filled":"\u{f69a}",
+  "rectangle-rounded-bottom-filled":"\u{10483}",
+  "rectangle-rounded-top-filled":"\u{10482}",
   "rectangle-vertical-filled":"\u{f69b}",
   "registered-filled":"\u{1018f}",
   "relation-many-to-many-filled":"\u{fe0c}",
@@ -5916,39 +6585,77 @@
   "replace-filled":"\u{f69c}",
   "report-analytics-filled":"\u{101b6}",
   "report-money-filled":"\u{101b5}",
+  "road-sign-filled":"\u{10481}",
+  "roller-skating-filled":"\u{10480}",
   "rollercoaster-filled":"\u{100f7}",
   "rosette-filled":"\u{f69d}",
+  "rosette-asterisk-filled":"\u{1047f}",
   "rosette-discount-filled":"\u{ff05}",
   "rosette-discount-check-filled":"\u{f746}",
+  "rosette-number-0-filled":"\u{1047e}",
+  "rosette-number-1-filled":"\u{1047d}",
+  "rosette-number-2-filled":"\u{1047c}",
+  "rosette-number-3-filled":"\u{1047b}",
+  "rosette-number-4-filled":"\u{1047a}",
+  "rosette-number-5-filled":"\u{10479}",
+  "rosette-number-6-filled":"\u{10478}",
+  "rosette-number-7-filled":"\u{10477}",
+  "rosette-number-8-filled":"\u{10476}",
+  "rosette-number-9-filled":"\u{10475}",
+  "ruler-filled":"\u{10472}",
+  "ruler-2-filled":"\u{10474}",
+  "ruler-3-filled":"\u{10473}",
   "salad-filled":"\u{10007}",
   "satellite-filled":"\u{101b4}",
   "scale-filled":"\u{101cd}",
+  "scale-outline-filled":"\u{10471}",
   "school-filled":"\u{101cc}",
   "scuba-diving-tank-filled":"\u{ff04}",
   "search-filled":"\u{101cb}",
+  "secret-phrases-filled":"\u{10470}",
   "section-filled":"\u{fe09}",
   "seedling-filled":"\u{10006}",
+  "select-filled":"\u{1046f}",
   "send-filled":"\u{101ca}",
+  "send-2-filled":"\u{1046e}",
+  "server-filled":"\u{1046c}",
+  "server-2-filled":"\u{1046d}",
   "settings-filled":"\u{f69e}",
+  "settings-2-filled":"\u{1046b}",
+  "settings-ai-filled":"\u{1046a}",
+  "settings-automation-filled":"\u{10469}",
+  "shadow-filled":"\u{10468}",
+  "share-3-filled":"\u{10467}",
   "shield-filled":"\u{f69f}",
   "shield-check-filled":"\u{f761}",
   "shield-checkered-filled":"\u{f762}",
+  "shield-chevron-filled":"\u{10466}",
   "shield-half-filled":"\u{f357}",
   "shield-lock-filled":"\u{f763}",
   "shirt-filled":"\u{f6a0}",
+  "shirt-sport-filled":"\u{10465}",
   "shopping-cart-filled":"\u{fc3f}",
   "sign-left-filled":"\u{f6a1}",
   "sign-right-filled":"\u{f6a2}",
   "sitemap-filled":"\u{1006b}",
+  "skew-x-filled":"\u{10464}",
+  "skew-y-filled":"\u{10463}",
+  "skull-filled":"\u{10462}",
+  "slice-filled":"\u{10461}",
+  "smart-home-filled":"\u{10460}",
   "sort-ascending-2-filled":"\u{ff5b}",
   "sort-ascending-shapes-filled":"\u{ff5a}",
   "sort-descending-2-filled":"\u{ff59}",
   "sort-descending-shapes-filled":"\u{ff58}",
   "soup-filled":"\u{fe08}",
   "spade-filled":"\u{f6a3}",
+  "sparkle-filled":"\u{1045e}",
+  "sparkle-2-filled":"\u{1045f}",
   "sparkles-filled":"\u{101b2}",
   "sparkles-2-filled":"\u{101b3}",
   "speedboat-filled":"\u{100f6}",
+  "sphere-filled":"\u{1045c}",
+  "sphere-2-filled":"\u{1045d}",
   "spider-filled":"\u{10109}",
   "square-filled":"\u{fc40}",
   "square-arrow-down-filled":"\u{fb31}",
@@ -5976,6 +6683,10 @@
   "square-f7-filled":"\u{f775}",
   "square-f8-filled":"\u{f776}",
   "square-f9-filled":"\u{f777}",
+  "square-forbid-filled":"\u{1045a}",
+  "square-forbid-2-filled":"\u{1045b}",
+  "square-half-filled":"\u{10459}",
+  "square-key-filled":"\u{10458}",
   "square-letter-a-filled":"\u{fe07}",
   "square-letter-b-filled":"\u{fe06}",
   "square-letter-c-filled":"\u{fe05}",
@@ -6013,7 +6724,12 @@
   "square-number-7-filled":"\u{f76a}",
   "square-number-8-filled":"\u{f76b}",
   "square-number-9-filled":"\u{f76c}",
+  "square-percentage-filled":"\u{10457}",
+  "square-plus-filled":"\u{10456}",
   "square-rotated-filled":"\u{f6a4}",
+  "square-rotated-asterisk-filled":"\u{10455}",
+  "square-rotated-forbid-filled":"\u{10453}",
+  "square-rotated-forbid-2-filled":"\u{10454}",
   "square-rounded-filled":"\u{f6a5}",
   "square-rounded-arrow-down-filled":"\u{f6db}",
   "square-rounded-arrow-left-filled":"\u{f6dc}",
@@ -6065,6 +6781,7 @@
   "square-rounded-number-7-filled":"\u{f77f}",
   "square-rounded-number-8-filled":"\u{f780}",
   "square-rounded-number-9-filled":"\u{f781}",
+  "square-rounded-percentage-filled":"\u{10452}",
   "square-rounded-plus-filled":"\u{f6e8}",
   "square-rounded-x-filled":"\u{f6e9}",
   "square-x-filled":"\u{fb41}",
@@ -6076,6 +6793,7 @@
   "star-half-filled":"\u{f6a7}",
   "stars-filled":"\u{f6a8}",
   "steering-wheel-filled":"\u{ff03}",
+  "subtitles-filled":"\u{10451}",
   "sun-filled":"\u{f6a9}",
   "sun-high-filled":"\u{10108}",
   "sun-low-filled":"\u{10107}",
@@ -6088,20 +6806,38 @@
   "swipe-right-filled":"\u{ff55}",
   "swipe-up-filled":"\u{ff54}",
   "table-filled":"\u{f782}",
+  "table-column-filled":"\u{10450}",
+  "table-row-filled":"\u{1044f}",
   "tag-filled":"\u{ff02}",
+  "tag-starred-filled":"\u{1044e}",
   "tags-filled":"\u{ff01}",
+  "tags-chevron-down-filled":"\u{1044d}",
+  "tags-chevron-left-filled":"\u{1044c}",
+  "tags-chevron-right-filled":"\u{1044b}",
+  "tags-chevron-up-filled":"\u{1044a}",
+  "target-filled":"\u{10449}",
+  "tax-filled":"\u{10446}",
+  "tax-euro-filled":"\u{10448}",
+  "tax-pound-filled":"\u{10447}",
+  "temperature-filled":"\u{10445}",
   "temperature-minus-filled":"\u{10103}",
   "temperature-plus-filled":"\u{10102}",
   "template-filled":"\u{10177}",
+  "terminal-2-filled":"\u{10444}",
   "test-pipe-2-filled":"\u{ff53}",
   "thumb-down-filled":"\u{f6aa}",
   "thumb-up-filled":"\u{f6ab}",
   "ticket-filled":"\u{101c9}",
   "tilt-shift-filled":"\u{fec7}",
+  "time-duration-60-filled":"\u{10443}",
   "timeline-event-filled":"\u{fd18}",
   "toggle-left-filled":"\u{fec0}",
   "toggle-right-filled":"\u{febf}",
+  "tool-filled":"\u{10442}",
   "tools-kitchen-2-filled":"\u{101c8}",
+  "tooltip-filled":"\u{10441}",
+  "tower-filled":"\u{10440}",
+  "traffic-lights-filled":"\u{1043f}",
   "train-filled":"\u{100f5}",
   "transform-filled":"\u{f6ac}",
   "transition-bottom-filled":"\u{fdd0}",
@@ -6110,26 +6846,59 @@
   "transition-top-filled":"\u{fdcd}",
   "trash-filled":"\u{f783}",
   "trash-x-filled":"\u{f784}",
+  "treasure-chest-filled":"\u{1043e}",
   "triangle-filled":"\u{f6ad}",
   "triangle-inverted-filled":"\u{f6ae}",
+  "triangle-minus-filled":"\u{1043d}",
+  "triangle-plus-filled":"\u{1043c}",
   "triangle-square-circle-filled":"\u{fb42}",
   "trolley-filled":"\u{100f4}",
   "trophy-filled":"\u{f6af}",
   "truck-filled":"\u{100f3}",
+  "typeface-filled":"\u{1043b}",
   "ufo-filled":"\u{10165}",
   "umbrella-filled":"\u{f6b0}",
   "user-filled":"\u{fd19}",
+  "user-pentagon-filled":"\u{1043a}",
+  "user-square-filled":"\u{10438}",
+  "user-square-rounded-filled":"\u{10439}",
+  "ux-circle-filled":"\u{10437}",
+  "vacuum-cleaner-filled":"\u{10436}",
+  "vault-filled":"\u{10435}",
   "versions-filled":"\u{f6b1}",
   "video-filled":"\u{1009b}",
   "video-minus-filled":"\u{1018e}",
   "video-plus-filled":"\u{1018d}",
+  "viewfinder-filled":"\u{10434}",
+  "vignette-filled":"\u{10433}",
+  "vocabulary-filled":"\u{10432}",
+  "volume-4-filled":"\u{10431}",
+  "wall-filled":"\u{10430}",
+  "wand-filled":"\u{1042f}",
+  "wash-dry-1-filled":"\u{1042e}",
+  "wash-dry-2-filled":"\u{1042d}",
+  "wash-dry-3-filled":"\u{1042c}",
+  "wash-dry-a-filled":"\u{1042b}",
+  "wash-dry-dip-filled":"\u{1042a}",
+  "wash-dry-f-filled":"\u{10429}",
+  "wash-dry-flat-filled":"\u{10428}",
+  "wash-dry-hang-filled":"\u{10427}",
+  "wash-dry-p-filled":"\u{10426}",
+  "wash-dry-shade-filled":"\u{10425}",
+  "wash-dry-w-filled":"\u{10424}",
+  "wash-machine-filled":"\u{10423}",
+  "wash-tumble-dry-filled":"\u{10422}",
+  "wheel-filled":"\u{10421}",
   "windmill-filled":"\u{f6b2}",
+  "window-filled":"\u{10420}",
   "windsock-filled":"\u{1009a}",
   "woman-filled":"\u{fdcc}",
   "world-filled":"\u{101c7}",
+  "world-latitude-filled":"\u{1041f}",
   "writing-filled":"\u{1018b}",
   "writing-sign-filled":"\u{1018c}",
   "x-filled":"\u{101c6}",
+  "x-mark-filled":"\u{1041e}",
   "xbox-a-filled":"\u{fdcb}",
   "xbox-b-filled":"\u{fdca}",
   "xbox-x-filled":"\u{fdc9}",
@@ -6148,7 +6917,8 @@
   "zoom-out-area-filled":"\u{fdc2}",
   "zoom-pan-filled":"\u{fdc1}",
   "zoom-question-filled":"\u{fdc0}",
-  "zoom-scan-filled":"\u{fdbf}"
+  "zoom-scan-filled":"\u{fdbf}",
+  "zsh-filled":"\u{1041d}"
 )
 
 #let ti-a-b = tabler-icon.with("\u{ec36}")
@@ -6182,8 +6952,10 @@
 #let ti-adjustments-dollar = tabler-icon.with("\u{f800}")
 #let ti-adjustments-down = tabler-icon.with("\u{f801}")
 #let ti-adjustments-exclamation = tabler-icon.with("\u{f802}")
+#let ti-adjustments-flame = tabler-icon.with("\u{102f6}")
 #let ti-adjustments-heart = tabler-icon.with("\u{f803}")
 #let ti-adjustments-horizontal = tabler-icon.with("\u{ec38}")
+#let ti-adjustments-key = tabler-icon.with("\u{102f5}")
 #let ti-adjustments-minus = tabler-icon.with("\u{f804}")
 #let ti-adjustments-off = tabler-icon.with("\u{f0a8}")
 #let ti-adjustments-pause = tabler-icon.with("\u{f805}")
@@ -6206,6 +6978,8 @@
 #let ti-air-conditioning = tabler-icon.with("\u{f3a2}")
 #let ti-air-conditioning-disabled = tabler-icon.with("\u{f542}")
 #let ti-air-traffic-control = tabler-icon.with("\u{fb01}")
+#let ti-airpods-l = tabler-icon.with("\u{102a0}")
+#let ti-airpods-r = tabler-icon.with("\u{1029f}")
 #let ti-alarm = tabler-icon.with("\u{ea04}")
 #let ti-alarm-average = tabler-icon.with("\u{fc9e}")
 #let ti-alarm-minus = tabler-icon.with("\u{f630}")
@@ -6247,17 +7021,24 @@
 #let ti-align-box-top-left = tabler-icon.with("\u{f53a}")
 #let ti-align-box-top-right = tabler-icon.with("\u{f53b}")
 #let ti-align-center = tabler-icon.with("\u{ea07}")
-#let ti-align-justified = tabler-icon.with("\u{ea08}")
+#let ti-align-center-justified = tabler-icon.with("\u{103f8}")
 #let ti-align-left = tabler-icon.with("\u{ea09}")
 #let ti-align-left-2 = tabler-icon.with("\u{ff00}")
+#let ti-align-left-justified = tabler-icon.with("\u{ea08}")
 #let ti-align-right = tabler-icon.with("\u{ea0a}")
-#let ti-align-right-2 = tabler-icon.with("\u{feff}")
+#let ti-align-right-2 = tabler-icon.with("\u{1028e}")
+#let ti-align-right-justified = tabler-icon.with("\u{103f7}")
 #let ti-alpha = tabler-icon.with("\u{f543}")
 #let ti-alphabet-arabic = tabler-icon.with("\u{ff2f}")
 #let ti-alphabet-bangla = tabler-icon.with("\u{ff2e}")
+#let ti-alphabet-chinese = tabler-icon.with("\u{102c5}")
 #let ti-alphabet-cyrillic = tabler-icon.with("\u{f1df}")
+#let ti-alphabet-devanagari = tabler-icon.with("\u{102c4}")
+#let ti-alphabet-ethiopic = tabler-icon.with("\u{102c3}")
+#let ti-alphabet-georgian = tabler-icon.with("\u{102c2}")
 #let ti-alphabet-greek = tabler-icon.with("\u{f1e0}")
 #let ti-alphabet-hebrew = tabler-icon.with("\u{ff2d}")
+#let ti-alphabet-japanese = tabler-icon.with("\u{102c1}")
 #let ti-alphabet-korean = tabler-icon.with("\u{ff2c}")
 #let ti-alphabet-latin = tabler-icon.with("\u{f1e1}")
 #let ti-alphabet-polish = tabler-icon.with("\u{101b1}")
@@ -6288,12 +7069,17 @@
 #let ti-api-book = tabler-icon.with("\u{1020b}")
 #let ti-api-off = tabler-icon.with("\u{f0f8}")
 #let ti-app-window = tabler-icon.with("\u{efe6}")
+#let ti-app-window-bottom = tabler-icon.with("\u{10278}")
+#let ti-app-window-bottom-left = tabler-icon.with("\u{1027a}")
+#let ti-app-window-bottom-right = tabler-icon.with("\u{10279}")
+#let ti-app-window-center = tabler-icon.with("\u{10277}")
 #let ti-apple = tabler-icon.with("\u{ef21}")
 #let ti-apps = tabler-icon.with("\u{ebb6}")
 #let ti-apps-off = tabler-icon.with("\u{f0ac}")
 #let ti-archery-arrow = tabler-icon.with("\u{fc55}")
 #let ti-archive = tabler-icon.with("\u{ea0b}")
 #let ti-archive-off = tabler-icon.with("\u{f0ad}")
+#let ti-archive-restore = tabler-icon.with("\u{102d8}")
 #let ti-armchair = tabler-icon.with("\u{ef9e}")
 #let ti-armchair-2 = tabler-icon.with("\u{efe7}")
 #let ti-armchair-2-off = tabler-icon.with("\u{f3bd}")
@@ -6361,6 +7147,7 @@
 #let ti-arrow-elbow-left = tabler-icon.with("\u{f9ed}")
 #let ti-arrow-elbow-right = tabler-icon.with("\u{f9ee}")
 #let ti-arrow-fork = tabler-icon.with("\u{f04a}")
+#let ti-arrow-fork-triple = tabler-icon.with("\u{10276}")
 #let ti-arrow-forward = tabler-icon.with("\u{ea17}")
 #let ti-arrow-forward-up = tabler-icon.with("\u{eb78}")
 #let ti-arrow-forward-up-double = tabler-icon.with("\u{f9ef}")
@@ -6387,9 +7174,13 @@
 #let ti-arrow-merge-left = tabler-icon.with("\u{f23c}")
 #let ti-arrow-merge-right = tabler-icon.with("\u{f23d}")
 #let ti-arrow-move-down = tabler-icon.with("\u{f2ba}")
+#let ti-arrow-move-down-x = tabler-icon.with("\u{102f4}")
 #let ti-arrow-move-left = tabler-icon.with("\u{f2bb}")
+#let ti-arrow-move-left-x = tabler-icon.with("\u{102f3}")
 #let ti-arrow-move-right = tabler-icon.with("\u{f2bc}")
+#let ti-arrow-move-right-x = tabler-icon.with("\u{102f2}")
 #let ti-arrow-move-up = tabler-icon.with("\u{f2bd}")
+#let ti-arrow-move-up-x = tabler-icon.with("\u{102f1}")
 #let ti-arrow-narrow-down = tabler-icon.with("\u{ea1a}")
 #let ti-arrow-narrow-down-dashed = tabler-icon.with("\u{10068}")
 #let ti-arrow-narrow-left = tabler-icon.with("\u{ea1b}")
@@ -6580,7 +7371,9 @@
 #let ti-basket-dollar = tabler-icon.with("\u{fb49}")
 #let ti-basket-down = tabler-icon.with("\u{fb4a}")
 #let ti-basket-exclamation = tabler-icon.with("\u{fb4b}")
+#let ti-basket-flame = tabler-icon.with("\u{103f6}")
 #let ti-basket-heart = tabler-icon.with("\u{fb4c}")
+#let ti-basket-key = tabler-icon.with("\u{103f5}")
 #let ti-basket-minus = tabler-icon.with("\u{fb4d}")
 #let ti-basket-off = tabler-icon.with("\u{f0b6}")
 #let ti-basket-pause = tabler-icon.with("\u{fb4e}")
@@ -6589,6 +7382,7 @@
 #let ti-basket-question = tabler-icon.with("\u{fb51}")
 #let ti-basket-search = tabler-icon.with("\u{fb52}")
 #let ti-basket-share = tabler-icon.with("\u{fb53}")
+#let ti-basket-spark = tabler-icon.with("\u{103f4}")
 #let ti-basket-star = tabler-icon.with("\u{fb54}")
 #let ti-basket-up = tabler-icon.with("\u{fb55}")
 #let ti-basket-x = tabler-icon.with("\u{fb56}")
@@ -6618,10 +7412,12 @@
 #let ti-battery-vertical-exclamation = tabler-icon.with("\u{ff15}")
 #let ti-battery-vertical-off = tabler-icon.with("\u{ff14}")
 #let ti-beach = tabler-icon.with("\u{ef3d}")
+#let ti-beach-bag = tabler-icon.with("\u{102d7}")
 #let ti-beach-off = tabler-icon.with("\u{f0b7}")
 #let ti-bed = tabler-icon.with("\u{eb5c}")
 #let ti-bed-flat = tabler-icon.with("\u{fca1}")
 #let ti-bed-off = tabler-icon.with("\u{f100}")
+#let ti-bed-pin = tabler-icon.with("\u{1040a}")
 #let ti-beer = tabler-icon.with("\u{efa1}")
 #let ti-beer-off = tabler-icon.with("\u{f101}")
 #let ti-bell = tabler-icon.with("\u{ea35}")
@@ -6633,7 +7429,9 @@
 #let ti-bell-dollar = tabler-icon.with("\u{f817}")
 #let ti-bell-down = tabler-icon.with("\u{f818}")
 #let ti-bell-exclamation = tabler-icon.with("\u{f819}")
+#let ti-bell-flame = tabler-icon.with("\u{103f3}")
 #let ti-bell-heart = tabler-icon.with("\u{f81a}")
+#let ti-bell-key = tabler-icon.with("\u{103f2}")
 #let ti-bell-minus = tabler-icon.with("\u{ede2}")
 #let ti-bell-off = tabler-icon.with("\u{ece9}")
 #let ti-bell-pause = tabler-icon.with("\u{f81b}")
@@ -6645,6 +7443,7 @@
 #let ti-bell-school = tabler-icon.with("\u{f05e}")
 #let ti-bell-search = tabler-icon.with("\u{f81e}")
 #let ti-bell-share = tabler-icon.with("\u{f81f}")
+#let ti-bell-spark = tabler-icon.with("\u{103f1}")
 #let ti-bell-star = tabler-icon.with("\u{f820}")
 #let ti-bell-up = tabler-icon.with("\u{f821}")
 #let ti-bell-x = tabler-icon.with("\u{ede5}")
@@ -6653,6 +7452,7 @@
 #let ti-bible = tabler-icon.with("\u{efc4}")
 #let ti-bike = tabler-icon.with("\u{ea36}")
 #let ti-bike-off = tabler-icon.with("\u{f0b8}")
+#let ti-bike-pin = tabler-icon.with("\u{10409}")
 #let ti-binary = tabler-icon.with("\u{ee08}")
 #let ti-binary-off = tabler-icon.with("\u{f3c5}")
 #let ti-binary-tree = tabler-icon.with("\u{f5d4}")
@@ -6669,6 +7469,7 @@
 #let ti-blender = tabler-icon.with("\u{fca2}")
 #let ti-blind = tabler-icon.with("\u{101af}")
 #let ti-blob = tabler-icon.with("\u{feaf}")
+#let ti-blob-dashed = tabler-icon.with("\u{102c0}")
 #let ti-blockquote = tabler-icon.with("\u{ee09}")
 #let ti-blocks = tabler-icon.with("\u{100b2}")
 #let ti-bluetooth = tabler-icon.with("\u{ea37}")
@@ -6690,16 +7491,33 @@
 #let ti-bong-off = tabler-icon.with("\u{f3c7}")
 #let ti-book = tabler-icon.with("\u{ea39}")
 #let ti-book-2 = tabler-icon.with("\u{efc5}")
+#let ti-book-clone = tabler-icon.with("\u{102d6}")
 #let ti-book-download = tabler-icon.with("\u{f070}")
 #let ti-book-off = tabler-icon.with("\u{f0bc}")
 #let ti-book-upload = tabler-icon.with("\u{f071}")
 #let ti-bookmark = tabler-icon.with("\u{ea3a}")
 #let ti-bookmark-ai = tabler-icon.with("\u{fc8a}")
+#let ti-bookmark-bolt = tabler-icon.with("\u{103f0}")
+#let ti-bookmark-cancel = tabler-icon.with("\u{103ef}")
+#let ti-bookmark-check = tabler-icon.with("\u{103ee}")
+#let ti-bookmark-code = tabler-icon.with("\u{103ed}")
+#let ti-bookmark-cog = tabler-icon.with("\u{103ec}")
+#let ti-bookmark-dollar = tabler-icon.with("\u{103eb}")
+#let ti-bookmark-down = tabler-icon.with("\u{103ea}")
 #let ti-bookmark-edit = tabler-icon.with("\u{fa5e}")
+#let ti-bookmark-exclamation = tabler-icon.with("\u{103e9}")
+#let ti-bookmark-heart = tabler-icon.with("\u{103e8}")
 #let ti-bookmark-minus = tabler-icon.with("\u{fa5f}")
 #let ti-bookmark-off = tabler-icon.with("\u{eced}")
+#let ti-bookmark-pause = tabler-icon.with("\u{103e7}")
+#let ti-bookmark-pin = tabler-icon.with("\u{103e6}")
 #let ti-bookmark-plus = tabler-icon.with("\u{fa60}")
 #let ti-bookmark-question = tabler-icon.with("\u{fa61}")
+#let ti-bookmark-search = tabler-icon.with("\u{103e5}")
+#let ti-bookmark-share = tabler-icon.with("\u{103e4}")
+#let ti-bookmark-star = tabler-icon.with("\u{103e3}")
+#let ti-bookmark-up = tabler-icon.with("\u{103e2}")
+#let ti-bookmark-x = tabler-icon.with("\u{103e1}")
 #let ti-bookmarks = tabler-icon.with("\u{ed08}")
 #let ti-bookmarks-off = tabler-icon.with("\u{f0bd}")
 #let ti-books = tabler-icon.with("\u{eff2}")
@@ -6766,6 +7584,7 @@
 #let ti-box-off = tabler-icon.with("\u{f102}")
 #let ti-box-padding = tabler-icon.with("\u{ee18}")
 #let ti-braces = tabler-icon.with("\u{ebcc}")
+#let ti-braces-if = tabler-icon.with("\u{1056b}")
 #let ti-braces-off = tabler-icon.with("\u{f0bf}")
 #let ti-brackets = tabler-icon.with("\u{ebcd}")
 #let ti-brackets-angle = tabler-icon.with("\u{fcb2}")
@@ -6776,10 +7595,12 @@
 #let ti-brackets-off = tabler-icon.with("\u{f0c0}")
 #let ti-braille = tabler-icon.with("\u{f545}")
 #let ti-brain = tabler-icon.with("\u{f59f}")
+#let ti-brain-ai = tabler-icon.with("\u{1041a}")
+#let ti-brain-circuit = tabler-icon.with("\u{10419}")
 #let ti-brand-4chan = tabler-icon.with("\u{f494}")
 #let ti-brand-abstract = tabler-icon.with("\u{f495}")
 #let ti-brand-adobe = tabler-icon.with("\u{f0dc}")
-#let ti-brand-adobe-after-effect = tabler-icon.with("\u{ff2a}")
+#let ti-brand-adobe-after-effects = tabler-icon.with("\u{ff2a}")
 #let ti-brand-adobe-illustrator = tabler-icon.with("\u{ff29}")
 #let ti-brand-adobe-indesign = tabler-icon.with("\u{ff28}")
 #let ti-brand-adobe-photoshop = tabler-icon.with("\u{ff27}")
@@ -6799,6 +7620,7 @@
 #let ti-brand-android = tabler-icon.with("\u{ec16}")
 #let ti-brand-angular = tabler-icon.with("\u{ef6b}")
 #let ti-brand-ansible = tabler-icon.with("\u{fa70}")
+#let ti-brand-anthropic = tabler-icon.with("\u{1056a}")
 #let ti-brand-ao3 = tabler-icon.with("\u{f5e8}")
 #let ti-brand-appgallery = tabler-icon.with("\u{f231}")
 #let ti-brand-apple = tabler-icon.with("\u{ec17}")
@@ -6843,10 +7665,12 @@
 #let ti-brand-chrome = tabler-icon.with("\u{ec18}")
 #let ti-brand-cinema-4d = tabler-icon.with("\u{fa71}")
 #let ti-brand-citymapper = tabler-icon.with("\u{f5fc}")
+#let ti-brand-claude = tabler-icon.with("\u{10569}")
 #let ti-brand-cloudflare = tabler-icon.with("\u{fa4e}")
 #let ti-brand-codecov = tabler-icon.with("\u{f329}")
 #let ti-brand-codepen = tabler-icon.with("\u{ec6f}")
 #let ti-brand-codesandbox = tabler-icon.with("\u{ed6a}")
+#let ti-brand-cohere = tabler-icon.with("\u{10568}")
 #let ti-brand-cohost = tabler-icon.with("\u{f5d5}")
 #let ti-brand-coinbase = tabler-icon.with("\u{f209}")
 #let ti-brand-comedy-central = tabler-icon.with("\u{f217}")
@@ -6866,6 +7690,7 @@
 #let ti-brand-days-counter = tabler-icon.with("\u{f4d2}")
 #let ti-brand-dcos = tabler-icon.with("\u{f32a}")
 #let ti-brand-debian = tabler-icon.with("\u{ef57}")
+#let ti-brand-deepseek = tabler-icon.with("\u{10567}")
 #let ti-brand-deezer = tabler-icon.with("\u{f78b}")
 #let ti-brand-deliveroo = tabler-icon.with("\u{f4d3}")
 #let ti-brand-deno = tabler-icon.with("\u{f24f}")
@@ -6921,6 +7746,7 @@
 #let ti-brand-google-big-query = tabler-icon.with("\u{f612}")
 #let ti-brand-google-drive = tabler-icon.with("\u{ec1e}")
 #let ti-brand-google-fit = tabler-icon.with("\u{f297}")
+#let ti-brand-google-gemini = tabler-icon.with("\u{10566}")
 #let ti-brand-google-home = tabler-icon.with("\u{f601}")
 #let ti-brand-google-maps = tabler-icon.with("\u{fa4f}")
 #let ti-brand-google-one = tabler-icon.with("\u{f232}")
@@ -6931,6 +7757,7 @@
 #let ti-brand-graphql = tabler-icon.with("\u{f32c}")
 #let ti-brand-gravatar = tabler-icon.with("\u{edcc}")
 #let ti-brand-grindr = tabler-icon.with("\u{f20d}")
+#let ti-brand-grok = tabler-icon.with("\u{10565}")
 #let ti-brand-guardian = tabler-icon.with("\u{f4fb}")
 #let ti-brand-gumroad = tabler-icon.with("\u{f5d6}")
 #let ti-brand-hackerrank = tabler-icon.with("\u{ff23}")
@@ -6939,6 +7766,7 @@
 #let ti-brand-hexo = tabler-icon.with("\u{fa50}")
 #let ti-brand-hipchat = tabler-icon.with("\u{edcd}")
 #let ti-brand-html5 = tabler-icon.with("\u{ed6c}")
+#let ti-brand-hugging-face = tabler-icon.with("\u{10564}")
 #let ti-brand-inertia = tabler-icon.with("\u{f34a}")
 #let ti-brand-infakt = tabler-icon.with("\u{1020a}")
 #let ti-brand-instagram = tabler-icon.with("\u{ec20}")
@@ -6947,7 +7775,7 @@
 #let ti-brand-javascript = tabler-icon.with("\u{ef0c}")
 #let ti-brand-jira = tabler-icon.with("\u{10231}")
 #let ti-brand-juejin = tabler-icon.with("\u{f7b0}")
-#let ti-brand-kako-talk = tabler-icon.with("\u{fd2d}")
+#let ti-brand-kakao-talk = tabler-icon.with("\u{fd2d}")
 #let ti-brand-kbin = tabler-icon.with("\u{fad0}")
 #let ti-brand-kick = tabler-icon.with("\u{fa23}")
 #let ti-brand-kickstarter = tabler-icon.with("\u{edce}")
@@ -6974,8 +7802,10 @@
 #let ti-brand-messenger = tabler-icon.with("\u{ec71}")
 #let ti-brand-meta = tabler-icon.with("\u{efb0}")
 #let ti-brand-metabrainz = tabler-icon.with("\u{ff12}")
+#let ti-brand-midjourney = tabler-icon.with("\u{10563}")
 #let ti-brand-minecraft = tabler-icon.with("\u{faef}")
 #let ti-brand-miniprogram = tabler-icon.with("\u{f602}")
+#let ti-brand-misskey = tabler-icon.with("\u{102d5}")
 #let ti-brand-mixpanel = tabler-icon.with("\u{f397}")
 #let ti-brand-monday = tabler-icon.with("\u{f219}")
 #let ti-brand-mongodb = tabler-icon.with("\u{f613}")
@@ -7026,6 +7856,7 @@
 #let ti-brand-pushover = tabler-icon.with("\u{f20e}")
 #let ti-brand-python = tabler-icon.with("\u{ed01}")
 #let ti-brand-qq = tabler-icon.with("\u{f606}")
+#let ti-brand-qwen = tabler-icon.with("\u{10562}")
 #let ti-brand-radix-ui = tabler-icon.with("\u{f790}")
 #let ti-brand-react = tabler-icon.with("\u{f34c}")
 #let ti-brand-react-native = tabler-icon.with("\u{ef73}")
@@ -7043,6 +7874,7 @@
 #let ti-brand-sharik = tabler-icon.with("\u{f4dc}")
 #let ti-brand-shazam = tabler-icon.with("\u{edd6}")
 #let ti-brand-shopee = tabler-icon.with("\u{f252}")
+#let ti-brand-signal = tabler-icon.with("\u{10275}")
 #let ti-brand-sketch = tabler-icon.with("\u{ec24}")
 #let ti-brand-skype = tabler-icon.with("\u{ed02}")
 #let ti-brand-slack = tabler-icon.with("\u{ec72}")
@@ -7055,6 +7887,7 @@
 #let ti-brand-spacehey = tabler-icon.with("\u{f4fc}")
 #let ti-brand-speedtest = tabler-icon.with("\u{fa77}")
 #let ti-brand-spotify = tabler-icon.with("\u{ed03}")
+#let ti-brand-stability-ai = tabler-icon.with("\u{10561}")
 #let ti-brand-stackoverflow = tabler-icon.with("\u{ef58}")
 #let ti-brand-stackshare = tabler-icon.with("\u{f607}")
 #let ti-brand-steam = tabler-icon.with("\u{ed6f}")
@@ -7108,6 +7941,7 @@
 #let ti-brand-valorant = tabler-icon.with("\u{f39f}")
 #let ti-brand-vechain = tabler-icon.with("\u{10242}")
 #let ti-brand-vercel = tabler-icon.with("\u{ef24}")
+#let ti-brand-viber = tabler-icon.with("\u{102d4}")
 #let ti-brand-vimeo = tabler-icon.with("\u{ed06}")
 #let ti-brand-vinted = tabler-icon.with("\u{f20f}")
 #let ti-brand-visa = tabler-icon.with("\u{f380}")
@@ -7156,6 +7990,7 @@
 #let ti-briefcase = tabler-icon.with("\u{ea46}")
 #let ti-briefcase-2 = tabler-icon.with("\u{fb03}")
 #let ti-briefcase-off = tabler-icon.with("\u{f3cc}")
+#let ti-briefcase-pin = tabler-icon.with("\u{10408}")
 #let ti-brightness = tabler-icon.with("\u{eb7f}")
 #let ti-brightness-2 = tabler-icon.with("\u{ee19}")
 #let ti-brightness-auto = tabler-icon.with("\u{fd99}")
@@ -7191,36 +8026,54 @@
 #let ti-building-airport = tabler-icon.with("\u{ffa9}")
 #let ti-building-arch = tabler-icon.with("\u{ea49}")
 #let ti-building-bank = tabler-icon.with("\u{ebe2}")
+#let ti-building-bolt = tabler-icon.with("\u{103e0}")
 #let ti-building-bridge = tabler-icon.with("\u{ea4b}")
 #let ti-building-bridge-2 = tabler-icon.with("\u{ea4a}")
 #let ti-building-broadcast-tower = tabler-icon.with("\u{f4be}")
 #let ti-building-burj-al-arab = tabler-icon.with("\u{ff50}")
+#let ti-building-cancel = tabler-icon.with("\u{103df}")
 #let ti-building-carousel = tabler-icon.with("\u{ed87}")
 #let ti-building-castle = tabler-icon.with("\u{ed88}")
+#let ti-building-check = tabler-icon.with("\u{103de}")
 #let ti-building-church = tabler-icon.with("\u{ea4c}")
 #let ti-building-circus = tabler-icon.with("\u{f4bf}")
+#let ti-building-code = tabler-icon.with("\u{103dd}")
 #let ti-building-cog = tabler-icon.with("\u{10062}")
 #let ti-building-community = tabler-icon.with("\u{ebf6}")
 #let ti-building-cottage = tabler-icon.with("\u{ee1b}")
+#let ti-building-dollar = tabler-icon.with("\u{103dc}")
+#let ti-building-down = tabler-icon.with("\u{103db}")
 #let ti-building-eiffel-tower = tabler-icon.with("\u{10251}")
 #let ti-building-estate = tabler-icon.with("\u{f5a5}")
+#let ti-building-exclamation = tabler-icon.with("\u{103da}")
 #let ti-building-factory = tabler-icon.with("\u{ee1c}")
 #let ti-building-factory-2 = tabler-icon.with("\u{f082}")
 #let ti-building-fortress = tabler-icon.with("\u{ed89}")
+#let ti-building-heart = tabler-icon.with("\u{103d9}")
 #let ti-building-hospital = tabler-icon.with("\u{ea4d}")
+#let ti-building-hospital-pin = tabler-icon.with("\u{10407}")
 #let ti-building-lighthouse = tabler-icon.with("\u{ed8a}")
 #let ti-building-minus = tabler-icon.with("\u{10061}")
 #let ti-building-monument = tabler-icon.with("\u{ed26}")
 #let ti-building-mosque = tabler-icon.with("\u{fa57}")
 #let ti-building-off = tabler-icon.with("\u{fefd}")
+#let ti-building-pause = tabler-icon.with("\u{103d8}")
 #let ti-building-pavilion = tabler-icon.with("\u{ebf7}")
+#let ti-building-pin = tabler-icon.with("\u{103d7}")
 #let ti-building-plus = tabler-icon.with("\u{10060}")
+#let ti-building-question = tabler-icon.with("\u{103d6}")
+#let ti-building-search = tabler-icon.with("\u{103d5}")
+#let ti-building-share = tabler-icon.with("\u{103d4}")
 #let ti-building-skyscraper = tabler-icon.with("\u{ec39}")
 #let ti-building-stadium = tabler-icon.with("\u{f641}")
+#let ti-building-star = tabler-icon.with("\u{103d3}")
 #let ti-building-store = tabler-icon.with("\u{ea4e}")
+#let ti-building-store-pin = tabler-icon.with("\u{10406}")
 #let ti-building-tunnel = tabler-icon.with("\u{f5a6}")
+#let ti-building-up = tabler-icon.with("\u{103d2}")
 #let ti-building-warehouse = tabler-icon.with("\u{ebe3}")
 #let ti-building-wind-turbine = tabler-icon.with("\u{f4c0}")
+#let ti-building-x = tabler-icon.with("\u{103d1}")
 #let ti-buildings = tabler-icon.with("\u{ff40}")
 #let ti-bulb = tabler-icon.with("\u{ea51}")
 #let ti-bulb-off = tabler-icon.with("\u{ea50}")
@@ -7228,6 +8081,7 @@
 #let ti-burger = tabler-icon.with("\u{fcb4}")
 #let ti-bus = tabler-icon.with("\u{ebe4}")
 #let ti-bus-off = tabler-icon.with("\u{f3ce}")
+#let ti-bus-pin = tabler-icon.with("\u{10405}")
 #let ti-bus-stop = tabler-icon.with("\u{f2d4}")
 #let ti-businessplan = tabler-icon.with("\u{ee1e}")
 #let ti-butterfly = tabler-icon.with("\u{efd9}")
@@ -7251,7 +8105,9 @@
 #let ti-calendar-due = tabler-icon.with("\u{f621}")
 #let ti-calendar-event = tabler-icon.with("\u{ea52}")
 #let ti-calendar-exclamation = tabler-icon.with("\u{f829}")
+#let ti-calendar-flame = tabler-icon.with("\u{103d0}")
 #let ti-calendar-heart = tabler-icon.with("\u{f82a}")
+#let ti-calendar-key = tabler-icon.with("\u{103cf}")
 #let ti-calendar-minus = tabler-icon.with("\u{ebb9}")
 #let ti-calendar-month = tabler-icon.with("\u{fd2f}")
 #let ti-calendar-off = tabler-icon.with("\u{ee1f}")
@@ -7264,6 +8120,7 @@
 #let ti-calendar-search = tabler-icon.with("\u{f82e}")
 #let ti-calendar-share = tabler-icon.with("\u{f82f}")
 #let ti-calendar-smile = tabler-icon.with("\u{fd1e}")
+#let ti-calendar-spark = tabler-icon.with("\u{103ce}")
 #let ti-calendar-star = tabler-icon.with("\u{f830}")
 #let ti-calendar-stats = tabler-icon.with("\u{ee20}")
 #let ti-calendar-time = tabler-icon.with("\u{ee21}")
@@ -7282,7 +8139,9 @@
 #let ti-camera-dollar = tabler-icon.with("\u{f838}")
 #let ti-camera-down = tabler-icon.with("\u{f839}")
 #let ti-camera-exclamation = tabler-icon.with("\u{f83a}")
+#let ti-camera-flame = tabler-icon.with("\u{102f0}")
 #let ti-camera-heart = tabler-icon.with("\u{f83b}")
+#let ti-camera-key = tabler-icon.with("\u{102ef}")
 #let ti-camera-minus = tabler-icon.with("\u{ec3a}")
 #let ti-camera-moon = tabler-icon.with("\u{ffa6}")
 #let ti-camera-off = tabler-icon.with("\u{ecee}")
@@ -7328,6 +8187,7 @@
 #let ti-car-lifter = tabler-icon.with("\u{1024f}")
 #let ti-car-off = tabler-icon.with("\u{f0c7}")
 #let ti-car-off-road = tabler-icon.with("\u{10230}")
+#let ti-car-pin = tabler-icon.with("\u{10404}")
 #let ti-car-suspension = tabler-icon.with("\u{1022f}")
 #let ti-car-suv = tabler-icon.with("\u{fc8b}")
 #let ti-car-turbine = tabler-icon.with("\u{f4fd}")
@@ -7348,21 +8208,54 @@
 #let ti-carrot-off = tabler-icon.with("\u{f3d0}")
 #let ti-cash = tabler-icon.with("\u{ea55}")
 #let ti-cash-banknote = tabler-icon.with("\u{ee25}")
+#let ti-cash-banknote-bolt = tabler-icon.with("\u{103cd}")
+#let ti-cash-banknote-cancel = tabler-icon.with("\u{103cc}")
+#let ti-cash-banknote-check = tabler-icon.with("\u{103cb}")
+#let ti-cash-banknote-code = tabler-icon.with("\u{103ca}")
+#let ti-cash-banknote-cog = tabler-icon.with("\u{103c9}")
+#let ti-cash-banknote-dollar = tabler-icon.with("\u{103c8}")
+#let ti-cash-banknote-down = tabler-icon.with("\u{103c7}")
 #let ti-cash-banknote-edit = tabler-icon.with("\u{10149}")
+#let ti-cash-banknote-exclamation = tabler-icon.with("\u{103c6}")
 #let ti-cash-banknote-heart = tabler-icon.with("\u{10148}")
 #let ti-cash-banknote-minus = tabler-icon.with("\u{10147}")
 #let ti-cash-banknote-move = tabler-icon.with("\u{10145}")
 #let ti-cash-banknote-move-back = tabler-icon.with("\u{10146}")
 #let ti-cash-banknote-off = tabler-icon.with("\u{ee24}")
+#let ti-cash-banknote-pause = tabler-icon.with("\u{103c5}")
+#let ti-cash-banknote-pin = tabler-icon.with("\u{103c4}")
 #let ti-cash-banknote-plus = tabler-icon.with("\u{10144}")
+#let ti-cash-banknote-question = tabler-icon.with("\u{103c3}")
+#let ti-cash-banknote-search = tabler-icon.with("\u{103c2}")
+#let ti-cash-banknote-share = tabler-icon.with("\u{103c1}")
+#let ti-cash-banknote-star = tabler-icon.with("\u{103c0}")
+#let ti-cash-banknote-up = tabler-icon.with("\u{103bf}")
+#let ti-cash-banknote-x = tabler-icon.with("\u{103be}")
+#let ti-cash-bolt = tabler-icon.with("\u{103bd}")
+#let ti-cash-cancel = tabler-icon.with("\u{103bc}")
+#let ti-cash-check = tabler-icon.with("\u{103bb}")
+#let ti-cash-code = tabler-icon.with("\u{103ba}")
+#let ti-cash-cog = tabler-icon.with("\u{103b9}")
+#let ti-cash-coin = tabler-icon.with("\u{1029e}")
+#let ti-cash-dollar = tabler-icon.with("\u{103b8}")
+#let ti-cash-down = tabler-icon.with("\u{103b7}")
 #let ti-cash-edit = tabler-icon.with("\u{10143}")
+#let ti-cash-exclamation = tabler-icon.with("\u{103b6}")
 #let ti-cash-heart = tabler-icon.with("\u{10142}")
 #let ti-cash-minus = tabler-icon.with("\u{10141}")
 #let ti-cash-move = tabler-icon.with("\u{1013f}")
 #let ti-cash-move-back = tabler-icon.with("\u{10140}")
 #let ti-cash-off = tabler-icon.with("\u{f105}")
+#let ti-cash-pause = tabler-icon.with("\u{103b5}")
+#let ti-cash-pin = tabler-icon.with("\u{103b4}")
 #let ti-cash-plus = tabler-icon.with("\u{1013e}")
+#let ti-cash-question = tabler-icon.with("\u{103b3}")
 #let ti-cash-register = tabler-icon.with("\u{fee6}")
+#let ti-cash-search = tabler-icon.with("\u{103b2}")
+#let ti-cash-share = tabler-icon.with("\u{103b1}")
+#let ti-cash-star = tabler-icon.with("\u{103b0}")
+#let ti-cash-up = tabler-icon.with("\u{103af}")
+#let ti-cash-x = tabler-icon.with("\u{103ae}")
 #let ti-cast = tabler-icon.with("\u{ea56}")
 #let ti-cast-off = tabler-icon.with("\u{f0c9}")
 #let ti-cat = tabler-icon.with("\u{f65b}")
@@ -7411,6 +8304,7 @@
 #let ti-chart-dots-2 = tabler-icon.with("\u{f097}")
 #let ti-chart-dots-3 = tabler-icon.with("\u{f098}")
 #let ti-chart-funnel = tabler-icon.with("\u{fef5}")
+#let ti-chart-gantt = tabler-icon.with("\u{10418}")
 #let ti-chart-grid-dots = tabler-icon.with("\u{f4c2}")
 #let ti-chart-histogram = tabler-icon.with("\u{f65c}")
 #let ti-chart-infographic = tabler-icon.with("\u{ee30}")
@@ -7564,6 +8458,7 @@
 #let ti-circle-half = tabler-icon.with("\u{ee3f}")
 #let ti-circle-half-2 = tabler-icon.with("\u{eff3}")
 #let ti-circle-half-vertical = tabler-icon.with("\u{ee3e}")
+#let ti-circle-heart = tabler-icon.with("\u{102bf}")
 #let ti-circle-key = tabler-icon.with("\u{f633}")
 #let ti-circle-letter-a = tabler-icon.with("\u{f441}")
 #let ti-circle-letter-b = tabler-icon.with("\u{f442}")
@@ -7608,16 +8503,20 @@
 #let ti-circle-open-arrow-left = tabler-icon.with("\u{10208}")
 #let ti-circle-open-arrow-right = tabler-icon.with("\u{10207}")
 #let ti-circle-open-arrow-up = tabler-icon.with("\u{10206}")
+#let ti-circle-pause = tabler-icon.with("\u{102be}")
 #let ti-circle-percentage = tabler-icon.with("\u{fd7b}")
+#let ti-circle-play = tabler-icon.with("\u{102bd}")
 #let ti-circle-plus = tabler-icon.with("\u{ea69}")
 #let ti-circle-plus-2 = tabler-icon.with("\u{fc8d}")
 #let ti-circle-plus-minus = tabler-icon.with("\u{10205}")
 #let ti-circle-rectangle = tabler-icon.with("\u{f010}")
 #let ti-circle-rectangle-off = tabler-icon.with("\u{f0cd}")
 #let ti-circle-square = tabler-icon.with("\u{ece4}")
+#let ti-circle-stop = tabler-icon.with("\u{102bc}")
 #let ti-circle-triangle = tabler-icon.with("\u{f011}")
 #let ti-circle-x = tabler-icon.with("\u{ea6a}")
 #let ti-circles = tabler-icon.with("\u{ece5}")
+#let ti-circles-dots = tabler-icon.with("\u{10560}")
 #let ti-circles-relation = tabler-icon.with("\u{f4c3}")
 #let ti-circuit-ammeter = tabler-icon.with("\u{f271}")
 #let ti-circuit-battery = tabler-icon.with("\u{f272}")
@@ -7635,6 +8534,7 @@
 #let ti-circuit-motor = tabler-icon.with("\u{f27e}")
 #let ti-circuit-pushbutton = tabler-icon.with("\u{f27f}")
 #let ti-circuit-resistor = tabler-icon.with("\u{f280}")
+#let ti-circuit-resistor-iec = tabler-icon.with("\u{1055f}")
 #let ti-circuit-switch-closed = tabler-icon.with("\u{f281}")
 #let ti-circuit-switch-open = tabler-icon.with("\u{f282}")
 #let ti-circuit-voltmeter = tabler-icon.with("\u{f283}")
@@ -7671,6 +8571,7 @@
 #let ti-clock-down = tabler-icon.with("\u{f7c3}")
 #let ti-clock-edit = tabler-icon.with("\u{f547}")
 #let ti-clock-exclamation = tabler-icon.with("\u{f847}")
+#let ti-clock-flame = tabler-icon.with("\u{103ad}")
 #let ti-clock-heart = tabler-icon.with("\u{f7c4}")
 #let ti-clock-hour-1 = tabler-icon.with("\u{f313}")
 #let ti-clock-hour-10 = tabler-icon.with("\u{f314}")
@@ -7684,6 +8585,7 @@
 #let ti-clock-hour-7 = tabler-icon.with("\u{f31c}")
 #let ti-clock-hour-8 = tabler-icon.with("\u{f31d}")
 #let ti-clock-hour-9 = tabler-icon.with("\u{f31e}")
+#let ti-clock-key = tabler-icon.with("\u{103ac}")
 #let ti-clock-minus = tabler-icon.with("\u{f848}")
 #let ti-clock-off = tabler-icon.with("\u{f0cf}")
 #let ti-clock-pause = tabler-icon.with("\u{f548}")
@@ -7695,6 +8597,7 @@
 #let ti-clock-search = tabler-icon.with("\u{f7c7}")
 #let ti-clock-share = tabler-icon.with("\u{f84a}")
 #let ti-clock-shield = tabler-icon.with("\u{f7c8}")
+#let ti-clock-spark = tabler-icon.with("\u{103ab}")
 #let ti-clock-star = tabler-icon.with("\u{f7c9}")
 #let ti-clock-stop = tabler-icon.with("\u{f54b}")
 #let ti-clock-up = tabler-icon.with("\u{f7ca}")
@@ -7714,8 +8617,10 @@
 #let ti-cloud-down = tabler-icon.with("\u{f851}")
 #let ti-cloud-download = tabler-icon.with("\u{ea71}")
 #let ti-cloud-exclamation = tabler-icon.with("\u{f852}")
+#let ti-cloud-flame = tabler-icon.with("\u{103aa}")
 #let ti-cloud-fog = tabler-icon.with("\u{ecd9}")
 #let ti-cloud-heart = tabler-icon.with("\u{f853}")
+#let ti-cloud-key = tabler-icon.with("\u{103a9}")
 #let ti-cloud-lock = tabler-icon.with("\u{efdb}")
 #let ti-cloud-lock-open = tabler-icon.with("\u{efda}")
 #let ti-cloud-minus = tabler-icon.with("\u{f854}")
@@ -7729,6 +8634,7 @@
 #let ti-cloud-search = tabler-icon.with("\u{f859}")
 #let ti-cloud-share = tabler-icon.with("\u{f85a}")
 #let ti-cloud-snow = tabler-icon.with("\u{ea73}")
+#let ti-cloud-spark = tabler-icon.with("\u{103a8}")
 #let ti-cloud-star = tabler-icon.with("\u{f85b}")
 #let ti-cloud-storm = tabler-icon.with("\u{ea74}")
 #let ti-cloud-up = tabler-icon.with("\u{f85c}")
@@ -7752,6 +8658,7 @@
 #let ti-codeblock = tabler-icon.with("\u{101f4}")
 #let ti-coffee = tabler-icon.with("\u{ef0e}")
 #let ti-coffee-off = tabler-icon.with("\u{f106}")
+#let ti-coffee-pin = tabler-icon.with("\u{10403}")
 #let ti-coffin = tabler-icon.with("\u{f579}")
 #let ti-coin = tabler-icon.with("\u{eb82}")
 #let ti-coin-bitcoin = tabler-icon.with("\u{f2be}")
@@ -7776,7 +8683,9 @@
 #let ti-columns-1 = tabler-icon.with("\u{f6d4}")
 #let ti-columns-2 = tabler-icon.with("\u{f6d5}")
 #let ti-columns-3 = tabler-icon.with("\u{f6d6}")
+#let ti-columns-balanced = tabler-icon.with("\u{10417}")
 #let ti-columns-off = tabler-icon.with("\u{f0d4}")
+#let ti-columns-unbalanced = tabler-icon.with("\u{10416}")
 #let ti-comet = tabler-icon.with("\u{ec76}")
 #let ti-command = tabler-icon.with("\u{ea78}")
 #let ti-command-off = tabler-icon.with("\u{f3d7}")
@@ -7930,7 +8839,7 @@
 #let ti-currency-renminbi = tabler-icon.with("\u{ee64}")
 #let ti-currency-ripple = tabler-icon.with("\u{ee65}")
 #let ti-currency-riyal = tabler-icon.with("\u{ee66}")
-#let ti-currency-rubel = tabler-icon.with("\u{ee67}")
+#let ti-currency-ruble = tabler-icon.with("\u{ee67}")
 #let ti-currency-rufiyaa = tabler-icon.with("\u{f37a}")
 #let ti-currency-rupee = tabler-icon.with("\u{ebad}")
 #let ti-currency-rupee-nepalese = tabler-icon.with("\u{f37b}")
@@ -7959,8 +8868,13 @@
 #let ti-dashboard = tabler-icon.with("\u{ea87}")
 #let ti-dashboard-off = tabler-icon.with("\u{f3e1}")
 #let ti-database = tabler-icon.with("\u{ea88}")
+#let ti-database-bolt = tabler-icon.with("\u{103a7}")
+#let ti-database-cancel = tabler-icon.with("\u{103a6}")
+#let ti-database-check = tabler-icon.with("\u{103a5}")
+#let ti-database-code = tabler-icon.with("\u{103a4}")
 #let ti-database-cog = tabler-icon.with("\u{fa10}")
 #let ti-database-dollar = tabler-icon.with("\u{fa11}")
+#let ti-database-down = tabler-icon.with("\u{103a3}")
 #let ti-database-edit = tabler-icon.with("\u{fa12}")
 #let ti-database-exclamation = tabler-icon.with("\u{fa13}")
 #let ti-database-export = tabler-icon.with("\u{ee6e}")
@@ -7969,13 +8883,18 @@
 #let ti-database-leak = tabler-icon.with("\u{fa15}")
 #let ti-database-minus = tabler-icon.with("\u{fa16}")
 #let ti-database-off = tabler-icon.with("\u{ee70}")
+#let ti-database-pause = tabler-icon.with("\u{103a2}")
+#let ti-database-pin = tabler-icon.with("\u{103a1}")
 #let ti-database-plus = tabler-icon.with("\u{fa17}")
+#let ti-database-question = tabler-icon.with("\u{103a0}")
 #let ti-database-search = tabler-icon.with("\u{fa18}")
 #let ti-database-share = tabler-icon.with("\u{fa19}")
 #let ti-database-smile = tabler-icon.with("\u{fd9b}")
 #let ti-database-star = tabler-icon.with("\u{fa1a}")
+#let ti-database-up = tabler-icon.with("\u{1039f}")
 #let ti-database-x = tabler-icon.with("\u{fa1b}")
 #let ti-deaf = tabler-icon.with("\u{101ac}")
+#let ti-decagram = tabler-icon.with("\u{102d3}")
 #let ti-decimal = tabler-icon.with("\u{fa26}")
 #let ti-deer = tabler-icon.with("\u{f4c5}")
 #let ti-delta = tabler-icon.with("\u{f53c}")
@@ -8009,7 +8928,9 @@
 #let ti-device-desktop-dollar = tabler-icon.with("\u{f863}")
 #let ti-device-desktop-down = tabler-icon.with("\u{f864}")
 #let ti-device-desktop-exclamation = tabler-icon.with("\u{f865}")
+#let ti-device-desktop-flame = tabler-icon.with("\u{1039e}")
 #let ti-device-desktop-heart = tabler-icon.with("\u{f866}")
+#let ti-device-desktop-key = tabler-icon.with("\u{1039d}")
 #let ti-device-desktop-minus = tabler-icon.with("\u{f867}")
 #let ti-device-desktop-off = tabler-icon.with("\u{ee78}")
 #let ti-device-desktop-pause = tabler-icon.with("\u{f868}")
@@ -8018,6 +8939,7 @@
 #let ti-device-desktop-question = tabler-icon.with("\u{f86b}")
 #let ti-device-desktop-search = tabler-icon.with("\u{f86c}")
 #let ti-device-desktop-share = tabler-icon.with("\u{f86d}")
+#let ti-device-desktop-spark = tabler-icon.with("\u{1039c}")
 #let ti-device-desktop-star = tabler-icon.with("\u{f86e}")
 #let ti-device-desktop-up = tabler-icon.with("\u{f86f}")
 #let ti-device-desktop-x = tabler-icon.with("\u{f870}")
@@ -8035,7 +8957,9 @@
 #let ti-device-imac-dollar = tabler-icon.with("\u{f876}")
 #let ti-device-imac-down = tabler-icon.with("\u{f877}")
 #let ti-device-imac-exclamation = tabler-icon.with("\u{f878}")
+#let ti-device-imac-flame = tabler-icon.with("\u{1039b}")
 #let ti-device-imac-heart = tabler-icon.with("\u{f879}")
+#let ti-device-imac-key = tabler-icon.with("\u{1039a}")
 #let ti-device-imac-minus = tabler-icon.with("\u{f87a}")
 #let ti-device-imac-off = tabler-icon.with("\u{f87b}")
 #let ti-device-imac-pause = tabler-icon.with("\u{f87c}")
@@ -8044,6 +8968,7 @@
 #let ti-device-imac-question = tabler-icon.with("\u{f87f}")
 #let ti-device-imac-search = tabler-icon.with("\u{f880}")
 #let ti-device-imac-share = tabler-icon.with("\u{f881}")
+#let ti-device-imac-spark = tabler-icon.with("\u{10399}")
 #let ti-device-imac-star = tabler-icon.with("\u{f882}")
 #let ti-device-imac-up = tabler-icon.with("\u{f883}")
 #let ti-device-imac-x = tabler-icon.with("\u{f884}")
@@ -8056,6 +8981,7 @@
 #let ti-device-ipad-dollar = tabler-icon.with("\u{f88a}")
 #let ti-device-ipad-down = tabler-icon.with("\u{f88b}")
 #let ti-device-ipad-exclamation = tabler-icon.with("\u{f88c}")
+#let ti-device-ipad-flame = tabler-icon.with("\u{10398}")
 #let ti-device-ipad-heart = tabler-icon.with("\u{f88d}")
 #let ti-device-ipad-horizontal = tabler-icon.with("\u{f647}")
 #let ti-device-ipad-horizontal-bolt = tabler-icon.with("\u{f88e}")
@@ -8066,7 +8992,9 @@
 #let ti-device-ipad-horizontal-dollar = tabler-icon.with("\u{f893}")
 #let ti-device-ipad-horizontal-down = tabler-icon.with("\u{f894}")
 #let ti-device-ipad-horizontal-exclamation = tabler-icon.with("\u{f895}")
+#let ti-device-ipad-horizontal-flame = tabler-icon.with("\u{10397}")
 #let ti-device-ipad-horizontal-heart = tabler-icon.with("\u{f896}")
+#let ti-device-ipad-horizontal-key = tabler-icon.with("\u{10396}")
 #let ti-device-ipad-horizontal-minus = tabler-icon.with("\u{f897}")
 #let ti-device-ipad-horizontal-off = tabler-icon.with("\u{f898}")
 #let ti-device-ipad-horizontal-pause = tabler-icon.with("\u{f899}")
@@ -8075,9 +9003,11 @@
 #let ti-device-ipad-horizontal-question = tabler-icon.with("\u{f89c}")
 #let ti-device-ipad-horizontal-search = tabler-icon.with("\u{f89d}")
 #let ti-device-ipad-horizontal-share = tabler-icon.with("\u{f89e}")
+#let ti-device-ipad-horizontal-spark = tabler-icon.with("\u{10395}")
 #let ti-device-ipad-horizontal-star = tabler-icon.with("\u{f89f}")
 #let ti-device-ipad-horizontal-up = tabler-icon.with("\u{f8a0}")
 #let ti-device-ipad-horizontal-x = tabler-icon.with("\u{f8a1}")
+#let ti-device-ipad-key = tabler-icon.with("\u{10394}")
 #let ti-device-ipad-minus = tabler-icon.with("\u{f8a2}")
 #let ti-device-ipad-off = tabler-icon.with("\u{f8a3}")
 #let ti-device-ipad-pause = tabler-icon.with("\u{f8a4}")
@@ -8086,6 +9016,7 @@
 #let ti-device-ipad-question = tabler-icon.with("\u{f8a7}")
 #let ti-device-ipad-search = tabler-icon.with("\u{f8a8}")
 #let ti-device-ipad-share = tabler-icon.with("\u{f8a9}")
+#let ti-device-ipad-spark = tabler-icon.with("\u{10393}")
 #let ti-device-ipad-star = tabler-icon.with("\u{f8aa}")
 #let ti-device-ipad-up = tabler-icon.with("\u{f8ab}")
 #let ti-device-ipad-x = tabler-icon.with("\u{f8ac}")
@@ -8102,7 +9033,9 @@
 #let ti-device-mobile-dollar = tabler-icon.with("\u{f8b2}")
 #let ti-device-mobile-down = tabler-icon.with("\u{f8b3}")
 #let ti-device-mobile-exclamation = tabler-icon.with("\u{f8b4}")
+#let ti-device-mobile-flame = tabler-icon.with("\u{10392}")
 #let ti-device-mobile-heart = tabler-icon.with("\u{f8b5}")
+#let ti-device-mobile-key = tabler-icon.with("\u{10391}")
 #let ti-device-mobile-message = tabler-icon.with("\u{ee79}")
 #let ti-device-mobile-minus = tabler-icon.with("\u{f8b6}")
 #let ti-device-mobile-off = tabler-icon.with("\u{f062}")
@@ -8113,6 +9046,7 @@
 #let ti-device-mobile-rotated = tabler-icon.with("\u{ecdb}")
 #let ti-device-mobile-search = tabler-icon.with("\u{f8bb}")
 #let ti-device-mobile-share = tabler-icon.with("\u{f8bc}")
+#let ti-device-mobile-spark = tabler-icon.with("\u{10390}")
 #let ti-device-mobile-star = tabler-icon.with("\u{f8bd}")
 #let ti-device-mobile-up = tabler-icon.with("\u{f8be}")
 #let ti-device-mobile-vibration = tabler-icon.with("\u{eb86}")
@@ -8138,7 +9072,9 @@
 #let ti-device-tablet-dollar = tabler-icon.with("\u{f8c5}")
 #let ti-device-tablet-down = tabler-icon.with("\u{f8c6}")
 #let ti-device-tablet-exclamation = tabler-icon.with("\u{f8c7}")
+#let ti-device-tablet-flame = tabler-icon.with("\u{1038f}")
 #let ti-device-tablet-heart = tabler-icon.with("\u{f8c8}")
+#let ti-device-tablet-key = tabler-icon.with("\u{1038e}")
 #let ti-device-tablet-minus = tabler-icon.with("\u{f8c9}")
 #let ti-device-tablet-off = tabler-icon.with("\u{f063}")
 #let ti-device-tablet-pause = tabler-icon.with("\u{f8ca}")
@@ -8147,6 +9083,7 @@
 #let ti-device-tablet-question = tabler-icon.with("\u{f8cd}")
 #let ti-device-tablet-search = tabler-icon.with("\u{f8ce}")
 #let ti-device-tablet-share = tabler-icon.with("\u{f8cf}")
+#let ti-device-tablet-spark = tabler-icon.with("\u{1038d}")
 #let ti-device-tablet-star = tabler-icon.with("\u{f8d0}")
 #let ti-device-tablet-up = tabler-icon.with("\u{f8d1}")
 #let ti-device-tablet-x = tabler-icon.with("\u{f8d2}")
@@ -8156,6 +9093,7 @@
 #let ti-device-unknown = tabler-icon.with("\u{fef4}")
 #let ti-device-usb = tabler-icon.with("\u{fc59}")
 #let ti-device-vision-pro = tabler-icon.with("\u{fae7}")
+#let ti-device-vision-pro-wifi = tabler-icon.with("\u{10274}")
 #let ti-device-watch = tabler-icon.with("\u{ebf9}")
 #let ti-device-watch-bolt = tabler-icon.with("\u{f8d3}")
 #let ti-device-watch-cancel = tabler-icon.with("\u{f8d4}")
@@ -8165,7 +9103,9 @@
 #let ti-device-watch-dollar = tabler-icon.with("\u{f8d8}")
 #let ti-device-watch-down = tabler-icon.with("\u{f8d9}")
 #let ti-device-watch-exclamation = tabler-icon.with("\u{f8da}")
+#let ti-device-watch-flame = tabler-icon.with("\u{1038c}")
 #let ti-device-watch-heart = tabler-icon.with("\u{f8db}")
+#let ti-device-watch-key = tabler-icon.with("\u{1038b}")
 #let ti-device-watch-minus = tabler-icon.with("\u{f8dc}")
 #let ti-device-watch-off = tabler-icon.with("\u{f065}")
 #let ti-device-watch-pause = tabler-icon.with("\u{f8dd}")
@@ -8174,11 +9114,13 @@
 #let ti-device-watch-question = tabler-icon.with("\u{f8e0}")
 #let ti-device-watch-search = tabler-icon.with("\u{f8e1}")
 #let ti-device-watch-share = tabler-icon.with("\u{f8e2}")
+#let ti-device-watch-spark = tabler-icon.with("\u{1038a}")
 #let ti-device-watch-star = tabler-icon.with("\u{f8e3}")
 #let ti-device-watch-stats = tabler-icon.with("\u{ef7d}")
 #let ti-device-watch-stats-2 = tabler-icon.with("\u{ef7c}")
 #let ti-device-watch-up = tabler-icon.with("\u{f8e4}")
 #let ti-device-watch-x = tabler-icon.with("\u{f8e5}")
+#let ti-device-workstation = tabler-icon.with("\u{10273}")
 #let ti-devices = tabler-icon.with("\u{eb87}")
 #let ti-devices-2 = tabler-icon.with("\u{ed29}")
 #let ti-devices-bolt = tabler-icon.with("\u{f8e6}")
@@ -8189,7 +9131,9 @@
 #let ti-devices-dollar = tabler-icon.with("\u{f8eb}")
 #let ti-devices-down = tabler-icon.with("\u{f8ec}")
 #let ti-devices-exclamation = tabler-icon.with("\u{f8ed}")
+#let ti-devices-flame = tabler-icon.with("\u{10389}")
 #let ti-devices-heart = tabler-icon.with("\u{f8ee}")
+#let ti-devices-key = tabler-icon.with("\u{10388}")
 #let ti-devices-minus = tabler-icon.with("\u{f8ef}")
 #let ti-devices-off = tabler-icon.with("\u{f3e4}")
 #let ti-devices-pause = tabler-icon.with("\u{f8f0}")
@@ -8200,6 +9144,7 @@
 #let ti-devices-question = tabler-icon.with("\u{f8f3}")
 #let ti-devices-search = tabler-icon.with("\u{f8f4}")
 #let ti-devices-share = tabler-icon.with("\u{f8f5}")
+#let ti-devices-spark = tabler-icon.with("\u{10387}")
 #let ti-devices-star = tabler-icon.with("\u{f8f6}")
 #let ti-devices-up = tabler-icon.with("\u{f8f7}")
 #let ti-devices-x = tabler-icon.with("\u{f8f8}")
@@ -8256,6 +9201,8 @@
 #let ti-download-off = tabler-icon.with("\u{f11c}")
 #let ti-drag-drop = tabler-icon.with("\u{eb89}")
 #let ti-drag-drop-2 = tabler-icon.with("\u{eb88}")
+#let ti-dragon = tabler-icon.with("\u{10272}")
+#let ti-drawbar-trailer = tabler-icon.with("\u{10415}")
 #let ti-drone = tabler-icon.with("\u{ed79}")
 #let ti-drone-off = tabler-icon.with("\u{ee7e}")
 #let ti-drop-circle = tabler-icon.with("\u{efde}")
@@ -8268,9 +9215,11 @@
 #let ti-droplet-dollar = tabler-icon.with("\u{f8fe}")
 #let ti-droplet-down = tabler-icon.with("\u{f8ff}")
 #let ti-droplet-exclamation = tabler-icon.with("\u{f900}")
+#let ti-droplet-flame = tabler-icon.with("\u{10386}")
 #let ti-droplet-half = tabler-icon.with("\u{ee82}")
 #let ti-droplet-half-2 = tabler-icon.with("\u{ee81}")
 #let ti-droplet-heart = tabler-icon.with("\u{f901}")
+#let ti-droplet-key = tabler-icon.with("\u{10385}")
 #let ti-droplet-minus = tabler-icon.with("\u{f902}")
 #let ti-droplet-off = tabler-icon.with("\u{ee83}")
 #let ti-droplet-pause = tabler-icon.with("\u{f903}")
@@ -8279,6 +9228,7 @@
 #let ti-droplet-question = tabler-icon.with("\u{f906}")
 #let ti-droplet-search = tabler-icon.with("\u{f907}")
 #let ti-droplet-share = tabler-icon.with("\u{f908}")
+#let ti-droplet-spark = tabler-icon.with("\u{10384}")
 #let ti-droplet-star = tabler-icon.with("\u{f909}")
 #let ti-droplet-up = tabler-icon.with("\u{f90a}")
 #let ti-droplet-x = tabler-icon.with("\u{f90b}")
@@ -8286,6 +9236,7 @@
 #let ti-dual-screen = tabler-icon.with("\u{fa59}")
 #let ti-dumbbell = tabler-icon.with("\u{1024d}")
 #let ti-dumpling = tabler-icon.with("\u{feb5}")
+#let ti-duplicate = tabler-icon.with("\u{102b2}")
 #let ti-e-passport = tabler-icon.with("\u{f4df}")
 #let ti-ear = tabler-icon.with("\u{ebce}")
 #let ti-ear-off = tabler-icon.with("\u{ee84}")
@@ -8298,6 +9249,7 @@
 #let ti-ease-out = tabler-icon.with("\u{f575}")
 #let ti-ease-out-control-point = tabler-icon.with("\u{f574}")
 #let ti-edit = tabler-icon.with("\u{ea98}")
+#let ti-edit-bulk = tabler-icon.with("\u{1029d}")
 #let ti-edit-circle = tabler-icon.with("\u{ee85}")
 #let ti-edit-circle-off = tabler-icon.with("\u{f11d}")
 #let ti-edit-off = tabler-icon.with("\u{f11e}")
@@ -8356,7 +9308,9 @@
 #let ti-eye-down = tabler-icon.with("\u{fb72}")
 #let ti-eye-edit = tabler-icon.with("\u{f7ee}")
 #let ti-eye-exclamation = tabler-icon.with("\u{f7ef}")
+#let ti-eye-flame = tabler-icon.with("\u{102ee}")
 #let ti-eye-heart = tabler-icon.with("\u{f7f0}")
+#let ti-eye-key = tabler-icon.with("\u{102ed}")
 #let ti-eye-minus = tabler-icon.with("\u{fb73}")
 #let ti-eye-off = tabler-icon.with("\u{ecf0}")
 #let ti-eye-pause = tabler-icon.with("\u{fb74}")
@@ -8422,6 +9376,7 @@
 #let ti-file-isr = tabler-icon.with("\u{feac}")
 #let ti-file-lambda = tabler-icon.with("\u{f53f}")
 #let ti-file-like = tabler-icon.with("\u{ed2b}")
+#let ti-file-lock = tabler-icon.with("\u{102bb}")
 #let ti-file-minus = tabler-icon.with("\u{ea9e}")
 #let ti-file-music = tabler-icon.with("\u{ea9f}")
 #let ti-file-neutral = tabler-icon.with("\u{fd22}")
@@ -8448,8 +9403,27 @@
 #let ti-file-symlink = tabler-icon.with("\u{ed53}")
 #let ti-file-text = tabler-icon.with("\u{eaa2}")
 #let ti-file-text-ai = tabler-icon.with("\u{fa27}")
+#let ti-file-text-bolt = tabler-icon.with("\u{10383}")
+#let ti-file-text-cancel = tabler-icon.with("\u{10382}")
+#let ti-file-text-check = tabler-icon.with("\u{10381}")
+#let ti-file-text-code = tabler-icon.with("\u{10380}")
+#let ti-file-text-cog = tabler-icon.with("\u{1037f}")
+#let ti-file-text-dollar = tabler-icon.with("\u{1037e}")
+#let ti-file-text-down = tabler-icon.with("\u{1037d}")
+#let ti-file-text-exclamation = tabler-icon.with("\u{1037c}")
+#let ti-file-text-heart = tabler-icon.with("\u{1037b}")
+#let ti-file-text-minus = tabler-icon.with("\u{1037a}")
+#let ti-file-text-pause = tabler-icon.with("\u{10379}")
+#let ti-file-text-pin = tabler-icon.with("\u{10378}")
+#let ti-file-text-plus = tabler-icon.with("\u{10377}")
+#let ti-file-text-question = tabler-icon.with("\u{10376}")
+#let ti-file-text-search = tabler-icon.with("\u{10375}")
+#let ti-file-text-share = tabler-icon.with("\u{10374}")
 #let ti-file-text-shield = tabler-icon.with("\u{100f2}")
 #let ti-file-text-spark = tabler-icon.with("\u{ffb8}")
+#let ti-file-text-star = tabler-icon.with("\u{10373}")
+#let ti-file-text-up = tabler-icon.with("\u{10372}")
+#let ti-file-text-x = tabler-icon.with("\u{10371}")
 #let ti-file-time = tabler-icon.with("\u{f040}")
 #let ti-file-type-bmp = tabler-icon.with("\u{fb07}")
 #let ti-file-type-css = tabler-icon.with("\u{fb08}")
@@ -8495,6 +9469,8 @@
 #let ti-filter-2-down = tabler-icon.with("\u{10158}")
 #let ti-filter-2-edit = tabler-icon.with("\u{10157}")
 #let ti-filter-2-exclamation = tabler-icon.with("\u{10156}")
+#let ti-filter-2-flame = tabler-icon.with("\u{102ec}")
+#let ti-filter-2-key = tabler-icon.with("\u{102eb}")
 #let ti-filter-2-minus = tabler-icon.with("\u{10155}")
 #let ti-filter-2-pause = tabler-icon.with("\u{10154}")
 #let ti-filter-2-pin = tabler-icon.with("\u{10153}")
@@ -8515,7 +9491,9 @@
 #let ti-filter-down = tabler-icon.with("\u{fb81}")
 #let ti-filter-edit = tabler-icon.with("\u{fa00}")
 #let ti-filter-exclamation = tabler-icon.with("\u{fb82}")
+#let ti-filter-flame = tabler-icon.with("\u{102ea}")
 #let ti-filter-heart = tabler-icon.with("\u{fb83}")
+#let ti-filter-key = tabler-icon.with("\u{102e9}")
 #let ti-filter-minus = tabler-icon.with("\u{fa01}")
 #let ti-filter-off = tabler-icon.with("\u{ed2c}")
 #let ti-filter-pause = tabler-icon.with("\u{fb84}")
@@ -8560,7 +9538,9 @@
 #let ti-flag-dollar = tabler-icon.with("\u{fb90}")
 #let ti-flag-down = tabler-icon.with("\u{fb91}")
 #let ti-flag-exclamation = tabler-icon.with("\u{fb92}")
+#let ti-flag-flame = tabler-icon.with("\u{102e8}")
 #let ti-flag-heart = tabler-icon.with("\u{fb93}")
+#let ti-flag-key = tabler-icon.with("\u{102e7}")
 #let ti-flag-minus = tabler-icon.with("\u{fb94}")
 #let ti-flag-off = tabler-icon.with("\u{f12d}")
 #let ti-flag-pause = tabler-icon.with("\u{fb95}")
@@ -8598,6 +9578,8 @@
 #let ti-fold-down = tabler-icon.with("\u{ed54}")
 #let ti-fold-up = tabler-icon.with("\u{ed55}")
 #let ti-folder = tabler-icon.with("\u{eaad}")
+#let ti-folder-ai = tabler-icon.with("\u{102b1}")
+#let ti-folder-arrow-right = tabler-icon.with("\u{10414}")
 #let ti-folder-bolt = tabler-icon.with("\u{f90c}")
 #let ti-folder-cancel = tabler-icon.with("\u{f90d}")
 #let ti-folder-check = tabler-icon.with("\u{f90e}")
@@ -8606,7 +9588,10 @@
 #let ti-folder-dollar = tabler-icon.with("\u{f911}")
 #let ti-folder-down = tabler-icon.with("\u{f912}")
 #let ti-folder-exclamation = tabler-icon.with("\u{f913}")
+#let ti-folder-flame = tabler-icon.with("\u{10370}")
 #let ti-folder-heart = tabler-icon.with("\u{f914}")
+#let ti-folder-key = tabler-icon.with("\u{1036f}")
+#let ti-folder-lock = tabler-icon.with("\u{102ba}")
 #let ti-folder-minus = tabler-icon.with("\u{eaaa}")
 #let ti-folder-off = tabler-icon.with("\u{ed14}")
 #let ti-folder-open = tabler-icon.with("\u{faf7}")
@@ -8617,13 +9602,17 @@
 #let ti-folder-root = tabler-icon.with("\u{fd43}")
 #let ti-folder-search = tabler-icon.with("\u{f918}")
 #let ti-folder-share = tabler-icon.with("\u{f919}")
+#let ti-folder-spark = tabler-icon.with("\u{1036e}")
+#let ti-folder-sparkle = tabler-icon.with("\u{102b0}")
 #let ti-folder-star = tabler-icon.with("\u{f91a}")
+#let ti-folder-stats = tabler-icon.with("\u{1029c}")
 #let ti-folder-symlink = tabler-icon.with("\u{f91b}")
 #let ti-folder-up = tabler-icon.with("\u{f91c}")
+#let ti-folder-user = tabler-icon.with("\u{1029b}")
 #let ti-folder-x = tabler-icon.with("\u{eaac}")
 #let ti-folders = tabler-icon.with("\u{eaae}")
 #let ti-folders-off = tabler-icon.with("\u{f133}")
-#let ti-foodsteps = tabler-icon.with("\u{10265}")
+#let ti-footsteps = tabler-icon.with("\u{10265}")
 #let ti-forbid = tabler-icon.with("\u{ebd5}")
 #let ti-forbid-2 = tabler-icon.with("\u{ebd4}")
 #let ti-forklift = tabler-icon.with("\u{ebe9}")
@@ -8650,6 +9639,7 @@
 #let ti-garden-cart-off = tabler-icon.with("\u{f3f1}")
 #let ti-gas-station = tabler-icon.with("\u{ec7d}")
 #let ti-gas-station-off = tabler-icon.with("\u{f137}")
+#let ti-gas-station-pin = tabler-icon.with("\u{10402}")
 #let ti-gauge = tabler-icon.with("\u{eab1}")
 #let ti-gauge-off = tabler-icon.with("\u{f138}")
 #let ti-gavel = tabler-icon.with("\u{ef90}")
@@ -8670,7 +9660,7 @@
 #let ti-gender-neutrois = tabler-icon.with("\u{f0ef}")
 #let ti-gender-third = tabler-icon.with("\u{f0f0}")
 #let ti-gender-transgender = tabler-icon.with("\u{f0f1}")
-#let ti-gender-trasvesti = tabler-icon.with("\u{f0f2}")
+#let ti-gender-travesti = tabler-icon.with("\u{f0f2}")
 #let ti-geometry = tabler-icon.with("\u{ee90}")
 #let ti-ghost = tabler-icon.with("\u{eb8e}")
 #let ti-ghost-2 = tabler-icon.with("\u{f57c}")
@@ -8680,17 +9670,27 @@
 #let ti-gift = tabler-icon.with("\u{eb68}")
 #let ti-gift-card = tabler-icon.with("\u{f3aa}")
 #let ti-gift-off = tabler-icon.with("\u{f3f3}")
+#let ti-gift-open = tabler-icon.with("\u{1055e}")
 #let ti-git-branch = tabler-icon.with("\u{eab2}")
+#let ti-git-branch-check = tabler-icon.with("\u{102af}")
 #let ti-git-branch-deleted = tabler-icon.with("\u{f57d}")
+#let ti-git-branch-x = tabler-icon.with("\u{102ae}")
 #let ti-git-cherry-pick = tabler-icon.with("\u{f57e}")
 #let ti-git-commit = tabler-icon.with("\u{eab3}")
 #let ti-git-compare = tabler-icon.with("\u{eab4}")
 #let ti-git-fork = tabler-icon.with("\u{eb8f}")
 #let ti-git-merge = tabler-icon.with("\u{eab5}")
+#let ti-git-merge-ai = tabler-icon.with("\u{102d2}")
+#let ti-git-merge-queue = tabler-icon.with("\u{102ad}")
 #let ti-git-pull-request = tabler-icon.with("\u{eab6}")
 #let ti-git-pull-request-closed = tabler-icon.with("\u{ef7f}")
+#let ti-git-pull-request-closed-ai = tabler-icon.with("\u{102d1}")
 #let ti-git-pull-request-conflict = tabler-icon.with("\u{10264}")
 #let ti-git-pull-request-draft = tabler-icon.with("\u{efb7}")
+#let ti-git-pull-request-draft-ai = tabler-icon.with("\u{102d0}")
+#let ti-git-pull-request-locked = tabler-icon.with("\u{102ac}")
+#let ti-git-pull-request-locked-ai = tabler-icon.with("\u{102cf}")
+#let ti-git-pull-request-unlisted = tabler-icon.with("\u{102ab}")
 #let ti-gizmo = tabler-icon.with("\u{f02b}")
 #let ti-glass = tabler-icon.with("\u{eab8}")
 #let ti-glass-champagne = tabler-icon.with("\u{fd9c}")
@@ -8704,6 +9704,8 @@
 #let ti-golf = tabler-icon.with("\u{ed8c}")
 #let ti-golf-off = tabler-icon.with("\u{f13a}")
 #let ti-gps = tabler-icon.with("\u{ed7a}")
+#let ti-gpu = tabler-icon.with("\u{10299}")
+#let ti-gpu-2 = tabler-icon.with("\u{1029a}")
 #let ti-gradienter = tabler-icon.with("\u{f3ab}")
 #let ti-grain = tabler-icon.with("\u{ee92}")
 #let ti-grape = tabler-icon.with("\u{10239}")
@@ -8779,7 +9781,9 @@
 #let ti-heart-dollar = tabler-icon.with("\u{fba4}")
 #let ti-heart-down = tabler-icon.with("\u{fba5}")
 #let ti-heart-exclamation = tabler-icon.with("\u{fba6}")
+#let ti-heart-flame = tabler-icon.with("\u{102e6}")
 #let ti-heart-handshake = tabler-icon.with("\u{f0f3}")
+#let ti-heart-key = tabler-icon.with("\u{102e5}")
 #let ti-heart-minus = tabler-icon.with("\u{f140}")
 #let ti-heart-off = tabler-icon.with("\u{f141}")
 #let ti-heart-pause = tabler-icon.with("\u{fba7}")
@@ -8886,14 +9890,17 @@
 #let ti-home-eco = tabler-icon.with("\u{f351}")
 #let ti-home-edit = tabler-icon.with("\u{f352}")
 #let ti-home-exclamation = tabler-icon.with("\u{f33c}")
+#let ti-home-flame = tabler-icon.with("\u{102e4}")
 #let ti-home-hand = tabler-icon.with("\u{f504}")
 #let ti-home-heart = tabler-icon.with("\u{f353}")
 #let ti-home-infinity = tabler-icon.with("\u{f505}")
+#let ti-home-key = tabler-icon.with("\u{102e3}")
 #let ti-home-link = tabler-icon.with("\u{f354}")
 #let ti-home-lock = tabler-icon.with("\u{10204}")
 #let ti-home-minus = tabler-icon.with("\u{f33d}")
 #let ti-home-move = tabler-icon.with("\u{f33e}")
 #let ti-home-off = tabler-icon.with("\u{f145}")
+#let ti-home-pin = tabler-icon.with("\u{10401}")
 #let ti-home-plus = tabler-icon.with("\u{f33f}")
 #let ti-home-question = tabler-icon.with("\u{f340}")
 #let ti-home-ribbon = tabler-icon.with("\u{f355}")
@@ -8948,12 +9955,12 @@
 #let ti-iceberg = tabler-icon.with("\u{1022a}")
 #let ti-icons = tabler-icon.with("\u{f1d4}")
 #let ti-icons-off = tabler-icon.with("\u{f3fc}")
+#let ti-icosahedron = tabler-icon.with("\u{fec6}")
 #let ti-id = tabler-icon.with("\u{eac3}")
 #let ti-id-badge = tabler-icon.with("\u{eff7}")
 #let ti-id-badge-2 = tabler-icon.with("\u{f076}")
 #let ti-id-badge-off = tabler-icon.with("\u{f3fd}")
 #let ti-id-off = tabler-icon.with("\u{f149}")
-#let ti-ikosaedr = tabler-icon.with("\u{fec6}")
 #let ti-image-generation = tabler-icon.with("\u{101ef}")
 #let ti-image-in-picture = tabler-icon.with("\u{fd9f}")
 #let ti-inbox = tabler-icon.with("\u{eac4}")
@@ -8995,6 +10002,7 @@
 #let ti-irregular-polyhedron-off = tabler-icon.with("\u{faa9}")
 #let ti-irregular-polyhedron-plus = tabler-icon.with("\u{faaa}")
 #let ti-italic = tabler-icon.with("\u{eb93}")
+#let ti-italic-off = tabler-icon.with("\u{10271}")
 #let ti-jacket = tabler-icon.with("\u{f661}")
 #let ti-jetpack = tabler-icon.with("\u{f581}")
 #let ti-jetski = tabler-icon.with("\u{10229}")
@@ -9099,6 +10107,8 @@
 #let ti-lego-off = tabler-icon.with("\u{f401}")
 #let ti-lemon = tabler-icon.with("\u{ef10}")
 #let ti-lemon-2 = tabler-icon.with("\u{ef81}")
+#let ti-lens-concave = tabler-icon.with("\u{102b9}")
+#let ti-lens-convex = tabler-icon.with("\u{102b8}")
 #let ti-letter-a = tabler-icon.with("\u{ec50}")
 #let ti-letter-a-small = tabler-icon.with("\u{fcc7}")
 #let ti-letter-b = tabler-icon.with("\u{ec51}")
@@ -9171,9 +10181,26 @@
 #let ti-line-height = tabler-icon.with("\u{eb94}")
 #let ti-line-scan = tabler-icon.with("\u{fcb8}")
 #let ti-link = tabler-icon.with("\u{eade}")
+#let ti-link-bolt = tabler-icon.with("\u{1036d}")
+#let ti-link-cancel = tabler-icon.with("\u{1036c}")
+#let ti-link-check = tabler-icon.with("\u{1036b}")
+#let ti-link-code = tabler-icon.with("\u{1036a}")
+#let ti-link-cog = tabler-icon.with("\u{10369}")
+#let ti-link-dollar = tabler-icon.with("\u{10368}")
+#let ti-link-down = tabler-icon.with("\u{10367}")
+#let ti-link-exclamation = tabler-icon.with("\u{10366}")
+#let ti-link-heart = tabler-icon.with("\u{10365}")
 #let ti-link-minus = tabler-icon.with("\u{fd16}")
 #let ti-link-off = tabler-icon.with("\u{f402}")
+#let ti-link-pause = tabler-icon.with("\u{10364}")
+#let ti-link-pin = tabler-icon.with("\u{10363}")
 #let ti-link-plus = tabler-icon.with("\u{fd17}")
+#let ti-link-question = tabler-icon.with("\u{10362}")
+#let ti-link-search = tabler-icon.with("\u{10361}")
+#let ti-link-share = tabler-icon.with("\u{10360}")
+#let ti-link-star = tabler-icon.with("\u{1035f}")
+#let ti-link-up = tabler-icon.with("\u{1035e}")
+#let ti-link-x = tabler-icon.with("\u{1035d}")
 #let ti-list = tabler-icon.with("\u{eb6b}")
 #let ti-list-check = tabler-icon.with("\u{eb6a}")
 #let ti-list-details = tabler-icon.with("\u{ef40}")
@@ -9201,7 +10228,9 @@
 #let ti-location-dollar = tabler-icon.with("\u{fbb5}")
 #let ti-location-down = tabler-icon.with("\u{fbb6}")
 #let ti-location-exclamation = tabler-icon.with("\u{fbb7}")
+#let ti-location-flame = tabler-icon.with("\u{1035c}")
 #let ti-location-heart = tabler-icon.with("\u{fbb8}")
+#let ti-location-key = tabler-icon.with("\u{1035b}")
 #let ti-location-minus = tabler-icon.with("\u{fbb9}")
 #let ti-location-off = tabler-icon.with("\u{f155}")
 #let ti-location-pause = tabler-icon.with("\u{fbba}")
@@ -9210,6 +10239,7 @@
 #let ti-location-question = tabler-icon.with("\u{fbbd}")
 #let ti-location-search = tabler-icon.with("\u{fbbe}")
 #let ti-location-share = tabler-icon.with("\u{fbbf}")
+#let ti-location-spark = tabler-icon.with("\u{1035a}")
 #let ti-location-star = tabler-icon.with("\u{fbc0}")
 #let ti-location-up = tabler-icon.with("\u{fbc1}")
 #let ti-location-x = tabler-icon.with("\u{fbc2}")
@@ -9225,7 +10255,9 @@
 #let ti-lock-dollar = tabler-icon.with("\u{f929}")
 #let ti-lock-down = tabler-icon.with("\u{f92a}")
 #let ti-lock-exclamation = tabler-icon.with("\u{f92b}")
+#let ti-lock-flame = tabler-icon.with("\u{10359}")
 #let ti-lock-heart = tabler-icon.with("\u{f92c}")
+#let ti-lock-key = tabler-icon.with("\u{10358}")
 #let ti-lock-minus = tabler-icon.with("\u{f92d}")
 #let ti-lock-off = tabler-icon.with("\u{ed1e}")
 #let ti-lock-open = tabler-icon.with("\u{eae1}")
@@ -9238,6 +10270,7 @@
 #let ti-lock-question = tabler-icon.with("\u{f931}")
 #let ti-lock-search = tabler-icon.with("\u{f932}")
 #let ti-lock-share = tabler-icon.with("\u{f933}")
+#let ti-lock-spark = tabler-icon.with("\u{10357}")
 #let ti-lock-square = tabler-icon.with("\u{ef51}")
 #let ti-lock-square-rounded = tabler-icon.with("\u{f636}")
 #let ti-lock-star = tabler-icon.with("\u{f934}")
@@ -9258,6 +10291,7 @@
 #let ti-logs = tabler-icon.with("\u{fea7}")
 #let ti-lollipop = tabler-icon.with("\u{efcc}")
 #let ti-lollipop-off = tabler-icon.with("\u{f157}")
+#let ti-loop = tabler-icon.with("\u{102ce}")
 #let ti-luggage = tabler-icon.with("\u{efad}")
 #let ti-luggage-off = tabler-icon.with("\u{f158}")
 #let ti-lungs = tabler-icon.with("\u{ef62}")
@@ -9279,8 +10313,10 @@
 #let ti-mail-down = tabler-icon.with("\u{f93d}")
 #let ti-mail-exclamation = tabler-icon.with("\u{f93e}")
 #let ti-mail-fast = tabler-icon.with("\u{f069}")
+#let ti-mail-flame = tabler-icon.with("\u{102e2}")
 #let ti-mail-forward = tabler-icon.with("\u{eeac}")
 #let ti-mail-heart = tabler-icon.with("\u{f93f}")
+#let ti-mail-key = tabler-icon.with("\u{102e1}")
 #let ti-mail-minus = tabler-icon.with("\u{f940}")
 #let ti-mail-off = tabler-icon.with("\u{f15a}")
 #let ti-mail-opened = tabler-icon.with("\u{eae4}")
@@ -9310,7 +10346,9 @@
 #let ti-map-down = tabler-icon.with("\u{fbca}")
 #let ti-map-east = tabler-icon.with("\u{fc5d}")
 #let ti-map-exclamation = tabler-icon.with("\u{fbcb}")
+#let ti-map-flame = tabler-icon.with("\u{10356}")
 #let ti-map-heart = tabler-icon.with("\u{fbcc}")
+#let ti-map-key = tabler-icon.with("\u{10355}")
 #let ti-map-lock = tabler-icon.with("\u{10203}")
 #let ti-map-minus = tabler-icon.with("\u{fbcd}")
 #let ti-map-north = tabler-icon.with("\u{fc5e}")
@@ -9326,7 +10364,9 @@
 #let ti-map-pin-dollar = tabler-icon.with("\u{f94f}")
 #let ti-map-pin-down = tabler-icon.with("\u{f950}")
 #let ti-map-pin-exclamation = tabler-icon.with("\u{f951}")
+#let ti-map-pin-flame = tabler-icon.with("\u{10354}")
 #let ti-map-pin-heart = tabler-icon.with("\u{f952}")
+#let ti-map-pin-key = tabler-icon.with("\u{10353}")
 #let ti-map-pin-minus = tabler-icon.with("\u{f953}")
 #let ti-map-pin-off = tabler-icon.with("\u{ecf3}")
 #let ti-map-pin-pause = tabler-icon.with("\u{f954}")
@@ -9335,10 +10375,13 @@
 #let ti-map-pin-question = tabler-icon.with("\u{f957}")
 #let ti-map-pin-search = tabler-icon.with("\u{f958}")
 #let ti-map-pin-share = tabler-icon.with("\u{f795}")
+#let ti-map-pin-spark = tabler-icon.with("\u{10352}")
 #let ti-map-pin-star = tabler-icon.with("\u{f959}")
 #let ti-map-pin-up = tabler-icon.with("\u{f95a}")
 #let ti-map-pin-x = tabler-icon.with("\u{f95b}")
+#let ti-map-pinned = tabler-icon.with("\u{10298}")
 #let ti-map-pins = tabler-icon.with("\u{ed5e}")
+#let ti-map-pins-off = tabler-icon.with("\u{102cd}")
 #let ti-map-plus = tabler-icon.with("\u{fbcf}")
 #let ti-map-question = tabler-icon.with("\u{fbd0}")
 #let ti-map-route = tabler-icon.with("\u{fc79}")
@@ -9346,6 +10389,7 @@
 #let ti-map-share = tabler-icon.with("\u{fbd1}")
 #let ti-map-shield = tabler-icon.with("\u{10202}")
 #let ti-map-south = tabler-icon.with("\u{fc5f}")
+#let ti-map-spark = tabler-icon.with("\u{10351}")
 #let ti-map-star = tabler-icon.with("\u{fbd2}")
 #let ti-map-up = tabler-icon.with("\u{fbd3}")
 #let ti-map-west = tabler-icon.with("\u{fc60}")
@@ -9403,6 +10447,7 @@
 #let ti-matrix = tabler-icon.with("\u{100bc}")
 #let ti-maximize = tabler-icon.with("\u{eaea}")
 #let ti-maximize-off = tabler-icon.with("\u{f15f}")
+#let ti-mcp = tabler-icon.with("\u{102cc}")
 #let ti-meat = tabler-icon.with("\u{ef12}")
 #let ti-meat-off = tabler-icon.with("\u{f40a}")
 #let ti-medal = tabler-icon.with("\u{ec78}")
@@ -9413,6 +10458,7 @@
 #let ti-medicine-syrup = tabler-icon.with("\u{ef63}")
 #let ti-meeple = tabler-icon.with("\u{f514}")
 #let ti-melon = tabler-icon.with("\u{fc7a}")
+#let ti-memory = tabler-icon.with("\u{102b7}")
 #let ti-menorah = tabler-icon.with("\u{f58c}")
 #let ti-menu = tabler-icon.with("\u{eaeb}")
 #let ti-menu-2 = tabler-icon.with("\u{ec42}")
@@ -9423,6 +10469,7 @@
 #let ti-mesh = tabler-icon.with("\u{10201}")
 #let ti-message = tabler-icon.with("\u{eaef}")
 #let ti-message-2 = tabler-icon.with("\u{eaec}")
+#let ti-message-2-ai = tabler-icon.with("\u{102aa}")
 #let ti-message-2-bolt = tabler-icon.with("\u{f95c}")
 #let ti-message-2-cancel = tabler-icon.with("\u{f95d}")
 #let ti-message-2-check = tabler-icon.with("\u{f95e}")
@@ -9431,7 +10478,9 @@
 #let ti-message-2-dollar = tabler-icon.with("\u{f960}")
 #let ti-message-2-down = tabler-icon.with("\u{f961}")
 #let ti-message-2-exclamation = tabler-icon.with("\u{f962}")
+#let ti-message-2-flame = tabler-icon.with("\u{10350}")
 #let ti-message-2-heart = tabler-icon.with("\u{f963}")
+#let ti-message-2-key = tabler-icon.with("\u{1034f}")
 #let ti-message-2-minus = tabler-icon.with("\u{f964}")
 #let ti-message-2-off = tabler-icon.with("\u{f40b}")
 #let ti-message-2-pause = tabler-icon.with("\u{f965}")
@@ -9440,9 +10489,12 @@
 #let ti-message-2-question = tabler-icon.with("\u{f968}")
 #let ti-message-2-search = tabler-icon.with("\u{f969}")
 #let ti-message-2-share = tabler-icon.with("\u{f077}")
+#let ti-message-2-spark = tabler-icon.with("\u{1034e}")
+#let ti-message-2-sparkle = tabler-icon.with("\u{102a9}")
 #let ti-message-2-star = tabler-icon.with("\u{f96a}")
 #let ti-message-2-up = tabler-icon.with("\u{f96b}")
 #let ti-message-2-x = tabler-icon.with("\u{f96c}")
+#let ti-message-ai = tabler-icon.with("\u{102a8}")
 #let ti-message-bolt = tabler-icon.with("\u{f96d}")
 #let ti-message-cancel = tabler-icon.with("\u{f96e}")
 #let ti-message-chatbot = tabler-icon.with("\u{f38a}")
@@ -9456,7 +10508,9 @@
 #let ti-message-circle-dollar = tabler-icon.with("\u{f975}")
 #let ti-message-circle-down = tabler-icon.with("\u{f976}")
 #let ti-message-circle-exclamation = tabler-icon.with("\u{f977}")
+#let ti-message-circle-flame = tabler-icon.with("\u{1034d}")
 #let ti-message-circle-heart = tabler-icon.with("\u{f978}")
+#let ti-message-circle-key = tabler-icon.with("\u{1034c}")
 #let ti-message-circle-minus = tabler-icon.with("\u{f979}")
 #let ti-message-circle-off = tabler-icon.with("\u{ed40}")
 #let ti-message-circle-pause = tabler-icon.with("\u{f97a}")
@@ -9465,6 +10519,7 @@
 #let ti-message-circle-question = tabler-icon.with("\u{f97d}")
 #let ti-message-circle-search = tabler-icon.with("\u{f97e}")
 #let ti-message-circle-share = tabler-icon.with("\u{f97f}")
+#let ti-message-circle-spark = tabler-icon.with("\u{1034b}")
 #let ti-message-circle-star = tabler-icon.with("\u{f980}")
 #let ti-message-circle-up = tabler-icon.with("\u{f981}")
 #let ti-message-circle-user = tabler-icon.with("\u{fec5}")
@@ -9475,8 +10530,10 @@
 #let ti-message-dots = tabler-icon.with("\u{eaee}")
 #let ti-message-down = tabler-icon.with("\u{f985}")
 #let ti-message-exclamation = tabler-icon.with("\u{f986}")
+#let ti-message-flame = tabler-icon.with("\u{1034a}")
 #let ti-message-forward = tabler-icon.with("\u{f28f}")
 #let ti-message-heart = tabler-icon.with("\u{f987}")
+#let ti-message-key = tabler-icon.with("\u{10349}")
 #let ti-message-language = tabler-icon.with("\u{efae}")
 #let ti-message-minus = tabler-icon.with("\u{f988}")
 #let ti-message-off = tabler-icon.with("\u{ed41}")
@@ -9488,6 +10545,8 @@
 #let ti-message-report = tabler-icon.with("\u{ec9b}")
 #let ti-message-search = tabler-icon.with("\u{f98c}")
 #let ti-message-share = tabler-icon.with("\u{f078}")
+#let ti-message-spark = tabler-icon.with("\u{10348}")
+#let ti-message-sparkle = tabler-icon.with("\u{102a7}")
 #let ti-message-star = tabler-icon.with("\u{f98d}")
 #let ti-message-up = tabler-icon.with("\u{f98e}")
 #let ti-message-user = tabler-icon.with("\u{fec4}")
@@ -9525,6 +10584,7 @@
 #let ti-mist-off = tabler-icon.with("\u{f410}")
 #let ti-mobiledata = tabler-icon.with("\u{f9f5}")
 #let ti-mobiledata-off = tabler-icon.with("\u{f9f4}")
+#let ti-model-ai = tabler-icon.with("\u{102a6}")
 #let ti-moneybag = tabler-icon.with("\u{f506}")
 #let ti-moneybag-edit = tabler-icon.with("\u{1013d}")
 #let ti-moneybag-heart = tabler-icon.with("\u{1013c}")
@@ -9540,7 +10600,7 @@
 #let ti-mood-boy = tabler-icon.with("\u{ed2d}")
 #let ti-mood-check = tabler-icon.with("\u{f7b3}")
 #let ti-mood-cog = tabler-icon.with("\u{f7b4}")
-#let ti-mood-confuzed = tabler-icon.with("\u{eaf3}")
+#let ti-mood-confused = tabler-icon.with("\u{eaf3}")
 #let ti-mood-crazy-happy = tabler-icon.with("\u{ed90}")
 #let ti-mood-cry = tabler-icon.with("\u{ecbb}")
 #let ti-mood-dollar = tabler-icon.with("\u{f7b5}")
@@ -9618,7 +10678,9 @@
 #let ti-music-dollar = tabler-icon.with("\u{fbdb}")
 #let ti-music-down = tabler-icon.with("\u{fbdc}")
 #let ti-music-exclamation = tabler-icon.with("\u{fbdd}")
+#let ti-music-flame = tabler-icon.with("\u{10347}")
 #let ti-music-heart = tabler-icon.with("\u{fbde}")
+#let ti-music-key = tabler-icon.with("\u{10346}")
 #let ti-music-minus = tabler-icon.with("\u{fbdf}")
 #let ti-music-off = tabler-icon.with("\u{f166}")
 #let ti-music-pause = tabler-icon.with("\u{fbe0}")
@@ -9627,6 +10689,7 @@
 #let ti-music-question = tabler-icon.with("\u{fbe3}")
 #let ti-music-search = tabler-icon.with("\u{fbe4}")
 #let ti-music-share = tabler-icon.with("\u{fbe5}")
+#let ti-music-spark = tabler-icon.with("\u{10345}")
 #let ti-music-star = tabler-icon.with("\u{fbe6}")
 #let ti-music-up = tabler-icon.with("\u{fbe7}")
 #let ti-music-x = tabler-icon.with("\u{fbe8}")
@@ -9641,7 +10704,9 @@
 #let ti-navigation-down = tabler-icon.with("\u{fbf0}")
 #let ti-navigation-east = tabler-icon.with("\u{fcba}")
 #let ti-navigation-exclamation = tabler-icon.with("\u{fbf1}")
+#let ti-navigation-flame = tabler-icon.with("\u{10344}")
 #let ti-navigation-heart = tabler-icon.with("\u{fbf2}")
+#let ti-navigation-key = tabler-icon.with("\u{10343}")
 #let ti-navigation-minus = tabler-icon.with("\u{fbf3}")
 #let ti-navigation-north = tabler-icon.with("\u{fcbb}")
 #let ti-navigation-off = tabler-icon.with("\u{f413}")
@@ -9652,6 +10717,7 @@
 #let ti-navigation-search = tabler-icon.with("\u{fbf8}")
 #let ti-navigation-share = tabler-icon.with("\u{fbf9}")
 #let ti-navigation-south = tabler-icon.with("\u{fcbc}")
+#let ti-navigation-spark = tabler-icon.with("\u{10342}")
 #let ti-navigation-star = tabler-icon.with("\u{fbfa}")
 #let ti-navigation-top = tabler-icon.with("\u{faec}")
 #let ti-navigation-up = tabler-icon.with("\u{fbfb}")
@@ -9687,6 +10753,7 @@
 #let ti-number-1-small = tabler-icon.with("\u{fce2}")
 #let ti-number-10 = tabler-icon.with("\u{1005e}")
 #let ti-number-10-small = tabler-icon.with("\u{fce3}")
+#let ti-number-100-dots = tabler-icon.with("\u{1055d}")
 #let ti-number-100-small = tabler-icon.with("\u{10005}")
 #let ti-number-11 = tabler-icon.with("\u{1005d}")
 #let ti-number-11-small = tabler-icon.with("\u{fce4}")
@@ -9814,7 +10881,11 @@
 #let ti-olympics-off = tabler-icon.with("\u{f416}")
 #let ti-om = tabler-icon.with("\u{f58d}")
 #let ti-omega = tabler-icon.with("\u{eb97}")
+#let ti-opacity = tabler-icon.with("\u{102cb}")
 #let ti-option = tabler-icon.with("\u{1019f}")
+#let ti-orbit = tabler-icon.with("\u{10296}")
+#let ti-orbit-vertical = tabler-icon.with("\u{10297}")
+#let ti-orbits = tabler-icon.with("\u{10295}")
 #let ti-outbound = tabler-icon.with("\u{f249}")
 #let ti-outlet = tabler-icon.with("\u{ebd7}")
 #let ti-oval = tabler-icon.with("\u{f02e}")
@@ -9824,6 +10895,7 @@
 #let ti-package-export = tabler-icon.with("\u{f07a}")
 #let ti-package-import = tabler-icon.with("\u{f07b}")
 #let ti-package-off = tabler-icon.with("\u{f16c}")
+#let ti-package-pin = tabler-icon.with("\u{10400}")
 #let ti-packages = tabler-icon.with("\u{f2c9}")
 #let ti-pacman = tabler-icon.with("\u{eebc}")
 #let ti-page-break = tabler-icon.with("\u{ec81}")
@@ -9846,6 +10918,7 @@
 #let ti-parking-circle = tabler-icon.with("\u{fd5a}")
 #let ti-parking-meter = tabler-icon.with("\u{10227}")
 #let ti-parking-off = tabler-icon.with("\u{f172}")
+#let ti-parking-pin = tabler-icon.with("\u{103ff}")
 #let ti-password = tabler-icon.with("\u{f4ca}")
 #let ti-password-fingerprint = tabler-icon.with("\u{fc7b}")
 #let ti-password-mobile-phone = tabler-icon.with("\u{fc7c}")
@@ -9856,6 +10929,7 @@
 #let ti-pdf = tabler-icon.with("\u{f7ac}")
 #let ti-peace = tabler-icon.with("\u{ecbe}")
 #let ti-pencil = tabler-icon.with("\u{eb04}")
+#let ti-pencil-ai = tabler-icon.with("\u{102a5}")
 #let ti-pencil-bolt = tabler-icon.with("\u{fbfd}")
 #let ti-pencil-cancel = tabler-icon.with("\u{fbfe}")
 #let ti-pencil-check = tabler-icon.with("\u{fbff}")
@@ -9865,15 +10939,19 @@
 #let ti-pencil-dollar = tabler-icon.with("\u{fc03}")
 #let ti-pencil-down = tabler-icon.with("\u{fc04}")
 #let ti-pencil-exclamation = tabler-icon.with("\u{fc05}")
+#let ti-pencil-flame = tabler-icon.with("\u{10341}")
 #let ti-pencil-heart = tabler-icon.with("\u{fc06}")
+#let ti-pencil-key = tabler-icon.with("\u{10340}")
 #let ti-pencil-minus = tabler-icon.with("\u{f1eb}")
 #let ti-pencil-off = tabler-icon.with("\u{f173}")
 #let ti-pencil-pause = tabler-icon.with("\u{fc07}")
 #let ti-pencil-pin = tabler-icon.with("\u{fc08}")
 #let ti-pencil-plus = tabler-icon.with("\u{f1ec}")
 #let ti-pencil-question = tabler-icon.with("\u{fc09}")
+#let ti-pencil-ruler = tabler-icon.with("\u{102ca}")
 #let ti-pencil-search = tabler-icon.with("\u{fc0a}")
 #let ti-pencil-share = tabler-icon.with("\u{fc0b}")
+#let ti-pencil-spark = tabler-icon.with("\u{1033f}")
 #let ti-pencil-star = tabler-icon.with("\u{fc0c}")
 #let ti-pencil-up = tabler-icon.with("\u{fc0d}")
 #let ti-pencil-x = tabler-icon.with("\u{fc0e}")
@@ -9928,6 +11006,7 @@
 #let ti-phone-off = tabler-icon.with("\u{ecf5}")
 #let ti-phone-outgoing = tabler-icon.with("\u{eb07}")
 #let ti-phone-pause = tabler-icon.with("\u{eb08}")
+#let ti-phone-pin = tabler-icon.with("\u{103fe}")
 #let ti-phone-plus = tabler-icon.with("\u{ec06}")
 #let ti-phone-ringing = tabler-icon.with("\u{ff9c}")
 #let ti-phone-spark = tabler-icon.with("\u{ffb1}")
@@ -9944,12 +11023,15 @@
 #let ti-photo-circle-plus = tabler-icon.with("\u{fc63}")
 #let ti-photo-code = tabler-icon.with("\u{f991}")
 #let ti-photo-cog = tabler-icon.with("\u{f992}")
+#let ti-photo-compare = tabler-icon.with("\u{10413}")
 #let ti-photo-dollar = tabler-icon.with("\u{f993}")
 #let ti-photo-down = tabler-icon.with("\u{f35f}")
 #let ti-photo-edit = tabler-icon.with("\u{f360}")
 #let ti-photo-exclamation = tabler-icon.with("\u{f994}")
+#let ti-photo-flame = tabler-icon.with("\u{102e0}")
 #let ti-photo-heart = tabler-icon.with("\u{f361}")
 #let ti-photo-hexagon = tabler-icon.with("\u{fc4b}")
+#let ti-photo-key = tabler-icon.with("\u{102df}")
 #let ti-photo-minus = tabler-icon.with("\u{f362}")
 #let ti-photo-off = tabler-icon.with("\u{ecf6}")
 #let ti-photo-pause = tabler-icon.with("\u{f995}")
@@ -9970,7 +11052,7 @@
 #let ti-photo-up = tabler-icon.with("\u{f38b}")
 #let ti-photo-video = tabler-icon.with("\u{fc95}")
 #let ti-photo-x = tabler-icon.with("\u{f367}")
-#let ti-physotherapist = tabler-icon.with("\u{eebe}")
+#let ti-physiotherapist = tabler-icon.with("\u{eebe}")
 #let ti-piano = tabler-icon.with("\u{fad3}")
 #let ti-pick = tabler-icon.with("\u{fafc}")
 #let ti-picnic-table = tabler-icon.with("\u{fed6}")
@@ -10003,6 +11085,7 @@
 #let ti-plane-departure = tabler-icon.with("\u{eb9a}")
 #let ti-plane-inflight = tabler-icon.with("\u{ef98}")
 #let ti-plane-off = tabler-icon.with("\u{f17a}")
+#let ti-plane-pin = tabler-icon.with("\u{103fd}")
 #let ti-plane-tilt = tabler-icon.with("\u{f1ed}")
 #let ti-planet = tabler-icon.with("\u{ec08}")
 #let ti-planet-off = tabler-icon.with("\u{f17b}")
@@ -10011,6 +11094,8 @@
 #let ti-plant-2-off = tabler-icon.with("\u{f17c}")
 #let ti-plant-off = tabler-icon.with("\u{f17d}")
 #let ti-play-basketball = tabler-icon.with("\u{fa66}")
+#let ti-play-bug = tabler-icon.with("\u{1028d}")
+#let ti-play-bugs = tabler-icon.with("\u{1028c}")
 #let ti-play-card = tabler-icon.with("\u{eebf}")
 #let ti-play-card-1 = tabler-icon.with("\u{1005c}")
 #let ti-play-card-10 = tabler-icon.with("\u{1005b}")
@@ -10074,7 +11159,9 @@
 #let ti-pointer-dollar = tabler-icon.with("\u{f99e}")
 #let ti-pointer-down = tabler-icon.with("\u{f99f}")
 #let ti-pointer-exclamation = tabler-icon.with("\u{f9a0}")
+#let ti-pointer-flame = tabler-icon.with("\u{1033e}")
 #let ti-pointer-heart = tabler-icon.with("\u{f9a1}")
+#let ti-pointer-key = tabler-icon.with("\u{1033d}")
 #let ti-pointer-minus = tabler-icon.with("\u{f9a2}")
 #let ti-pointer-off = tabler-icon.with("\u{f9a3}")
 #let ti-pointer-pause = tabler-icon.with("\u{f9a4}")
@@ -10083,6 +11170,7 @@
 #let ti-pointer-question = tabler-icon.with("\u{f9a7}")
 #let ti-pointer-search = tabler-icon.with("\u{f9a8}")
 #let ti-pointer-share = tabler-icon.with("\u{f9a9}")
+#let ti-pointer-spark = tabler-icon.with("\u{1033c}")
 #let ti-pointer-star = tabler-icon.with("\u{f9aa}")
 #let ti-pointer-up = tabler-icon.with("\u{f9ab}")
 #let ti-pointer-x = tabler-icon.with("\u{f9ac}")
@@ -10181,6 +11269,8 @@
 #let ti-rectangular-prism-plus = tabler-icon.with("\u{fab4}")
 #let ti-recycle = tabler-icon.with("\u{eb9b}")
 #let ti-recycle-off = tabler-icon.with("\u{f18c}")
+#let ti-reduce-motion = tabler-icon.with("\u{10294}")
+#let ti-reference-image = tabler-icon.with("\u{10293}")
 #let ti-refresh = tabler-icon.with("\u{eb13}")
 #let ti-refresh-alert = tabler-icon.with("\u{ed57}")
 #let ti-refresh-dot = tabler-icon.with("\u{efbf}")
@@ -10192,6 +11282,7 @@
 #let ti-relation-one-to-many = tabler-icon.with("\u{ed80}")
 #let ti-relation-one-to-one = tabler-icon.with("\u{ed81}")
 #let ti-reload = tabler-icon.with("\u{f3ae}")
+#let ti-remote-control = tabler-icon.with("\u{1028b}")
 #let ti-reorder = tabler-icon.with("\u{fc15}")
 #let ti-repeat = tabler-icon.with("\u{eb72}")
 #let ti-repeat-off = tabler-icon.with("\u{f18e}")
@@ -10238,6 +11329,7 @@
 #let ti-robot-off = tabler-icon.with("\u{f192}")
 #let ti-rocket = tabler-icon.with("\u{ec45}")
 #let ti-rocket-off = tabler-icon.with("\u{f193}")
+#let ti-rocking-chair = tabler-icon.with("\u{1028a}")
 #let ti-roller-skating = tabler-icon.with("\u{efd1}")
 #let ti-rollercoaster = tabler-icon.with("\u{f0a2}")
 #let ti-rollercoaster-off = tabler-icon.with("\u{f423}")
@@ -10264,6 +11356,7 @@
 #let ti-rotate-clockwise = tabler-icon.with("\u{eb15}")
 #let ti-rotate-clockwise-2 = tabler-icon.with("\u{ebb5}")
 #let ti-rotate-dot = tabler-icon.with("\u{efe5}")
+#let ti-rotate-key = tabler-icon.with("\u{1055c}")
 #let ti-rotate-rectangle = tabler-icon.with("\u{ec15}")
 #let ti-roulette = tabler-icon.with("\u{1025e}")
 #let ti-route = tabler-icon.with("\u{eb17}")
@@ -10293,6 +11386,7 @@
 #let ti-ruler-measure-2 = tabler-icon.with("\u{ff0f}")
 #let ti-ruler-off = tabler-icon.with("\u{f196}")
 #let ti-run = tabler-icon.with("\u{ec82}")
+#let ti-run-sprint = tabler-icon.with("\u{10289}")
 #let ti-rv-truck = tabler-icon.with("\u{fcc0}")
 #let ti-s-turn-down = tabler-icon.with("\u{f516}")
 #let ti-s-turn-left = tabler-icon.with("\u{f517}")
@@ -10323,6 +11417,7 @@
 #let ti-school = tabler-icon.with("\u{ecf7}")
 #let ti-school-bell = tabler-icon.with("\u{f64a}")
 #let ti-school-off = tabler-icon.with("\u{f19a}")
+#let ti-school-pin = tabler-icon.with("\u{103fc}")
 #let ti-scissors = tabler-icon.with("\u{eb1b}")
 #let ti-scissors-off = tabler-icon.with("\u{f19b}")
 #let ti-scooter = tabler-icon.with("\u{ec6c}")
@@ -10344,6 +11439,7 @@
 #let ti-sdk = tabler-icon.with("\u{f3af}")
 #let ti-search = tabler-icon.with("\u{eb1c}")
 #let ti-search-off = tabler-icon.with("\u{f19c}")
+#let ti-secret-phrases = tabler-icon.with("\u{10292}")
 #let ti-section = tabler-icon.with("\u{eed5}")
 #let ti-section-sign = tabler-icon.with("\u{f019}")
 #let ti-seedling = tabler-icon.with("\u{ed51}")
@@ -10352,6 +11448,7 @@
 #let ti-select = tabler-icon.with("\u{ec9e}")
 #let ti-select-all = tabler-icon.with("\u{f9f7}")
 #let ti-selector = tabler-icon.with("\u{eb1d}")
+#let ti-semi-trailer = tabler-icon.with("\u{10412}")
 #let ti-send = tabler-icon.with("\u{eb1e}")
 #let ti-send-2 = tabler-icon.with("\u{fd5d}")
 #let ti-send-off = tabler-icon.with("\u{f429}")
@@ -10379,7 +11476,9 @@
 #let ti-settings-dollar = tabler-icon.with("\u{f9b2}")
 #let ti-settings-down = tabler-icon.with("\u{f9b3}")
 #let ti-settings-exclamation = tabler-icon.with("\u{f9b4}")
+#let ti-settings-flame = tabler-icon.with("\u{102de}")
 #let ti-settings-heart = tabler-icon.with("\u{f9b5}")
+#let ti-settings-key = tabler-icon.with("\u{102dd}")
 #let ti-settings-minus = tabler-icon.with("\u{f9b6}")
 #let ti-settings-off = tabler-icon.with("\u{f19f}")
 #let ti-settings-pause = tabler-icon.with("\u{f9b7}")
@@ -10414,8 +11513,10 @@
 #let ti-shield-dollar = tabler-icon.with("\u{f9c4}")
 #let ti-shield-down = tabler-icon.with("\u{f9c5}")
 #let ti-shield-exclamation = tabler-icon.with("\u{f9c6}")
+#let ti-shield-flame = tabler-icon.with("\u{1033b}")
 #let ti-shield-half = tabler-icon.with("\u{f358}")
 #let ti-shield-heart = tabler-icon.with("\u{f9c7}")
+#let ti-shield-key = tabler-icon.with("\u{1033a}")
 #let ti-shield-lock = tabler-icon.with("\u{ed58}")
 #let ti-shield-minus = tabler-icon.with("\u{f9c8}")
 #let ti-shield-off = tabler-icon.with("\u{ecf8}")
@@ -10425,6 +11526,7 @@
 #let ti-shield-question = tabler-icon.with("\u{f9cc}")
 #let ti-shield-search = tabler-icon.with("\u{f9cd}")
 #let ti-shield-share = tabler-icon.with("\u{f9ce}")
+#let ti-shield-spark = tabler-icon.with("\u{10339}")
 #let ti-shield-star = tabler-icon.with("\u{f9cf}")
 #let ti-shield-up = tabler-icon.with("\u{f9d0}")
 #let ti-shield-x = tabler-icon.with("\u{eb23}")
@@ -10436,14 +11538,26 @@
 #let ti-shoe = tabler-icon.with("\u{efd2}")
 #let ti-shoe-off = tabler-icon.with("\u{f1a4}")
 #let ti-shopping-bag = tabler-icon.with("\u{f5f8}")
+#let ti-shopping-bag-bolt = tabler-icon.with("\u{10338}")
+#let ti-shopping-bag-cancel = tabler-icon.with("\u{10337}")
 #let ti-shopping-bag-check = tabler-icon.with("\u{fc16}")
+#let ti-shopping-bag-code = tabler-icon.with("\u{10336}")
+#let ti-shopping-bag-cog = tabler-icon.with("\u{10335}")
 #let ti-shopping-bag-discount = tabler-icon.with("\u{fc17}")
+#let ti-shopping-bag-dollar = tabler-icon.with("\u{10334}")
+#let ti-shopping-bag-down = tabler-icon.with("\u{10333}")
 #let ti-shopping-bag-edit = tabler-icon.with("\u{fc18}")
 #let ti-shopping-bag-exclamation = tabler-icon.with("\u{fc19}")
 #let ti-shopping-bag-heart = tabler-icon.with("\u{fda2}")
 #let ti-shopping-bag-minus = tabler-icon.with("\u{fc1a}")
+#let ti-shopping-bag-pause = tabler-icon.with("\u{10332}")
+#let ti-shopping-bag-pin = tabler-icon.with("\u{10331}")
 #let ti-shopping-bag-plus = tabler-icon.with("\u{fc1b}")
+#let ti-shopping-bag-question = tabler-icon.with("\u{10330}")
 #let ti-shopping-bag-search = tabler-icon.with("\u{fc1c}")
+#let ti-shopping-bag-share = tabler-icon.with("\u{1032f}")
+#let ti-shopping-bag-star = tabler-icon.with("\u{1032e}")
+#let ti-shopping-bag-up = tabler-icon.with("\u{1032d}")
 #let ti-shopping-bag-x = tabler-icon.with("\u{fc1d}")
 #let ti-shopping-cart = tabler-icon.with("\u{eb25}")
 #let ti-shopping-cart-bolt = tabler-icon.with("\u{fb57}")
@@ -10456,7 +11570,9 @@
 #let ti-shopping-cart-dollar = tabler-icon.with("\u{fb5e}")
 #let ti-shopping-cart-down = tabler-icon.with("\u{fb5f}")
 #let ti-shopping-cart-exclamation = tabler-icon.with("\u{fb60}")
+#let ti-shopping-cart-flame = tabler-icon.with("\u{1032c}")
 #let ti-shopping-cart-heart = tabler-icon.with("\u{fb61}")
+#let ti-shopping-cart-key = tabler-icon.with("\u{1032b}")
 #let ti-shopping-cart-minus = tabler-icon.with("\u{fb62}")
 #let ti-shopping-cart-off = tabler-icon.with("\u{eedc}")
 #let ti-shopping-cart-pause = tabler-icon.with("\u{fb63}")
@@ -10465,6 +11581,7 @@
 #let ti-shopping-cart-question = tabler-icon.with("\u{fb66}")
 #let ti-shopping-cart-search = tabler-icon.with("\u{fb67}")
 #let ti-shopping-cart-share = tabler-icon.with("\u{fb68}")
+#let ti-shopping-cart-spark = tabler-icon.with("\u{1032a}")
 #let ti-shopping-cart-star = tabler-icon.with("\u{fb69}")
 #let ti-shopping-cart-up = tabler-icon.with("\u{fb6a}")
 #let ti-shopping-cart-x = tabler-icon.with("\u{fb6b}")
@@ -10487,7 +11604,9 @@
 #let ti-signature = tabler-icon.with("\u{eee0}")
 #let ti-signature-off = tabler-icon.with("\u{f1a5}")
 #let ti-sitemap = tabler-icon.with("\u{eb9d}")
+#let ti-sitemap-minus = tabler-icon.with("\u{102dc}")
 #let ti-sitemap-off = tabler-icon.with("\u{f1a6}")
+#let ti-sitemap-plus = tabler-icon.with("\u{102db}")
 #let ti-skateboard = tabler-icon.with("\u{ecc2}")
 #let ti-skateboard-off = tabler-icon.with("\u{f42b}")
 #let ti-skateboarding = tabler-icon.with("\u{faca}")
@@ -10505,9 +11624,11 @@
 #let ti-smart-home-off = tabler-icon.with("\u{f1a7}")
 #let ti-smoking = tabler-icon.with("\u{ecc4}")
 #let ti-smoking-no = tabler-icon.with("\u{ecc3}")
+#let ti-snail = tabler-icon.with("\u{102c9}")
 #let ti-snowboarding = tabler-icon.with("\u{fd4f}")
 #let ti-snowflake = tabler-icon.with("\u{ec0b}")
 #let ti-snowflake-off = tabler-icon.with("\u{f1a8}")
+#let ti-snowflake-sun = tabler-icon.with("\u{10411}")
 #let ti-snowman = tabler-icon.with("\u{f26d}")
 #let ti-soccer-field = tabler-icon.with("\u{ed92}")
 #let ti-social = tabler-icon.with("\u{ebec}")
@@ -10525,14 +11646,17 @@
 #let ti-sort-ascending-2 = tabler-icon.with("\u{eee2}")
 #let ti-sort-ascending-letters = tabler-icon.with("\u{ef18}")
 #let ti-sort-ascending-numbers = tabler-icon.with("\u{ef19}")
+#let ti-sort-ascending-off = tabler-icon.with("\u{10410}")
 #let ti-sort-ascending-shapes = tabler-icon.with("\u{fd94}")
 #let ti-sort-ascending-small-big = tabler-icon.with("\u{fd95}")
 #let ti-sort-descending = tabler-icon.with("\u{eb27}")
 #let ti-sort-descending-2 = tabler-icon.with("\u{eee3}")
 #let ti-sort-descending-letters = tabler-icon.with("\u{ef1a}")
 #let ti-sort-descending-numbers = tabler-icon.with("\u{ef1b}")
+#let ti-sort-descending-off = tabler-icon.with("\u{1040f}")
 #let ti-sort-descending-shapes = tabler-icon.with("\u{fd97}")
 #let ti-sort-descending-small-big = tabler-icon.with("\u{fd96}")
+#let ti-sort-off = tabler-icon.with("\u{1040e}")
 #let ti-sort-z-a = tabler-icon.with("\u{f550}")
 #let ti-sos = tabler-icon.with("\u{f24a}")
 #let ti-soup = tabler-icon.with("\u{ef2e}")
@@ -10549,6 +11673,7 @@
 #let ti-sparkle-highlight = tabler-icon.with("\u{1025a}")
 #let ti-sparkles = tabler-icon.with("\u{f6d7}")
 #let ti-sparkles-2 = tabler-icon.with("\u{101a6}")
+#let ti-sparkles-2-off = tabler-icon.with("\u{10288}")
 #let ti-speakerphone = tabler-icon.with("\u{ed61}")
 #let ti-speedboat = tabler-icon.with("\u{ed93}")
 #let ti-sphere = tabler-icon.with("\u{fab8}")
@@ -10558,7 +11683,7 @@
 #let ti-spider = tabler-icon.with("\u{f293}")
 #let ti-spiral = tabler-icon.with("\u{f294}")
 #let ti-spiral-off = tabler-icon.with("\u{f42e}")
-#let ti-sport-billard = tabler-icon.with("\u{eee4}")
+#let ti-sport-billiard = tabler-icon.with("\u{eee4}")
 #let ti-spray = tabler-icon.with("\u{f50b}")
 #let ti-spy = tabler-icon.with("\u{f227}")
 #let ti-spy-off = tabler-icon.with("\u{f42f}")
@@ -10579,6 +11704,8 @@
 #let ti-square-chevrons-right = tabler-icon.with("\u{f64d}")
 #let ti-square-chevrons-up = tabler-icon.with("\u{f64e}")
 #let ti-square-dashed = tabler-icon.with("\u{100bb}")
+#let ti-square-dashed-top-solid = tabler-icon.with("\u{102b6}")
+#let ti-square-dashed-x = tabler-icon.with("\u{102b5}")
 #let ti-square-dot = tabler-icon.with("\u{ed59}")
 #let ti-square-f0 = tabler-icon.with("\u{f526}")
 #let ti-square-f1 = tabler-icon.with("\u{f527}")
@@ -10710,11 +11837,15 @@
 #let ti-stack-3 = tabler-icon.with("\u{ef9d}")
 #let ti-stack-back = tabler-icon.with("\u{fd26}")
 #let ti-stack-backward = tabler-icon.with("\u{fd27}")
+#let ti-stack-check = tabler-icon.with("\u{102a4}")
 #let ti-stack-forward = tabler-icon.with("\u{fd28}")
 #let ti-stack-front = tabler-icon.with("\u{fd29}")
 #let ti-stack-middle = tabler-icon.with("\u{fd2a}")
+#let ti-stack-minus = tabler-icon.with("\u{102a3}")
+#let ti-stack-plus = tabler-icon.with("\u{102a2}")
 #let ti-stack-pop = tabler-icon.with("\u{f234}")
 #let ti-stack-push = tabler-icon.with("\u{f235}")
+#let ti-stack-x = tabler-icon.with("\u{102a1}")
 #let ti-stairs = tabler-icon.with("\u{eca6}")
 #let ti-stairs-down = tabler-icon.with("\u{eca4}")
 #let ti-stairs-up = tabler-icon.with("\u{eca5}")
@@ -10734,6 +11865,7 @@
 #let ti-stethoscope-off = tabler-icon.with("\u{f432}")
 #let ti-sticker = tabler-icon.with("\u{eb2f}")
 #let ti-sticker-2 = tabler-icon.with("\u{fd3d}")
+#let ti-sticker-smile = tabler-icon.with("\u{10291}")
 #let ti-stopwatch = tabler-icon.with("\u{ff9b}")
 #let ti-storm = tabler-icon.with("\u{f24c}")
 #let ti-storm-off = tabler-icon.with("\u{f433}")
@@ -10753,6 +11885,7 @@
 #let ti-sum = tabler-icon.with("\u{eb73}")
 #let ti-sum-off = tabler-icon.with("\u{f1ab}")
 #let ti-sun = tabler-icon.with("\u{eb30}")
+#let ti-sun-arrow-up = tabler-icon.with("\u{1055b}")
 #let ti-sun-electricity = tabler-icon.with("\u{fcc2}")
 #let ti-sun-high = tabler-icon.with("\u{f236}")
 #let ti-sun-low = tabler-icon.with("\u{f237}")
@@ -10779,28 +11912,65 @@
 #let ti-sword = tabler-icon.with("\u{f030}")
 #let ti-sword-off = tabler-icon.with("\u{f434}")
 #let ti-swords = tabler-icon.with("\u{f132}")
+#let ti-tab-close = tabler-icon.with("\u{10270}")
 #let ti-table = tabler-icon.with("\u{eba1}")
 #let ti-table-alias = tabler-icon.with("\u{f25b}")
+#let ti-table-bolt = tabler-icon.with("\u{10329}")
+#let ti-table-cancel = tabler-icon.with("\u{10328}")
+#let ti-table-check = tabler-icon.with("\u{10327}")
+#let ti-table-code = tabler-icon.with("\u{10326}")
+#let ti-table-cog = tabler-icon.with("\u{10325}")
 #let ti-table-column = tabler-icon.with("\u{faff}")
 #let ti-table-dashed = tabler-icon.with("\u{100ba}")
+#let ti-table-dollar = tabler-icon.with("\u{10324}")
 #let ti-table-down = tabler-icon.with("\u{fa1c}")
+#let ti-table-exclamation = tabler-icon.with("\u{10323}")
 #let ti-table-export = tabler-icon.with("\u{eef8}")
 #let ti-table-heart = tabler-icon.with("\u{fa1d}")
 #let ti-table-import = tabler-icon.with("\u{eef9}")
 #let ti-table-minus = tabler-icon.with("\u{fa1e}")
 #let ti-table-off = tabler-icon.with("\u{eefa}")
 #let ti-table-options = tabler-icon.with("\u{f25c}")
+#let ti-table-pause = tabler-icon.with("\u{10322}")
+#let ti-table-pin = tabler-icon.with("\u{10321}")
 #let ti-table-plus = tabler-icon.with("\u{fa1f}")
+#let ti-table-question = tabler-icon.with("\u{10320}")
 #let ti-table-row = tabler-icon.with("\u{fb00}")
+#let ti-table-search = tabler-icon.with("\u{1031f}")
 #let ti-table-share = tabler-icon.with("\u{fa20}")
 #let ti-table-shortcut = tabler-icon.with("\u{f25d}")
 #let ti-table-spark = tabler-icon.with("\u{ffad}")
+#let ti-table-star = tabler-icon.with("\u{1031e}")
+#let ti-table-up = tabler-icon.with("\u{1031d}")
+#let ti-table-x = tabler-icon.with("\u{1031c}")
+#let ti-tabs = tabler-icon.with("\u{10287}")
 #let ti-tag = tabler-icon.with("\u{10096}")
+#let ti-tag-bolt = tabler-icon.with("\u{1031b}")
+#let ti-tag-cancel = tabler-icon.with("\u{1031a}")
+#let ti-tag-check = tabler-icon.with("\u{10319}")
+#let ti-tag-code = tabler-icon.with("\u{10318}")
+#let ti-tag-cog = tabler-icon.with("\u{10317}")
+#let ti-tag-dollar = tabler-icon.with("\u{10316}")
+#let ti-tag-down = tabler-icon.with("\u{10315}")
+#let ti-tag-exclamation = tabler-icon.with("\u{10314}")
+#let ti-tag-heart = tabler-icon.with("\u{10313}")
 #let ti-tag-minus = tabler-icon.with("\u{eb34}")
 #let ti-tag-off = tabler-icon.with("\u{efc0}")
+#let ti-tag-pause = tabler-icon.with("\u{10312}")
+#let ti-tag-pin = tabler-icon.with("\u{10311}")
 #let ti-tag-plus = tabler-icon.with("\u{10097}")
+#let ti-tag-question = tabler-icon.with("\u{10310}")
+#let ti-tag-search = tabler-icon.with("\u{1030f}")
+#let ti-tag-share = tabler-icon.with("\u{1030e}")
+#let ti-tag-star = tabler-icon.with("\u{1030d}")
 #let ti-tag-starred = tabler-icon.with("\u{fc99}")
+#let ti-tag-up = tabler-icon.with("\u{1030c}")
+#let ti-tag-x = tabler-icon.with("\u{1030b}")
 #let ti-tags = tabler-icon.with("\u{ef86}")
+#let ti-tags-chevron-down = tabler-icon.with("\u{10286}")
+#let ti-tags-chevron-left = tabler-icon.with("\u{10285}")
+#let ti-tags-chevron-right = tabler-icon.with("\u{10284}")
+#let ti-tags-chevron-up = tabler-icon.with("\u{10283}")
 #let ti-tags-off = tabler-icon.with("\u{efc1}")
 #let ti-taiwan-dollar = tabler-icon.with("\u{10246}")
 #let ti-tallymark-1 = tabler-icon.with("\u{ec46}")
@@ -10831,6 +12001,7 @@
 #let ti-template-off = tabler-icon.with("\u{f1b0}")
 #let ti-tent = tabler-icon.with("\u{eefb}")
 #let ti-tent-off = tabler-icon.with("\u{f435}")
+#let ti-tent-pin = tabler-icon.with("\u{103fb}")
 #let ti-terminal = tabler-icon.with("\u{ebdc}")
 #let ti-terminal-2 = tabler-icon.with("\u{ebef}")
 #let ti-test-pipe = tabler-icon.with("\u{eb3a}")
@@ -10843,21 +12014,32 @@
 #let ti-text-direction-ltr = tabler-icon.with("\u{eefc}")
 #let ti-text-direction-rtl = tabler-icon.with("\u{eefd}")
 #let ti-text-grammar = tabler-icon.with("\u{fd6d}")
+#let ti-text-height = tabler-icon.with("\u{1040d}")
 #let ti-text-increase = tabler-icon.with("\u{f203}")
 #let ti-text-orientation = tabler-icon.with("\u{f2a4}")
+#let ti-text-outline = tabler-icon.with("\u{1026f}")
 #let ti-text-plus = tabler-icon.with("\u{f2a5}")
 #let ti-text-recognition = tabler-icon.with("\u{f204}")
+#let ti-text-regex-asterisk = tabler-icon.with("\u{1026e}")
+#let ti-text-regex-end = tabler-icon.with("\u{1026d}")
+#let ti-text-regex-plus = tabler-icon.with("\u{1026c}")
+#let ti-text-regex-question = tabler-icon.with("\u{1026b}")
+#let ti-text-regex-start = tabler-icon.with("\u{1026a}")
 #let ti-text-resize = tabler-icon.with("\u{ef87}")
 #let ti-text-scan-2 = tabler-icon.with("\u{fcc3}")
 #let ti-text-scan-ai = tabler-icon.with("\u{10257}")
 #let ti-text-size = tabler-icon.with("\u{f2b1}")
 #let ti-text-spellcheck = tabler-icon.with("\u{f2a6}")
+#let ti-text-width = tabler-icon.with("\u{1040c}")
 #let ti-text-wrap = tabler-icon.with("\u{ebdd}")
 #let ti-text-wrap-column = tabler-icon.with("\u{feb2}")
 #let ti-text-wrap-disabled = tabler-icon.with("\u{eca7}")
 #let ti-texture = tabler-icon.with("\u{f51b}")
 #let ti-theater = tabler-icon.with("\u{f79b}")
 #let ti-thermometer = tabler-icon.with("\u{ef67}")
+#let ti-thinking-high = tabler-icon.with("\u{10282}")
+#let ti-thinking-low = tabler-icon.with("\u{10281}")
+#let ti-thinking-medium = tabler-icon.with("\u{10280}")
 #let ti-thumb-down = tabler-icon.with("\u{eb3b}")
 #let ti-thumb-down-off = tabler-icon.with("\u{f436}")
 #let ti-thumb-up = tabler-icon.with("\u{eb3c}")
@@ -10900,6 +12082,7 @@
 #let ti-tools-kitchen = tabler-icon.with("\u{ed64}")
 #let ti-tools-kitchen-2 = tabler-icon.with("\u{eeff}")
 #let ti-tools-kitchen-2-off = tabler-icon.with("\u{f1b5}")
+#let ti-tools-kitchen-2-pin = tabler-icon.with("\u{103fa}")
 #let ti-tools-kitchen-3 = tabler-icon.with("\u{fd2b}")
 #let ti-tools-kitchen-off = tabler-icon.with("\u{f1b6}")
 #let ti-tools-off = tabler-icon.with("\u{f1b7}")
@@ -10955,6 +12138,7 @@
 #let ti-trash-off = tabler-icon.with("\u{ed65}")
 #let ti-trash-x = tabler-icon.with("\u{ef88}")
 #let ti-treadmill = tabler-icon.with("\u{fa6e}")
+#let ti-treasure-chest = tabler-icon.with("\u{1027f}")
 #let ti-tree = tabler-icon.with("\u{ef01}")
 #let ti-trees = tabler-icon.with("\u{ec10}")
 #let ti-trekking = tabler-icon.with("\u{f5ad}")
@@ -10966,6 +12150,7 @@
 #let ti-trending-up-3 = tabler-icon.with("\u{edc4}")
 #let ti-trending-up-down = tabler-icon.with("\u{101fb}")
 #let ti-triangle = tabler-icon.with("\u{eb44}")
+#let ti-triangle-dashed = tabler-icon.with("\u{102b4}")
 #let ti-triangle-inverted = tabler-icon.with("\u{f01d}")
 #let ti-triangle-minus = tabler-icon.with("\u{fc9b}")
 #let ti-triangle-minus-2 = tabler-icon.with("\u{fc9a}")
@@ -10981,9 +12166,11 @@
 #let ti-trowel = tabler-icon.with("\u{f368}")
 #let ti-truck = tabler-icon.with("\u{ebc4}")
 #let ti-truck-delivery = tabler-icon.with("\u{ec4b}")
+#let ti-truck-delivery-pin = tabler-icon.with("\u{103f9}")
 #let ti-truck-loading = tabler-icon.with("\u{f1da}")
 #let ti-truck-off = tabler-icon.with("\u{ef03}")
 #let ti-truck-return = tabler-icon.with("\u{ec4c}")
+#let ti-twig = tabler-icon.with("\u{1027e}")
 #let ti-txt = tabler-icon.with("\u{f3b1}")
 #let ti-typeface = tabler-icon.with("\u{fdab}")
 #let ti-typography = tabler-icon.with("\u{ebc5}")
@@ -10999,6 +12186,7 @@
 #let ti-umbrella-closed-2 = tabler-icon.with("\u{ff0d}")
 #let ti-umbrella-off = tabler-icon.with("\u{f1bb}")
 #let ti-underline = tabler-icon.with("\u{eba2}")
+#let ti-underline-off = tabler-icon.with("\u{10269}")
 #let ti-unicycle = tabler-icon.with("\u{10244}")
 #let ti-universe = tabler-icon.with("\u{fcc4}")
 #let ti-unlink = tabler-icon.with("\u{eb46}")
@@ -11017,6 +12205,7 @@
 #let ti-user-down = tabler-icon.with("\u{f9d6}")
 #let ti-user-edit = tabler-icon.with("\u{f7cc}")
 #let ti-user-exclamation = tabler-icon.with("\u{ec12}")
+#let ti-user-flame = tabler-icon.with("\u{102da}")
 #let ti-user-heart = tabler-icon.with("\u{f7cd}")
 #let ti-user-hexagon = tabler-icon.with("\u{fc4e}")
 #let ti-user-key = tabler-icon.with("\u{101ea}")
@@ -11032,15 +12221,34 @@
 #let ti-user-search = tabler-icon.with("\u{ef89}")
 #let ti-user-share = tabler-icon.with("\u{f9d8}")
 #let ti-user-shield = tabler-icon.with("\u{f7d0}")
+#let ti-user-spark = tabler-icon.with("\u{102d9}")
 #let ti-user-square = tabler-icon.with("\u{fc51}")
 #let ti-user-square-rounded = tabler-icon.with("\u{fc50}")
 #let ti-user-star = tabler-icon.with("\u{f7d1}")
 #let ti-user-up = tabler-icon.with("\u{f7d2}")
 #let ti-user-x = tabler-icon.with("\u{eb4c}")
 #let ti-users = tabler-icon.with("\u{ebf2}")
+#let ti-users-bolt = tabler-icon.with("\u{1030a}")
+#let ti-users-cancel = tabler-icon.with("\u{10309}")
+#let ti-users-check = tabler-icon.with("\u{10308}")
+#let ti-users-code = tabler-icon.with("\u{10307}")
+#let ti-users-cog = tabler-icon.with("\u{10306}")
+#let ti-users-dollar = tabler-icon.with("\u{10305}")
+#let ti-users-down = tabler-icon.with("\u{10304}")
+#let ti-users-exclamation = tabler-icon.with("\u{10303}")
 #let ti-users-group = tabler-icon.with("\u{fa21}")
+#let ti-users-heart = tabler-icon.with("\u{10302}")
 #let ti-users-minus = tabler-icon.with("\u{fa0e}")
+#let ti-users-pause = tabler-icon.with("\u{10301}")
+#let ti-users-pin = tabler-icon.with("\u{10300}")
 #let ti-users-plus = tabler-icon.with("\u{fa0f}")
+#let ti-users-question = tabler-icon.with("\u{102ff}")
+#let ti-users-search = tabler-icon.with("\u{102fe}")
+#let ti-users-share = tabler-icon.with("\u{102fd}")
+#let ti-users-star = tabler-icon.with("\u{102fc}")
+#let ti-users-up = tabler-icon.with("\u{102fb}")
+#let ti-users-x = tabler-icon.with("\u{102fa}")
+#let ti-utility-trailer = tabler-icon.with("\u{1040b}")
 #let ti-uv-index = tabler-icon.with("\u{f3b2}")
 #let ti-ux-circle = tabler-icon.with("\u{f369}")
 #let ti-vaccine = tabler-icon.with("\u{ef04}")
@@ -11052,6 +12260,7 @@
 #let ti-variable-minus = tabler-icon.with("\u{f36a}")
 #let ti-variable-off = tabler-icon.with("\u{f1bd}")
 #let ti-variable-plus = tabler-icon.with("\u{f36b}")
+#let ti-vault = tabler-icon.with("\u{1027d}")
 #let ti-vector = tabler-icon.with("\u{eca9}")
 #let ti-vector-bezier = tabler-icon.with("\u{ef1d}")
 #let ti-vector-bezier-2 = tabler-icon.with("\u{f1a3}")
@@ -11065,6 +12274,7 @@
 #let ti-versions = tabler-icon.with("\u{ed52}")
 #let ti-versions-off = tabler-icon.with("\u{f1c0}")
 #let ti-video = tabler-icon.with("\u{ed22}")
+#let ti-video-conference = tabler-icon.with("\u{1055a}")
 #let ti-video-minus = tabler-icon.with("\u{ed1f}")
 #let ti-video-off = tabler-icon.with("\u{ed20}")
 #let ti-video-plus = tabler-icon.with("\u{ed21}")
@@ -11083,11 +12293,14 @@
 #let ti-vip = tabler-icon.with("\u{f3b3}")
 #let ti-vip-2 = tabler-icon.with("\u{101fa}")
 #let ti-vip-off = tabler-icon.with("\u{f43a}")
+#let ti-virtual-space = tabler-icon.with("\u{10268}")
 #let ti-virus = tabler-icon.with("\u{eb74}")
 #let ti-virus-off = tabler-icon.with("\u{ed66}")
 #let ti-virus-search = tabler-icon.with("\u{ed67}")
 #let ti-vocabulary = tabler-icon.with("\u{ef1e}")
 #let ti-vocabulary-off = tabler-icon.with("\u{f43b}")
+#let ti-voice = tabler-icon.with("\u{1028f}")
+#let ti-voice-2 = tabler-icon.with("\u{10290}")
 #let ti-volcano = tabler-icon.with("\u{f79c}")
 #let ti-volume = tabler-icon.with("\u{eb51}")
 #let ti-volume-2 = tabler-icon.with("\u{eb4f}")
@@ -11138,6 +12351,7 @@
 #let ti-wave-saw-tool = tabler-icon.with("\u{ecd3}")
 #let ti-wave-sine = tabler-icon.with("\u{ecd4}")
 #let ti-wave-square = tabler-icon.with("\u{ecd5}")
+#let ti-waveform = tabler-icon.with("\u{102c6}")
 #let ti-waves-electricity = tabler-icon.with("\u{fcc5}")
 #let ti-webhook = tabler-icon.with("\u{f01e}")
 #let ti-webhook-off = tabler-icon.with("\u{f43d}")
@@ -11178,10 +12392,13 @@
 #let ti-world-down = tabler-icon.with("\u{f9df}")
 #let ti-world-download = tabler-icon.with("\u{ef8a}")
 #let ti-world-exclamation = tabler-icon.with("\u{f9e0}")
+#let ti-world-flame = tabler-icon.with("\u{102f9}")
 #let ti-world-heart = tabler-icon.with("\u{f9e1}")
+#let ti-world-key = tabler-icon.with("\u{102f8}")
 #let ti-world-latitude = tabler-icon.with("\u{ed2e}")
 #let ti-world-longitude = tabler-icon.with("\u{ed2f}")
 #let ti-world-map = tabler-icon.with("\u{101e9}")
+#let ti-world-map-off = tabler-icon.with("\u{102c8}")
 #let ti-world-minus = tabler-icon.with("\u{f9e2}")
 #let ti-world-off = tabler-icon.with("\u{f1ca}")
 #let ti-world-pause = tabler-icon.with("\u{f9e3}")
@@ -11190,6 +12407,7 @@
 #let ti-world-question = tabler-icon.with("\u{f9e6}")
 #let ti-world-search = tabler-icon.with("\u{f9e7}")
 #let ti-world-share = tabler-icon.with("\u{f9e8}")
+#let ti-world-spark = tabler-icon.with("\u{102f7}")
 #let ti-world-star = tabler-icon.with("\u{f9e9}")
 #let ti-world-up = tabler-icon.with("\u{f9ea}")
 #let ti-world-upload = tabler-icon.with("\u{ef8b}")
@@ -11209,6 +12427,7 @@
 #let ti-xbox-y = tabler-icon.with("\u{f2b9}")
 #let ti-xd = tabler-icon.with("\u{fa33}")
 #let ti-xxx = tabler-icon.with("\u{fc20}")
+#let ti-yarn = tabler-icon.with("\u{1027c}")
 #let ti-yin-yang = tabler-icon.with("\u{ec35}")
 #let ti-yoga = tabler-icon.with("\u{f01f}")
 #let ti-zeppelin = tabler-icon.with("\u{f270}")
@@ -11242,6 +12461,7 @@
 #let ti-zoom-replace = tabler-icon.with("\u{f2a7}")
 #let ti-zoom-reset = tabler-icon.with("\u{f295}")
 #let ti-zoom-scan = tabler-icon.with("\u{fcb0}")
+#let ti-zsh = tabler-icon.with("\u{102c7}")
 #let ti-zzz = tabler-icon.with("\u{f228}")
 #let ti-zzz-off = tabler-icon.with("\u{f440}")
 #let ti-accessible-filled = tabler-icon.with("\u{f6ea}")
@@ -11252,10 +12472,12 @@
 #let ti-aerial-lift-filled = tabler-icon.with("\u{10101}")
 #let ti-affiliate-filled = tabler-icon.with("\u{f6ed}")
 #let ti-air-balloon-filled = tabler-icon.with("\u{10100}")
+#let ti-air-conditioning-disabled-filled = tabler-icon.with("\u{10559}")
 #let ti-alarm-filled = tabler-icon.with("\u{f709}")
 #let ti-alarm-minus-filled = tabler-icon.with("\u{f70a}")
 #let ti-alarm-plus-filled = tabler-icon.with("\u{f70b}")
 #let ti-alarm-snooze-filled = tabler-icon.with("\u{f70c}")
+#let ti-album-filled = tabler-icon.with("\u{10558}")
 #let ti-alert-circle-filled = tabler-icon.with("\u{f6ee}")
 #let ti-alert-hexagon-filled = tabler-icon.with("\u{fa34}")
 #let ti-alert-octagon-filled = tabler-icon.with("\u{f6ef}")
@@ -11266,17 +12488,23 @@
 #let ti-align-box-bottom-center-filled = tabler-icon.with("\u{f70e}")
 #let ti-align-box-bottom-left-filled = tabler-icon.with("\u{f70f}")
 #let ti-align-box-bottom-right-filled = tabler-icon.with("\u{f710}")
+#let ti-align-box-center-bottom-filled = tabler-icon.with("\u{10557}")
 #let ti-align-box-center-middle-filled = tabler-icon.with("\u{f7d4}")
+#let ti-align-box-center-stretch-filled = tabler-icon.with("\u{10556}")
+#let ti-align-box-center-top-filled = tabler-icon.with("\u{10555}")
 #let ti-align-box-left-bottom-filled = tabler-icon.with("\u{f711}")
 #let ti-align-box-left-middle-filled = tabler-icon.with("\u{f712}")
+#let ti-align-box-left-stretch-filled = tabler-icon.with("\u{10554}")
 #let ti-align-box-left-top-filled = tabler-icon.with("\u{f713}")
 #let ti-align-box-right-bottom-filled = tabler-icon.with("\u{f714}")
 #let ti-align-box-right-middle-filled = tabler-icon.with("\u{f7d5}")
+#let ti-align-box-right-stretch-filled = tabler-icon.with("\u{10553}")
 #let ti-align-box-right-top-filled = tabler-icon.with("\u{f715}")
 #let ti-align-box-top-center-filled = tabler-icon.with("\u{f716}")
 #let ti-align-box-top-left-filled = tabler-icon.with("\u{f717}")
 #let ti-align-box-top-right-filled = tabler-icon.with("\u{f718}")
 #let ti-analyze-filled = tabler-icon.with("\u{f719}")
+#let ti-aperture-filled = tabler-icon.with("\u{10552}")
 #let ti-app-window-filled = tabler-icon.with("\u{f71a}")
 #let ti-apple-filled = tabler-icon.with("\u{10017}")
 #let ti-apps-filled = tabler-icon.with("\u{f6f1}")
@@ -11328,12 +12556,15 @@
 #let ti-asset-filled = tabler-icon.with("\u{fe9d}")
 #let ti-atom-2-filled = tabler-icon.with("\u{f71b}")
 #let ti-automatic-gearbox-filled = tabler-icon.with("\u{1002a}")
+#let ti-avocado-filled = tabler-icon.with("\u{10551}")
 #let ti-award-filled = tabler-icon.with("\u{f71c}")
 #let ti-baby-carriage-filled = tabler-icon.with("\u{fe9c}")
 #let ti-backspace-filled = tabler-icon.with("\u{f7dc}")
 #let ti-badge-filled = tabler-icon.with("\u{f667}")
+#let ti-badge-2k-filled = tabler-icon.with("\u{10550}")
 #let ti-badge-3d-filled = tabler-icon.with("\u{fe9b}")
 #let ti-badge-4k-filled = tabler-icon.with("\u{fe9a}")
+#let ti-badge-5k-filled = tabler-icon.with("\u{1054f}")
 #let ti-badge-8k-filled = tabler-icon.with("\u{fe99}")
 #let ti-badge-ad-filled = tabler-icon.with("\u{fe98}")
 #let ti-badge-ar-filled = tabler-icon.with("\u{fe97}")
@@ -11345,13 +12576,20 @@
 #let ti-badge-vr-filled = tabler-icon.with("\u{fe91}")
 #let ti-badge-wc-filled = tabler-icon.with("\u{fe90}")
 #let ti-badges-filled = tabler-icon.with("\u{f7dd}")
+#let ti-ball-american-football-filled = tabler-icon.with("\u{1054e}")
+#let ti-ball-basketball-filled = tabler-icon.with("\u{1054d}")
 #let ti-ball-bowling-filled = tabler-icon.with("\u{101c5}")
+#let ti-ball-tennis-filled = tabler-icon.with("\u{1054c}")
+#let ti-ball-volleyball-filled = tabler-icon.with("\u{1054b}")
 #let ti-balloon-filled = tabler-icon.with("\u{fa84}")
 #let ti-ballpen-filled = tabler-icon.with("\u{fa85}")
+#let ti-ban-filled = tabler-icon.with("\u{1054a}")
+#let ti-banana-filled = tabler-icon.with("\u{10549}")
 #let ti-bandage-filled = tabler-icon.with("\u{f7de}")
 #let ti-barbell-filled = tabler-icon.with("\u{fe8f}")
 #let ti-barrier-block-filled = tabler-icon.with("\u{fe8e}")
 #let ti-basket-filled = tabler-icon.with("\u{f7df}")
+#let ti-bat-filled = tabler-icon.with("\u{10548}")
 #let ti-bath-filled = tabler-icon.with("\u{f71d}")
 #let ti-battery-filled = tabler-icon.with("\u{f668}")
 #let ti-battery-1-filled = tabler-icon.with("\u{f71e}")
@@ -11364,6 +12602,7 @@
 #let ti-battery-vertical-2-filled = tabler-icon.with("\u{10027}")
 #let ti-battery-vertical-3-filled = tabler-icon.with("\u{10026}")
 #let ti-battery-vertical-4-filled = tabler-icon.with("\u{10025}")
+#let ti-battery-vertical-charging-filled = tabler-icon.with("\u{10547}")
 #let ti-bed-filled = tabler-icon.with("\u{f7e0}")
 #let ti-bed-flat-filled = tabler-icon.with("\u{fe8d}")
 #let ti-beer-filled = tabler-icon.with("\u{f7e1}")
@@ -11380,13 +12619,16 @@
 #let ti-binoculars-filled = tabler-icon.with("\u{ff0b}")
 #let ti-biohazard-filled = tabler-icon.with("\u{fe8c}")
 #let ti-blade-filled = tabler-icon.with("\u{f7e2}")
+#let ti-bleach-chlorine-filled = tabler-icon.with("\u{10546}")
 #let ti-blender-filled = tabler-icon.with("\u{10022}")
 #let ti-blob-filled = tabler-icon.with("\u{feb1}")
+#let ti-blur-filled = tabler-icon.with("\u{10545}")
 #let ti-bolt-filled = tabler-icon.with("\u{10021}")
 #let ti-bomb-filled = tabler-icon.with("\u{fa86}")
 #let ti-bone-filled = tabler-icon.with("\u{fe8b}")
 #let ti-bong-filled = tabler-icon.with("\u{10020}")
 #let ti-book-filled = tabler-icon.with("\u{fa87}")
+#let ti-book-2-filled = tabler-icon.with("\u{10544}")
 #let ti-bookmark-filled = tabler-icon.with("\u{fa88}")
 #let ti-bookmarks-filled = tabler-icon.with("\u{fb1f}")
 #let ti-boom-filled = tabler-icon.with("\u{fe8a}")
@@ -11397,6 +12639,7 @@
 #let ti-bowl-filled = tabler-icon.with("\u{fb22}")
 #let ti-bowl-chopsticks-filled = tabler-icon.with("\u{fe88}")
 #let ti-bowl-spoon-filled = tabler-icon.with("\u{fe87}")
+#let ti-box-filled = tabler-icon.with("\u{10542}")
 #let ti-box-align-bottom-filled = tabler-icon.with("\u{fa8a}")
 #let ti-box-align-bottom-left-filled = tabler-icon.with("\u{fa8b}")
 #let ti-box-align-bottom-right-filled = tabler-icon.with("\u{fa8c}")
@@ -11405,6 +12648,7 @@
 #let ti-box-align-top-filled = tabler-icon.with("\u{fa8f}")
 #let ti-box-align-top-left-filled = tabler-icon.with("\u{fa90}")
 #let ti-box-align-top-right-filled = tabler-icon.with("\u{fa91}")
+#let ti-box-model-2-filled = tabler-icon.with("\u{10543}")
 #let ti-box-multiple-filled = tabler-icon.with("\u{1001f}")
 #let ti-brand-angular-filled = tabler-icon.with("\u{10095}")
 #let ti-brand-apple-filled = tabler-icon.with("\u{fd74}")
@@ -11423,6 +12667,7 @@
 #let ti-brand-patreon-filled = tabler-icon.with("\u{fcff}")
 #let ti-brand-paypal-filled = tabler-icon.with("\u{f7e9}")
 #let ti-brand-pinterest-filled = tabler-icon.with("\u{1008f}")
+#let ti-brand-signal-filled = tabler-icon.with("\u{1027b}")
 #let ti-brand-sketch-filled = tabler-icon.with("\u{1008e}")
 #let ti-brand-snapchat-filled = tabler-icon.with("\u{1008d}")
 #let ti-brand-spotify-filled = tabler-icon.with("\u{fe86}")
@@ -11444,14 +12689,20 @@
 #let ti-briefcase-filled = tabler-icon.with("\u{fd00}")
 #let ti-briefcase-2-filled = tabler-icon.with("\u{fe84}")
 #let ti-brightness-filled = tabler-icon.with("\u{fe82}")
+#let ti-brightness-2-filled = tabler-icon.with("\u{10541}")
 #let ti-brightness-auto-filled = tabler-icon.with("\u{fe83}")
 #let ti-brightness-down-filled = tabler-icon.with("\u{fb23}")
+#let ti-brightness-half-filled = tabler-icon.with("\u{10540}")
 #let ti-brightness-up-filled = tabler-icon.with("\u{fb24}")
+#let ti-browser-filled = tabler-icon.with("\u{1053d}")
+#let ti-browser-check-filled = tabler-icon.with("\u{1053f}")
+#let ti-browser-x-filled = tabler-icon.with("\u{1053e}")
 #let ti-bubble-filled = tabler-icon.with("\u{fec3}")
 #let ti-bubble-text-filled = tabler-icon.with("\u{100a5}")
 #let ti-bug-filled = tabler-icon.with("\u{fd01}")
 #let ti-building-bridge-2-filled = tabler-icon.with("\u{10189}")
 #let ti-building-broadcast-tower-filled = tabler-icon.with("\u{fe81}")
+#let ti-building-castle-filled = tabler-icon.with("\u{1053c}")
 #let ti-bulb-filled = tabler-icon.with("\u{f66a}")
 #let ti-bus-filled = tabler-icon.with("\u{100ff}")
 #let ti-butterfly-filled = tabler-icon.with("\u{10016}")
@@ -11462,6 +12713,8 @@
 #let ti-calendar-month-filled = tabler-icon.with("\u{100b8}")
 #let ti-calendar-week-filled = tabler-icon.with("\u{100b7}")
 #let ti-camera-filled = tabler-icon.with("\u{fa37}")
+#let ti-camera-rotate-filled = tabler-icon.with("\u{1053b}")
+#let ti-camera-selfie-filled = tabler-icon.with("\u{1053a}")
 #let ti-campfire-filled = tabler-icon.with("\u{fb28}")
 #let ti-candle-filled = tabler-icon.with("\u{fc23}")
 #let ti-cannabis-filled = tabler-icon.with("\u{10015}")
@@ -11471,6 +12724,7 @@
 #let ti-car-filled = tabler-icon.with("\u{1004c}")
 #let ti-car-4wd-filled = tabler-icon.with("\u{1001e}")
 #let ti-car-crane-filled = tabler-icon.with("\u{100fe}")
+#let ti-car-door-filled = tabler-icon.with("\u{10539}")
 #let ti-car-fan-filled = tabler-icon.with("\u{1001d}")
 #let ti-car-suv-filled = tabler-icon.with("\u{1004d}")
 #let ti-carambola-filled = tabler-icon.with("\u{10014}")
@@ -11487,12 +12741,16 @@
 #let ti-carousel-vertical-filled = tabler-icon.with("\u{fa93}")
 #let ti-cash-banknote-filled = tabler-icon.with("\u{fe80}")
 #let ti-category-filled = tabler-icon.with("\u{fb2e}")
+#let ti-category-2-filled = tabler-icon.with("\u{10538}")
+#let ti-cell-signal-1-filled = tabler-icon.with("\u{10537}")
 #let ti-charging-pile-filled = tabler-icon.with("\u{1001b}")
 #let ti-chart-area-filled = tabler-icon.with("\u{f66b}")
 #let ti-chart-area-line-filled = tabler-icon.with("\u{f66c}")
 #let ti-chart-bubble-filled = tabler-icon.with("\u{f66d}")
 #let ti-chart-candle-filled = tabler-icon.with("\u{f66e}")
 #let ti-chart-donut-filled = tabler-icon.with("\u{f66f}")
+#let ti-chart-donut-2-filled = tabler-icon.with("\u{10536}")
+#let ti-chart-donut-3-filled = tabler-icon.with("\u{10535}")
 #let ti-chart-dots-filled = tabler-icon.with("\u{fd04}")
 #let ti-chart-dots-2-filled = tabler-icon.with("\u{100dd}")
 #let ti-chart-dots-3-filled = tabler-icon.with("\u{100dc}")
@@ -11502,6 +12760,7 @@
 #let ti-chart-pie-2-filled = tabler-icon.with("\u{100da}")
 #let ti-chart-pie-3-filled = tabler-icon.with("\u{100d9}")
 #let ti-chart-pie-4-filled = tabler-icon.with("\u{100d8}")
+#let ti-chart-treemap-filled = tabler-icon.with("\u{10534}")
 #let ti-check-filled = tabler-icon.with("\u{101e6}")
 #let ti-chef-hat-filled = tabler-icon.with("\u{100d7}")
 #let ti-cherry-filled = tabler-icon.with("\u{f728}")
@@ -11513,6 +12772,7 @@
 #let ti-chess-rook-filled = tabler-icon.with("\u{f72e}")
 #let ti-chevron-down-filled = tabler-icon.with("\u{101e5}")
 #let ti-chevron-right-filled = tabler-icon.with("\u{101e4}")
+#let ti-chocolate-filled = tabler-icon.with("\u{10533}")
 #let ti-christmas-tree-filled = tabler-icon.with("\u{1001a}")
 #let ti-circle-filled = tabler-icon.with("\u{f671}")
 #let ti-circle-arrow-down-filled = tabler-icon.with("\u{f6f4}")
@@ -11523,6 +12783,7 @@
 #let ti-circle-arrow-up-filled = tabler-icon.with("\u{f6fe}")
 #let ti-circle-arrow-up-left-filled = tabler-icon.with("\u{f6ff}")
 #let ti-circle-arrow-up-right-filled = tabler-icon.with("\u{f701}")
+#let ti-circle-asterisk-filled = tabler-icon.with("\u{10532}")
 #let ti-circle-caret-down-filled = tabler-icon.with("\u{100d6}")
 #let ti-circle-caret-left-filled = tabler-icon.with("\u{100d5}")
 #let ti-circle-caret-right-filled = tabler-icon.with("\u{100d4}")
@@ -11537,6 +12798,8 @@
 #let ti-circle-chevrons-right-filled = tabler-icon.with("\u{100ed}")
 #let ti-circle-chevrons-up-filled = tabler-icon.with("\u{100ec}")
 #let ti-circle-dot-filled = tabler-icon.with("\u{f705}")
+#let ti-circle-half-2-filled = tabler-icon.with("\u{10531}")
+#let ti-circle-heart-filled = tabler-icon.with("\u{10530}")
 #let ti-circle-key-filled = tabler-icon.with("\u{f706}")
 #let ti-circle-letter-a-filled = tabler-icon.with("\u{fe7f}")
 #let ti-circle-letter-b-filled = tabler-icon.with("\u{fe7e}")
@@ -11564,6 +12827,7 @@
 #let ti-circle-letter-x-filled = tabler-icon.with("\u{fe68}")
 #let ti-circle-letter-y-filled = tabler-icon.with("\u{fe67}")
 #let ti-circle-letter-z-filled = tabler-icon.with("\u{fe66}")
+#let ti-circle-minus-filled = tabler-icon.with("\u{1052f}")
 #let ti-circle-number-0-filled = tabler-icon.with("\u{f72f}")
 #let ti-circle-number-1-filled = tabler-icon.with("\u{f730}")
 #let ti-circle-number-2-filled = tabler-icon.with("\u{f731}")
@@ -11574,9 +12838,14 @@
 #let ti-circle-number-7-filled = tabler-icon.with("\u{f736}")
 #let ti-circle-number-8-filled = tabler-icon.with("\u{f737}")
 #let ti-circle-number-9-filled = tabler-icon.with("\u{f738}")
+#let ti-circle-pause-filled = tabler-icon.with("\u{1052e}")
 #let ti-circle-percentage-filled = tabler-icon.with("\u{fed5}")
+#let ti-circle-play-filled = tabler-icon.with("\u{1052d}")
 #let ti-circle-plus-filled = tabler-icon.with("\u{fef9}")
+#let ti-circle-plus-minus-filled = tabler-icon.with("\u{1052c}")
 #let ti-circle-rectangle-filled = tabler-icon.with("\u{ff63}")
+#let ti-circle-stop-filled = tabler-icon.with("\u{1052b}")
+#let ti-circle-triangle-filled = tabler-icon.with("\u{1052a}")
 #let ti-circle-x-filled = tabler-icon.with("\u{f739}")
 #let ti-circles-filled = tabler-icon.with("\u{f672}")
 #let ti-click-filled = tabler-icon.with("\u{101e3}")
@@ -11590,6 +12859,7 @@
 #let ti-clipboard-typography-filled = tabler-icon.with("\u{100e8}")
 #let ti-clipboard-x-filled = tabler-icon.with("\u{100cd}")
 #let ti-clock-filled = tabler-icon.with("\u{f73a}")
+#let ti-clock-2-filled = tabler-icon.with("\u{10529}")
 #let ti-clock-hour-1-filled = tabler-icon.with("\u{fe65}")
 #let ti-clock-hour-10-filled = tabler-icon.with("\u{fe64}")
 #let ti-clock-hour-11-filled = tabler-icon.with("\u{fe63}")
@@ -11622,12 +12892,14 @@
 #let ti-columns-2-filled = tabler-icon.with("\u{10187}")
 #let ti-columns-3-filled = tabler-icon.with("\u{10186}")
 #let ti-compass-filled = tabler-icon.with("\u{fd10}")
+#let ti-components-filled = tabler-icon.with("\u{10528}")
 #let ti-cone-filled = tabler-icon.with("\u{fe58}")
 #let ti-cone-2-filled = tabler-icon.with("\u{fe59}")
 #let ti-confetti-filled = tabler-icon.with("\u{10185}")
 #let ti-container-filled = tabler-icon.with("\u{10184}")
 #let ti-contrast-filled = tabler-icon.with("\u{fe56}")
 #let ti-contrast-2-filled = tabler-icon.with("\u{fe57}")
+#let ti-cooker-filled = tabler-icon.with("\u{10527}")
 #let ti-cookie-filled = tabler-icon.with("\u{fe54}")
 #let ti-cookie-man-filled = tabler-icon.with("\u{fe55}")
 #let ti-copy-filled = tabler-icon.with("\u{101e2}")
@@ -11637,6 +12909,12 @@
 #let ti-copy-x-filled = tabler-icon.with("\u{fe50}")
 #let ti-copyleft-filled = tabler-icon.with("\u{f73b}")
 #let ti-copyright-filled = tabler-icon.with("\u{f73c}")
+#let ti-creative-commons-filled = tabler-icon.with("\u{10521}")
+#let ti-creative-commons-by-filled = tabler-icon.with("\u{10526}")
+#let ti-creative-commons-nc-filled = tabler-icon.with("\u{10525}")
+#let ti-creative-commons-nd-filled = tabler-icon.with("\u{10524}")
+#let ti-creative-commons-sa-filled = tabler-icon.with("\u{10523}")
+#let ti-creative-commons-zero-filled = tabler-icon.with("\u{10522}")
 #let ti-credit-card-filled = tabler-icon.with("\u{fd11}")
 #let ti-crop-1-1-filled = tabler-icon.with("\u{fe4f}")
 #let ti-crop-16-9-filled = tabler-icon.with("\u{fe4e}")
@@ -11647,9 +12925,17 @@
 #let ti-crop-portrait-filled = tabler-icon.with("\u{fe49}")
 #let ti-cross-filled = tabler-icon.with("\u{f675}")
 #let ti-crown-filled = tabler-icon.with("\u{101c4}")
+#let ti-cube-unfolded-filled = tabler-icon.with("\u{10520}")
 #let ti-current-location-filled = tabler-icon.with("\u{10125}")
 #let ti-dashboard-filled = tabler-icon.with("\u{10019}")
 #let ti-database-filled = tabler-icon.with("\u{101e1}")
+#let ti-decagram-filled = tabler-icon.with("\u{1051f}")
+#let ti-dental-filled = tabler-icon.with("\u{1051d}")
+#let ti-dental-broken-filled = tabler-icon.with("\u{1051e}")
+#let ti-device-3d-camera-filled = tabler-icon.with("\u{1051c}")
+#let ti-device-airpods-filled = tabler-icon.with("\u{1051a}")
+#let ti-device-airpods-case-filled = tabler-icon.with("\u{1051b}")
+#let ti-device-airtag-filled = tabler-icon.with("\u{10519}")
 #let ti-device-cctv-filled = tabler-icon.with("\u{1004b}")
 #let ti-device-desktop-filled = tabler-icon.with("\u{1004a}")
 #let ti-device-floppy-filled = tabler-icon.with("\u{101e0}")
@@ -11659,8 +12945,17 @@
 #let ti-device-heart-monitor-filled = tabler-icon.with("\u{fa38}")
 #let ti-device-imac-filled = tabler-icon.with("\u{10048}")
 #let ti-device-ipad-filled = tabler-icon.with("\u{10047}")
+#let ti-device-ipad-horizontal-filled = tabler-icon.with("\u{10518}")
 #let ti-device-mobile-filled = tabler-icon.with("\u{fa39}")
+#let ti-device-mobile-charging-filled = tabler-icon.with("\u{10517}")
+#let ti-device-mobile-rotated-filled = tabler-icon.with("\u{10516}")
 #let ti-device-remote-filled = tabler-icon.with("\u{10046}")
+#let ti-device-screen-filled = tabler-icon.with("\u{10515}")
+#let ti-device-sd-card-filled = tabler-icon.with("\u{10514}")
+#let ti-device-sim-filled = tabler-icon.with("\u{10510}")
+#let ti-device-sim-1-filled = tabler-icon.with("\u{10513}")
+#let ti-device-sim-2-filled = tabler-icon.with("\u{10512}")
+#let ti-device-sim-3-filled = tabler-icon.with("\u{10511}")
 #let ti-device-speaker-filled = tabler-icon.with("\u{10045}")
 #let ti-device-tablet-filled = tabler-icon.with("\u{fa3a}")
 #let ti-device-tv-filled = tabler-icon.with("\u{10043}")
@@ -11684,7 +12979,9 @@
 #let ti-directions-filled = tabler-icon.with("\u{1003f}")
 #let ti-disc-filled = tabler-icon.with("\u{1003e}")
 #let ti-discount-filled = tabler-icon.with("\u{1003d}")
+#let ti-door-hanger-filled = tabler-icon.with("\u{1050f}")
 #let ti-dots-filled = tabler-icon.with("\u{101dd}")
+#let ti-dots-circle-horizontal-filled = tabler-icon.with("\u{1050e}")
 #let ti-dots-vertical-filled = tabler-icon.with("\u{101de}")
 #let ti-download-filled = tabler-icon.with("\u{101dc}")
 #let ti-drop-circle-filled = tabler-icon.with("\u{10137}")
@@ -11694,6 +12991,7 @@
 #let ti-droplets-filled = tabler-icon.with("\u{100c9}")
 #let ti-dual-screen-filled = tabler-icon.with("\u{10136}")
 #let ti-dumpling-filled = tabler-icon.with("\u{10135}")
+#let ti-e-passport-filled = tabler-icon.with("\u{1050d}")
 #let ti-ease-in-control-point-filled = tabler-icon.with("\u{10174}")
 #let ti-ease-in-out-control-points-filled = tabler-icon.with("\u{10173}")
 #let ti-ease-out-control-point-filled = tabler-icon.with("\u{10172}")
@@ -11702,6 +13000,8 @@
 #let ti-egg-cracked-filled = tabler-icon.with("\u{10012}")
 #let ti-egg-fried-filled = tabler-icon.with("\u{10134}")
 #let ti-elevator-filled = tabler-icon.with("\u{1003c}")
+#let ti-email-stamp-filled = tabler-icon.with("\u{1050c}")
+#let ti-empathize-filled = tabler-icon.with("\u{1050b}")
 #let ti-engine-filled = tabler-icon.with("\u{100fc}")
 #let ti-escalator-filled = tabler-icon.with("\u{10131}")
 #let ti-escalator-down-filled = tabler-icon.with("\u{10133}")
@@ -11722,7 +13022,12 @@
 #let ti-ferry-filled = tabler-icon.with("\u{100fb}")
 #let ti-fidget-spinner-filled = tabler-icon.with("\u{1011f}")
 #let ti-file-filled = tabler-icon.with("\u{f747}")
+#let ti-file-alert-filled = tabler-icon.with("\u{1050a}")
 #let ti-file-analytics-filled = tabler-icon.with("\u{10171}")
+#let ti-file-arrow-left-filled = tabler-icon.with("\u{10509}")
+#let ti-file-arrow-right-filled = tabler-icon.with("\u{10508}")
+#let ti-file-barcode-filled = tabler-icon.with("\u{10507}")
+#let ti-file-chart-filled = tabler-icon.with("\u{10506}")
 #let ti-file-check-filled = tabler-icon.with("\u{1012e}")
 #let ti-file-code-filled = tabler-icon.with("\u{10170}")
 #let ti-file-code-2-filled = tabler-icon.with("\u{1012d}")
@@ -11735,6 +13040,7 @@
 #let ti-file-dots-filled = tabler-icon.with("\u{1016e}")
 #let ti-file-download-filled = tabler-icon.with("\u{1012a}")
 #let ti-file-euro-filled = tabler-icon.with("\u{1019a}")
+#let ti-file-excel-filled = tabler-icon.with("\u{10505}")
 #let ti-file-function-filled = tabler-icon.with("\u{1016d}")
 #let ti-file-horizontal-filled = tabler-icon.with("\u{1011c}")
 #let ti-file-info-filled = tabler-icon.with("\u{1016c}")
@@ -11746,6 +13052,7 @@
 #let ti-file-pencil-filled = tabler-icon.with("\u{10198}")
 #let ti-file-percent-filled = tabler-icon.with("\u{10128}")
 #let ti-file-phone-filled = tabler-icon.with("\u{10127}")
+#let ti-file-plus-filled = tabler-icon.with("\u{10504}")
 #let ti-file-power-filled = tabler-icon.with("\u{10118}")
 #let ti-file-rss-filled = tabler-icon.with("\u{10126}")
 #let ti-file-sad-filled = tabler-icon.with("\u{10117}")
@@ -11753,6 +13060,7 @@
 #let ti-file-settings-filled = tabler-icon.with("\u{10196}")
 #let ti-file-signal-filled = tabler-icon.with("\u{10195}")
 #let ti-file-smile-filled = tabler-icon.with("\u{10116}")
+#let ti-file-spreadsheet-filled = tabler-icon.with("\u{10503}")
 #let ti-file-star-filled = tabler-icon.with("\u{10115}")
 #let ti-file-text-filled = tabler-icon.with("\u{10114}")
 #let ti-file-time-filled = tabler-icon.with("\u{10194}")
@@ -11760,6 +13068,7 @@
 #let ti-file-unknown-filled = tabler-icon.with("\u{10193}")
 #let ti-file-upload-filled = tabler-icon.with("\u{10192}")
 #let ti-file-vector-filled = tabler-icon.with("\u{10191}")
+#let ti-file-word-filled = tabler-icon.with("\u{10502}")
 #let ti-file-x-filled = tabler-icon.with("\u{f748}")
 #let ti-files-filled = tabler-icon.with("\u{10190}")
 #let ti-filter-filled = tabler-icon.with("\u{fc27}")
@@ -11772,17 +13081,27 @@
 #let ti-flare-filled = tabler-icon.with("\u{100c5}")
 #let ti-flask-filled = tabler-icon.with("\u{fd13}")
 #let ti-flask-2-filled = tabler-icon.with("\u{fd12}")
+#let ti-flip-flops-filled = tabler-icon.with("\u{10501}")
 #let ti-flower-filled = tabler-icon.with("\u{10010}")
 #let ti-folder-filled = tabler-icon.with("\u{f749}")
 #let ti-folder-open-filled = tabler-icon.with("\u{101c3}")
+#let ti-folder-root-filled = tabler-icon.with("\u{10500}")
 #let ti-folders-filled = tabler-icon.with("\u{100c4}")
+#let ti-footsteps-filled = tabler-icon.with("\u{104ff}")
 #let ti-forbid-filled = tabler-icon.with("\u{fc29}")
 #let ti-forbid-2-filled = tabler-icon.with("\u{fc28}")
 #let ti-fountain-filled = tabler-icon.with("\u{fc2a}")
+#let ti-free-rights-filled = tabler-icon.with("\u{104fe}")
+#let ti-freeze-column-filled = tabler-icon.with("\u{104fd}")
+#let ti-freeze-row-filled = tabler-icon.with("\u{104fb}")
+#let ti-freeze-row-column-filled = tabler-icon.with("\u{104fc}")
+#let ti-fridge-filled = tabler-icon.with("\u{104fa}")
+#let ti-frustum-filled = tabler-icon.with("\u{104f9}")
 #let ti-function-filled = tabler-icon.with("\u{fc2b}")
 #let ti-garden-cart-filled = tabler-icon.with("\u{100c3}")
 #let ti-gas-station-filled = tabler-icon.with("\u{100fa}")
 #let ti-gauge-filled = tabler-icon.with("\u{fc2c}")
+#let ti-gender-agender-filled = tabler-icon.with("\u{104f8}")
 #let ti-ghost-filled = tabler-icon.with("\u{f74b}")
 #let ti-ghost-2-filled = tabler-icon.with("\u{f74a}")
 #let ti-ghost-3-filled = tabler-icon.with("\u{100a4}")
@@ -11811,6 +13130,7 @@
 #let ti-help-square-rounded-filled = tabler-icon.with("\u{fa41}")
 #let ti-help-triangle-filled = tabler-icon.with("\u{fa42}")
 #let ti-hexagon-filled = tabler-icon.with("\u{f67d}")
+#let ti-hexagon-asterisk-filled = tabler-icon.with("\u{104f7}")
 #let ti-hexagon-letter-a-filled = tabler-icon.with("\u{fe47}")
 #let ti-hexagon-letter-b-filled = tabler-icon.with("\u{fe46}")
 #let ti-hexagon-letter-c-filled = tabler-icon.with("\u{fe45}")
@@ -11849,12 +13169,22 @@
 #let ti-hexagon-number-8-filled = tabler-icon.with("\u{f754}")
 #let ti-hexagon-number-9-filled = tabler-icon.with("\u{f755}")
 #let ti-hexagon-plus-filled = tabler-icon.with("\u{fe2c}")
-#let ti-home-filled = tabler-icon.with("\u{fe2b}")
+#let ti-hexagonal-pyramid-filled = tabler-icon.with("\u{104f6}")
+#let ti-highlight-filled = tabler-icon.with("\u{104f5}")
+#let ti-home-filled = tabler-icon.with("\u{102b3}")
 #let ti-home-2-filled = tabler-icon.with("\u{101d7}")
+#let ti-horseshoe-filled = tabler-icon.with("\u{104f4}")
+#let ti-hospital-filled = tabler-icon.with("\u{104f3}")
 #let ti-hospital-circle-filled = tabler-icon.with("\u{fed2}")
+#let ti-hotel-service-filled = tabler-icon.with("\u{104f2}")
 #let ti-hourglass-filled = tabler-icon.with("\u{f756}")
+#let ti-hourglass-empty-filled = tabler-icon.with("\u{104f1}")
+#let ti-hourglass-high-filled = tabler-icon.with("\u{104f0}")
+#let ti-hourglass-low-filled = tabler-icon.with("\u{104ef}")
 #let ti-icons-filled = tabler-icon.with("\u{10070}")
 #let ti-id-filled = tabler-icon.with("\u{101d6}")
+#let ti-id-badge-filled = tabler-icon.with("\u{104ee}")
+#let ti-inbox-filled = tabler-icon.with("\u{104ed}")
 #let ti-info-circle-filled = tabler-icon.with("\u{f6d8}")
 #let ti-info-hexagon-filled = tabler-icon.with("\u{fa43}")
 #let ti-info-octagon-filled = tabler-icon.with("\u{fa44}")
@@ -11874,6 +13204,7 @@
 #let ti-ironing-2-filled = tabler-icon.with("\u{1006e}")
 #let ti-ironing-3-filled = tabler-icon.with("\u{1006d}")
 #let ti-ironing-steam-filled = tabler-icon.with("\u{1006c}")
+#let ti-irregular-polyhedron-filled = tabler-icon.with("\u{104ec}")
 #let ti-jetpack-filled = tabler-icon.with("\u{fe29}")
 #let ti-jewish-star-filled = tabler-icon.with("\u{f67e}")
 #let ti-key-filled = tabler-icon.with("\u{fe28}")
@@ -11890,6 +13221,8 @@
 #let ti-laurel-wreath-1-filled = tabler-icon.with("\u{10169}")
 #let ti-laurel-wreath-2-filled = tabler-icon.with("\u{10168}")
 #let ti-laurel-wreath-3-filled = tabler-icon.with("\u{10167}")
+#let ti-layers-difference-filled = tabler-icon.with("\u{104eb}")
+#let ti-layers-union-filled = tabler-icon.with("\u{104ea}")
 #let ti-layout-filled = tabler-icon.with("\u{fe17}")
 #let ti-layout-2-filled = tabler-icon.with("\u{fe27}")
 #let ti-layout-align-bottom-filled = tabler-icon.with("\u{fe26}")
@@ -11903,7 +13236,10 @@
 #let ti-layout-bottombar-filled = tabler-icon.with("\u{fc37}")
 #let ti-layout-bottombar-collapse-filled = tabler-icon.with("\u{fc35}")
 #let ti-layout-bottombar-expand-filled = tabler-icon.with("\u{fc36}")
+#let ti-layout-bottombar-inactive-filled = tabler-icon.with("\u{104e9}")
 #let ti-layout-cards-filled = tabler-icon.with("\u{fe20}")
+#let ti-layout-collage-filled = tabler-icon.with("\u{104e8}")
+#let ti-layout-columns-filled = tabler-icon.with("\u{104e7}")
 #let ti-layout-dashboard-filled = tabler-icon.with("\u{fe1f}")
 #let ti-layout-distribute-horizontal-filled = tabler-icon.with("\u{fe1e}")
 #let ti-layout-distribute-vertical-filled = tabler-icon.with("\u{fe1d}")
@@ -11913,16 +13249,23 @@
 #let ti-layout-navbar-filled = tabler-icon.with("\u{fc3a}")
 #let ti-layout-navbar-collapse-filled = tabler-icon.with("\u{fc38}")
 #let ti-layout-navbar-expand-filled = tabler-icon.with("\u{fc39}")
+#let ti-layout-navbar-inactive-filled = tabler-icon.with("\u{104e6}")
+#let ti-layout-rows-filled = tabler-icon.with("\u{104e5}")
 #let ti-layout-sidebar-filled = tabler-icon.with("\u{fe18}")
+#let ti-layout-sidebar-inactive-filled = tabler-icon.with("\u{104e4}")
 #let ti-layout-sidebar-left-collapse-filled = tabler-icon.with("\u{fc3b}")
 #let ti-layout-sidebar-left-expand-filled = tabler-icon.with("\u{fc3c}")
 #let ti-layout-sidebar-right-filled = tabler-icon.with("\u{fe19}")
 #let ti-layout-sidebar-right-collapse-filled = tabler-icon.with("\u{fc3d}")
 #let ti-layout-sidebar-right-expand-filled = tabler-icon.with("\u{fc3e}")
+#let ti-layout-sidebar-right-inactive-filled = tabler-icon.with("\u{104e3}")
 #let ti-leaf-filled = tabler-icon.with("\u{101c2}")
 #let ti-lego-filled = tabler-icon.with("\u{fe16}")
 #let ti-lemon-2-filled = tabler-icon.with("\u{100bf}")
+#let ti-lens-concave-filled = tabler-icon.with("\u{104e2}")
+#let ti-lens-convex-filled = tabler-icon.with("\u{104e1}")
 #let ti-library-filled = tabler-icon.with("\u{10180}")
+#let ti-library-photo-filled = tabler-icon.with("\u{104e0}")
 #let ti-library-plus-filled = tabler-icon.with("\u{10181}")
 #let ti-lifebuoy-filled = tabler-icon.with("\u{100be}")
 #let ti-link-filled = tabler-icon.with("\u{101d5}")
@@ -11933,6 +13276,7 @@
 #let ti-live-view-filled = tabler-icon.with("\u{100a1}")
 #let ti-location-filled = tabler-icon.with("\u{f67f}")
 #let ti-lock-filled = tabler-icon.with("\u{fe15}")
+#let ti-lock-square-filled = tabler-icon.with("\u{104df}")
 #let ti-lock-square-rounded-filled = tabler-icon.with("\u{f6da}")
 #let ti-lungs-filled = tabler-icon.with("\u{fe14}")
 #let ti-macro-filled = tabler-icon.with("\u{fe13}")
@@ -11941,15 +13285,29 @@
 #let ti-mail-opened-filled = tabler-icon.with("\u{fa48}")
 #let ti-man-filled = tabler-icon.with("\u{fe11}")
 #let ti-manual-gearbox-filled = tabler-icon.with("\u{fe10}")
+#let ti-map-filled = tabler-icon.with("\u{104d9}")
+#let ti-map-east-filled = tabler-icon.with("\u{104de}")
+#let ti-map-north-filled = tabler-icon.with("\u{104dd}")
 #let ti-map-pin-filled = tabler-icon.with("\u{f680}")
+#let ti-map-pins-filled = tabler-icon.with("\u{104dc}")
+#let ti-map-route-filled = tabler-icon.with("\u{104db}")
+#let ti-map-west-filled = tabler-icon.with("\u{104da}")
+#let ti-markdown-filled = tabler-icon.with("\u{104d8}")
+#let ti-mask-filled = tabler-icon.with("\u{104d7}")
 #let ti-medical-cross-filled = tabler-icon.with("\u{f681}")
+#let ti-medical-cross-circle-filled = tabler-icon.with("\u{104d6}")
 #let ti-meeple-filled = tabler-icon.with("\u{100a0}")
 #let ti-melon-filled = tabler-icon.with("\u{1000e}")
 #let ti-menu-2-filled = tabler-icon.with("\u{101d1}")
+#let ti-mesh-filled = tabler-icon.with("\u{104d5}")
 #let ti-message-filled = tabler-icon.with("\u{fecd}")
 #let ti-message-2-filled = tabler-icon.with("\u{1009f}")
 #let ti-message-chatbot-filled = tabler-icon.with("\u{fed0}")
 #let ti-message-circle-filled = tabler-icon.with("\u{fecf}")
+#let ti-message-dots-filled = tabler-icon.with("\u{104d4}")
+#let ti-message-forward-filled = tabler-icon.with("\u{104d3}")
+#let ti-message-language-filled = tabler-icon.with("\u{104d2}")
+#let ti-message-reply-filled = tabler-icon.with("\u{104d1}")
 #let ti-message-report-filled = tabler-icon.with("\u{fece}")
 #let ti-messages-filled = tabler-icon.with("\u{101d0}")
 #let ti-meteor-filled = tabler-icon.with("\u{1000d}")
@@ -11961,49 +13319,112 @@
 #let ti-military-rank-filled = tabler-icon.with("\u{ff5e}")
 #let ti-milk-filled = tabler-icon.with("\u{1000b}")
 #let ti-mood-angry-filled = tabler-icon.with("\u{ff0a}")
-#let ti-mood-confuzed-filled = tabler-icon.with("\u{f7f2}")
+#let ti-mood-annoyed-filled = tabler-icon.with("\u{104cf}")
+#let ti-mood-annoyed-2-filled = tabler-icon.with("\u{104d0}")
+#let ti-mood-confused-filled = tabler-icon.with("\u{f7f2}")
 #let ti-mood-crazy-happy-filled = tabler-icon.with("\u{ff09}")
 #let ti-mood-empty-filled = tabler-icon.with("\u{f7f3}")
 #let ti-mood-happy-filled = tabler-icon.with("\u{f7f4}")
 #let ti-mood-kid-filled = tabler-icon.with("\u{f7f5}")
+#let ti-mood-look-down-filled = tabler-icon.with("\u{104ce}")
+#let ti-mood-look-left-filled = tabler-icon.with("\u{104cd}")
+#let ti-mood-look-right-filled = tabler-icon.with("\u{104cc}")
+#let ti-mood-look-up-filled = tabler-icon.with("\u{104cb}")
+#let ti-mood-nervous-filled = tabler-icon.with("\u{104ca}")
 #let ti-mood-neutral-filled = tabler-icon.with("\u{f7f6}")
 #let ti-mood-sad-filled = tabler-icon.with("\u{f7f7}")
+#let ti-mood-sad-2-filled = tabler-icon.with("\u{104c9}")
+#let ti-mood-sad-dizzy-filled = tabler-icon.with("\u{104c8}")
+#let ti-mood-sad-squint-filled = tabler-icon.with("\u{104c7}")
+#let ti-mood-sick-filled = tabler-icon.with("\u{104c6}")
+#let ti-mood-silence-filled = tabler-icon.with("\u{104c5}")
+#let ti-mood-sing-filled = tabler-icon.with("\u{104c4}")
 #let ti-mood-smile-filled = tabler-icon.with("\u{f7f8}")
+#let ti-mood-smile-beam-filled = tabler-icon.with("\u{104c3}")
+#let ti-mood-smile-dizzy-filled = tabler-icon.with("\u{104c2}")
+#let ti-mood-surprised-filled = tabler-icon.with("\u{104c1}")
+#let ti-mood-tongue-filled = tabler-icon.with("\u{104be}")
+#let ti-mood-tongue-wink-filled = tabler-icon.with("\u{104bf}")
+#let ti-mood-tongue-wink-2-filled = tabler-icon.with("\u{104c0}")
+#let ti-mood-unamused-filled = tabler-icon.with("\u{104bd}")
+#let ti-mood-wink-filled = tabler-icon.with("\u{104bb}")
+#let ti-mood-wink-2-filled = tabler-icon.with("\u{104bc}")
 #let ti-mood-wrrr-filled = tabler-icon.with("\u{ff08}")
+#let ti-mood-xd-filled = tabler-icon.with("\u{104ba}")
 #let ti-moon-filled = tabler-icon.with("\u{f684}")
 #let ti-motorbike-filled = tabler-icon.with("\u{100f8}")
 #let ti-mountain-filled = tabler-icon.with("\u{1000a}")
 #let ti-mouse-filled = tabler-icon.with("\u{fb2f}")
+#let ti-mouse-2-filled = tabler-icon.with("\u{104b9}")
+#let ti-moustache-filled = tabler-icon.with("\u{104b8}")
+#let ti-movie-filled = tabler-icon.with("\u{104b7}")
 #let ti-mug-filled = tabler-icon.with("\u{10009}")
 #let ti-mushroom-filled = tabler-icon.with("\u{f7f9}")
 #let ti-navigation-filled = tabler-icon.with("\u{f685}")
+#let ti-needle-filled = tabler-icon.with("\u{104b6}")
+#let ti-nfc-filled = tabler-icon.with("\u{104b5}")
+#let ti-no-copyright-filled = tabler-icon.with("\u{104b4}")
+#let ti-no-creative-commons-filled = tabler-icon.with("\u{104b3}")
+#let ti-no-derivatives-filled = tabler-icon.with("\u{104b2}")
+#let ti-noise-reduction-filled = tabler-icon.with("\u{104b1}")
+#let ti-notes-filled = tabler-icon.with("\u{104b0}")
 #let ti-nurse-filled = tabler-icon.with("\u{1009e}")
+#let ti-nut-filled = tabler-icon.with("\u{104af}")
 #let ti-octagon-filled = tabler-icon.with("\u{f686}")
 #let ti-octagon-minus-filled = tabler-icon.with("\u{1017f}")
 #let ti-octagon-plus-filled = tabler-icon.with("\u{1017e}")
+#let ti-olympic-torch-filled = tabler-icon.with("\u{104ae}")
+#let ti-opacity-filled = tabler-icon.with("\u{104ad}")
+#let ti-outbound-filled = tabler-icon.with("\u{104ac}")
 #let ti-oval-filled = tabler-icon.with("\u{f687}")
 #let ti-oval-vertical-filled = tabler-icon.with("\u{f688}")
+#let ti-package-filled = tabler-icon.with("\u{104ab}")
 #let ti-pacman-filled = tabler-icon.with("\u{101c1}")
 #let ti-paint-filled = tabler-icon.with("\u{f75f}")
 #let ti-palette-filled = tabler-icon.with("\u{1009d}")
 #let ti-panorama-horizontal-filled = tabler-icon.with("\u{fecc}")
 #let ti-panorama-vertical-filled = tabler-icon.with("\u{fecb}")
+#let ti-parking-filled = tabler-icon.with("\u{1041c}")
 #let ti-parking-circle-filled = tabler-icon.with("\u{feca}")
 #let ti-paw-filled = tabler-icon.with("\u{f689}")
+#let ti-peace-filled = tabler-icon.with("\u{104aa}")
 #let ti-pencil-filled = tabler-icon.with("\u{101cf}")
+#let ti-pencil-cancel-filled = tabler-icon.with("\u{104a9}")
+#let ti-pencil-pin-filled = tabler-icon.with("\u{104a8}")
+#let ti-pencil-spark-filled = tabler-icon.with("\u{104a7}")
 #let ti-pennant-filled = tabler-icon.with("\u{f68b}")
 #let ti-pennant-2-filled = tabler-icon.with("\u{f68a}")
 #let ti-pentagon-filled = tabler-icon.with("\u{f68c}")
+#let ti-pentagon-number-0-filled = tabler-icon.with("\u{104a6}")
+#let ti-pentagon-number-1-filled = tabler-icon.with("\u{104a5}")
+#let ti-pentagon-number-2-filled = tabler-icon.with("\u{104a4}")
+#let ti-pentagon-number-3-filled = tabler-icon.with("\u{104a3}")
+#let ti-pentagon-number-4-filled = tabler-icon.with("\u{104a2}")
+#let ti-pentagon-number-5-filled = tabler-icon.with("\u{104a1}")
+#let ti-pentagon-number-6-filled = tabler-icon.with("\u{104a0}")
+#let ti-pentagon-number-7-filled = tabler-icon.with("\u{1049f}")
+#let ti-pentagon-number-8-filled = tabler-icon.with("\u{1049e}")
+#let ti-pentagon-number-9-filled = tabler-icon.with("\u{1049d}")
+#let ti-pentagon-x-filled = tabler-icon.with("\u{1049c}")
+#let ti-perspective-filled = tabler-icon.with("\u{1049b}")
 #let ti-phone-filled = tabler-icon.with("\u{fa49}")
 #let ti-phone-call-filled = tabler-icon.with("\u{101c0}")
 #let ti-phone-calling-filled = tabler-icon.with("\u{101bf}")
 #let ti-phone-check-filled = tabler-icon.with("\u{101be}")
 #let ti-phone-x-filled = tabler-icon.with("\u{101bd}")
 #let ti-photo-filled = tabler-icon.with("\u{fa4a}")
+#let ti-photo-circle-filled = tabler-icon.with("\u{1049a}")
+#let ti-photo-compare-filled = tabler-icon.with("\u{1041b}")
+#let ti-photo-hexagon-filled = tabler-icon.with("\u{10499}")
+#let ti-photo-pentagon-filled = tabler-icon.with("\u{10498}")
+#let ti-photo-square-rounded-filled = tabler-icon.with("\u{10497}")
+#let ti-piano-filled = tabler-icon.with("\u{10496}")
 #let ti-picture-in-picture-filled = tabler-icon.with("\u{fec1}")
 #let ti-picture-in-picture-top-filled = tabler-icon.with("\u{fec2}")
 #let ti-pig-filled = tabler-icon.with("\u{1010a}")
 #let ti-pill-filled = tabler-icon.with("\u{ff07}")
+#let ti-pillow-filled = tabler-icon.with("\u{10495}")
+#let ti-pills-filled = tabler-icon.with("\u{10494}")
 #let ti-pin-filled = tabler-icon.with("\u{f68d}")
 #let ti-pinned-filled = tabler-icon.with("\u{f68e}")
 #let ti-pizza-filled = tabler-icon.with("\u{10008}")
@@ -12037,25 +13458,43 @@
 #let ti-player-track-next-filled = tabler-icon.with("\u{f696}")
 #let ti-player-track-prev-filled = tabler-icon.with("\u{f697}")
 #let ti-playlist-filled = tabler-icon.with("\u{101b7}")
+#let ti-playstation-circle-filled = tabler-icon.with("\u{10493}")
+#let ti-playstation-square-filled = tabler-icon.with("\u{10492}")
+#let ti-playstation-triangle-filled = tabler-icon.with("\u{10491}")
+#let ti-playstation-x-filled = tabler-icon.with("\u{10490}")
 #let ti-plus-filled = tabler-icon.with("\u{101ce}")
 #let ti-point-filled = tabler-icon.with("\u{f698}")
 #let ti-pointer-filled = tabler-icon.with("\u{fb30}")
+#let ti-pointer-2-filled = tabler-icon.with("\u{1048f}")
+#let ti-pokeball-filled = tabler-icon.with("\u{1048e}")
 #let ti-polaroid-filled = tabler-icon.with("\u{fa4b}")
 #let ti-poo-filled = tabler-icon.with("\u{fec9}")
+#let ti-premium-rights-filled = tabler-icon.with("\u{1048d}")
 #let ti-presentation-filled = tabler-icon.with("\u{ff5c}")
 #let ti-presentation-analytics-filled = tabler-icon.with("\u{ff5d}")
 #let ti-puzzle-filled = tabler-icon.with("\u{f699}")
+#let ti-puzzle-2-filled = tabler-icon.with("\u{1048c}")
 #let ti-quote-filled = tabler-icon.with("\u{1009c}")
 #let ti-radar-filled = tabler-icon.with("\u{fe0d}")
 #let ti-radioactive-filled = tabler-icon.with("\u{f760}")
+#let ti-rating-12-plus-filled = tabler-icon.with("\u{1048b}")
+#let ti-rating-14-plus-filled = tabler-icon.with("\u{1048a}")
+#let ti-rating-16-plus-filled = tabler-icon.with("\u{10489}")
+#let ti-rating-18-plus-filled = tabler-icon.with("\u{10488}")
+#let ti-rating-21-plus-filled = tabler-icon.with("\u{10487}")
 #let ti-receipt-filled = tabler-icon.with("\u{ff06}")
+#let ti-receipt-2-filled = tabler-icon.with("\u{10486}")
+#let ti-receipt-bitcoin-filled = tabler-icon.with("\u{10485}")
 #let ti-receipt-dollar-filled = tabler-icon.with("\u{1017d}")
 #let ti-receipt-euro-filled = tabler-icon.with("\u{1017c}")
 #let ti-receipt-pound-filled = tabler-icon.with("\u{1017b}")
+#let ti-receipt-refund-filled = tabler-icon.with("\u{10484}")
 #let ti-receipt-rupee-filled = tabler-icon.with("\u{1017a}")
 #let ti-receipt-yen-filled = tabler-icon.with("\u{10179}")
 #let ti-receipt-yuan-filled = tabler-icon.with("\u{10178}")
 #let ti-rectangle-filled = tabler-icon.with("\u{f69a}")
+#let ti-rectangle-rounded-bottom-filled = tabler-icon.with("\u{10483}")
+#let ti-rectangle-rounded-top-filled = tabler-icon.with("\u{10482}")
 #let ti-rectangle-vertical-filled = tabler-icon.with("\u{f69b}")
 #let ti-registered-filled = tabler-icon.with("\u{1018f}")
 #let ti-relation-many-to-many-filled = tabler-icon.with("\u{fe0c}")
@@ -12064,39 +13503,77 @@
 #let ti-replace-filled = tabler-icon.with("\u{f69c}")
 #let ti-report-analytics-filled = tabler-icon.with("\u{101b6}")
 #let ti-report-money-filled = tabler-icon.with("\u{101b5}")
+#let ti-road-sign-filled = tabler-icon.with("\u{10481}")
+#let ti-roller-skating-filled = tabler-icon.with("\u{10480}")
 #let ti-rollercoaster-filled = tabler-icon.with("\u{100f7}")
 #let ti-rosette-filled = tabler-icon.with("\u{f69d}")
+#let ti-rosette-asterisk-filled = tabler-icon.with("\u{1047f}")
 #let ti-rosette-discount-filled = tabler-icon.with("\u{ff05}")
 #let ti-rosette-discount-check-filled = tabler-icon.with("\u{f746}")
+#let ti-rosette-number-0-filled = tabler-icon.with("\u{1047e}")
+#let ti-rosette-number-1-filled = tabler-icon.with("\u{1047d}")
+#let ti-rosette-number-2-filled = tabler-icon.with("\u{1047c}")
+#let ti-rosette-number-3-filled = tabler-icon.with("\u{1047b}")
+#let ti-rosette-number-4-filled = tabler-icon.with("\u{1047a}")
+#let ti-rosette-number-5-filled = tabler-icon.with("\u{10479}")
+#let ti-rosette-number-6-filled = tabler-icon.with("\u{10478}")
+#let ti-rosette-number-7-filled = tabler-icon.with("\u{10477}")
+#let ti-rosette-number-8-filled = tabler-icon.with("\u{10476}")
+#let ti-rosette-number-9-filled = tabler-icon.with("\u{10475}")
+#let ti-ruler-filled = tabler-icon.with("\u{10472}")
+#let ti-ruler-2-filled = tabler-icon.with("\u{10474}")
+#let ti-ruler-3-filled = tabler-icon.with("\u{10473}")
 #let ti-salad-filled = tabler-icon.with("\u{10007}")
 #let ti-satellite-filled = tabler-icon.with("\u{101b4}")
 #let ti-scale-filled = tabler-icon.with("\u{101cd}")
+#let ti-scale-outline-filled = tabler-icon.with("\u{10471}")
 #let ti-school-filled = tabler-icon.with("\u{101cc}")
 #let ti-scuba-diving-tank-filled = tabler-icon.with("\u{ff04}")
 #let ti-search-filled = tabler-icon.with("\u{101cb}")
+#let ti-secret-phrases-filled = tabler-icon.with("\u{10470}")
 #let ti-section-filled = tabler-icon.with("\u{fe09}")
 #let ti-seedling-filled = tabler-icon.with("\u{10006}")
+#let ti-select-filled = tabler-icon.with("\u{1046f}")
 #let ti-send-filled = tabler-icon.with("\u{101ca}")
+#let ti-send-2-filled = tabler-icon.with("\u{1046e}")
+#let ti-server-filled = tabler-icon.with("\u{1046c}")
+#let ti-server-2-filled = tabler-icon.with("\u{1046d}")
 #let ti-settings-filled = tabler-icon.with("\u{f69e}")
+#let ti-settings-2-filled = tabler-icon.with("\u{1046b}")
+#let ti-settings-ai-filled = tabler-icon.with("\u{1046a}")
+#let ti-settings-automation-filled = tabler-icon.with("\u{10469}")
+#let ti-shadow-filled = tabler-icon.with("\u{10468}")
+#let ti-share-3-filled = tabler-icon.with("\u{10467}")
 #let ti-shield-filled = tabler-icon.with("\u{f69f}")
 #let ti-shield-check-filled = tabler-icon.with("\u{f761}")
 #let ti-shield-checkered-filled = tabler-icon.with("\u{f762}")
+#let ti-shield-chevron-filled = tabler-icon.with("\u{10466}")
 #let ti-shield-half-filled = tabler-icon.with("\u{f357}")
 #let ti-shield-lock-filled = tabler-icon.with("\u{f763}")
 #let ti-shirt-filled = tabler-icon.with("\u{f6a0}")
+#let ti-shirt-sport-filled = tabler-icon.with("\u{10465}")
 #let ti-shopping-cart-filled = tabler-icon.with("\u{fc3f}")
 #let ti-sign-left-filled = tabler-icon.with("\u{f6a1}")
 #let ti-sign-right-filled = tabler-icon.with("\u{f6a2}")
 #let ti-sitemap-filled = tabler-icon.with("\u{1006b}")
+#let ti-skew-x-filled = tabler-icon.with("\u{10464}")
+#let ti-skew-y-filled = tabler-icon.with("\u{10463}")
+#let ti-skull-filled = tabler-icon.with("\u{10462}")
+#let ti-slice-filled = tabler-icon.with("\u{10461}")
+#let ti-smart-home-filled = tabler-icon.with("\u{10460}")
 #let ti-sort-ascending-2-filled = tabler-icon.with("\u{ff5b}")
 #let ti-sort-ascending-shapes-filled = tabler-icon.with("\u{ff5a}")
 #let ti-sort-descending-2-filled = tabler-icon.with("\u{ff59}")
 #let ti-sort-descending-shapes-filled = tabler-icon.with("\u{ff58}")
 #let ti-soup-filled = tabler-icon.with("\u{fe08}")
 #let ti-spade-filled = tabler-icon.with("\u{f6a3}")
+#let ti-sparkle-filled = tabler-icon.with("\u{1045e}")
+#let ti-sparkle-2-filled = tabler-icon.with("\u{1045f}")
 #let ti-sparkles-filled = tabler-icon.with("\u{101b2}")
 #let ti-sparkles-2-filled = tabler-icon.with("\u{101b3}")
 #let ti-speedboat-filled = tabler-icon.with("\u{100f6}")
+#let ti-sphere-filled = tabler-icon.with("\u{1045c}")
+#let ti-sphere-2-filled = tabler-icon.with("\u{1045d}")
 #let ti-spider-filled = tabler-icon.with("\u{10109}")
 #let ti-square-filled = tabler-icon.with("\u{fc40}")
 #let ti-square-arrow-down-filled = tabler-icon.with("\u{fb31}")
@@ -12124,6 +13601,10 @@
 #let ti-square-f7-filled = tabler-icon.with("\u{f775}")
 #let ti-square-f8-filled = tabler-icon.with("\u{f776}")
 #let ti-square-f9-filled = tabler-icon.with("\u{f777}")
+#let ti-square-forbid-filled = tabler-icon.with("\u{1045a}")
+#let ti-square-forbid-2-filled = tabler-icon.with("\u{1045b}")
+#let ti-square-half-filled = tabler-icon.with("\u{10459}")
+#let ti-square-key-filled = tabler-icon.with("\u{10458}")
 #let ti-square-letter-a-filled = tabler-icon.with("\u{fe07}")
 #let ti-square-letter-b-filled = tabler-icon.with("\u{fe06}")
 #let ti-square-letter-c-filled = tabler-icon.with("\u{fe05}")
@@ -12161,7 +13642,12 @@
 #let ti-square-number-7-filled = tabler-icon.with("\u{f76a}")
 #let ti-square-number-8-filled = tabler-icon.with("\u{f76b}")
 #let ti-square-number-9-filled = tabler-icon.with("\u{f76c}")
+#let ti-square-percentage-filled = tabler-icon.with("\u{10457}")
+#let ti-square-plus-filled = tabler-icon.with("\u{10456}")
 #let ti-square-rotated-filled = tabler-icon.with("\u{f6a4}")
+#let ti-square-rotated-asterisk-filled = tabler-icon.with("\u{10455}")
+#let ti-square-rotated-forbid-filled = tabler-icon.with("\u{10453}")
+#let ti-square-rotated-forbid-2-filled = tabler-icon.with("\u{10454}")
 #let ti-square-rounded-filled = tabler-icon.with("\u{f6a5}")
 #let ti-square-rounded-arrow-down-filled = tabler-icon.with("\u{f6db}")
 #let ti-square-rounded-arrow-left-filled = tabler-icon.with("\u{f6dc}")
@@ -12213,6 +13699,7 @@
 #let ti-square-rounded-number-7-filled = tabler-icon.with("\u{f77f}")
 #let ti-square-rounded-number-8-filled = tabler-icon.with("\u{f780}")
 #let ti-square-rounded-number-9-filled = tabler-icon.with("\u{f781}")
+#let ti-square-rounded-percentage-filled = tabler-icon.with("\u{10452}")
 #let ti-square-rounded-plus-filled = tabler-icon.with("\u{f6e8}")
 #let ti-square-rounded-x-filled = tabler-icon.with("\u{f6e9}")
 #let ti-square-x-filled = tabler-icon.with("\u{fb41}")
@@ -12224,6 +13711,7 @@
 #let ti-star-half-filled = tabler-icon.with("\u{f6a7}")
 #let ti-stars-filled = tabler-icon.with("\u{f6a8}")
 #let ti-steering-wheel-filled = tabler-icon.with("\u{ff03}")
+#let ti-subtitles-filled = tabler-icon.with("\u{10451}")
 #let ti-sun-filled = tabler-icon.with("\u{f6a9}")
 #let ti-sun-high-filled = tabler-icon.with("\u{10108}")
 #let ti-sun-low-filled = tabler-icon.with("\u{10107}")
@@ -12236,20 +13724,38 @@
 #let ti-swipe-right-filled = tabler-icon.with("\u{ff55}")
 #let ti-swipe-up-filled = tabler-icon.with("\u{ff54}")
 #let ti-table-filled = tabler-icon.with("\u{f782}")
+#let ti-table-column-filled = tabler-icon.with("\u{10450}")
+#let ti-table-row-filled = tabler-icon.with("\u{1044f}")
 #let ti-tag-filled = tabler-icon.with("\u{ff02}")
+#let ti-tag-starred-filled = tabler-icon.with("\u{1044e}")
 #let ti-tags-filled = tabler-icon.with("\u{ff01}")
+#let ti-tags-chevron-down-filled = tabler-icon.with("\u{1044d}")
+#let ti-tags-chevron-left-filled = tabler-icon.with("\u{1044c}")
+#let ti-tags-chevron-right-filled = tabler-icon.with("\u{1044b}")
+#let ti-tags-chevron-up-filled = tabler-icon.with("\u{1044a}")
+#let ti-target-filled = tabler-icon.with("\u{10449}")
+#let ti-tax-filled = tabler-icon.with("\u{10446}")
+#let ti-tax-euro-filled = tabler-icon.with("\u{10448}")
+#let ti-tax-pound-filled = tabler-icon.with("\u{10447}")
+#let ti-temperature-filled = tabler-icon.with("\u{10445}")
 #let ti-temperature-minus-filled = tabler-icon.with("\u{10103}")
 #let ti-temperature-plus-filled = tabler-icon.with("\u{10102}")
 #let ti-template-filled = tabler-icon.with("\u{10177}")
+#let ti-terminal-2-filled = tabler-icon.with("\u{10444}")
 #let ti-test-pipe-2-filled = tabler-icon.with("\u{ff53}")
 #let ti-thumb-down-filled = tabler-icon.with("\u{f6aa}")
 #let ti-thumb-up-filled = tabler-icon.with("\u{f6ab}")
 #let ti-ticket-filled = tabler-icon.with("\u{101c9}")
 #let ti-tilt-shift-filled = tabler-icon.with("\u{fec7}")
+#let ti-time-duration-60-filled = tabler-icon.with("\u{10443}")
 #let ti-timeline-event-filled = tabler-icon.with("\u{fd18}")
 #let ti-toggle-left-filled = tabler-icon.with("\u{fec0}")
 #let ti-toggle-right-filled = tabler-icon.with("\u{febf}")
+#let ti-tool-filled = tabler-icon.with("\u{10442}")
 #let ti-tools-kitchen-2-filled = tabler-icon.with("\u{101c8}")
+#let ti-tooltip-filled = tabler-icon.with("\u{10441}")
+#let ti-tower-filled = tabler-icon.with("\u{10440}")
+#let ti-traffic-lights-filled = tabler-icon.with("\u{1043f}")
 #let ti-train-filled = tabler-icon.with("\u{100f5}")
 #let ti-transform-filled = tabler-icon.with("\u{f6ac}")
 #let ti-transition-bottom-filled = tabler-icon.with("\u{fdd0}")
@@ -12258,26 +13764,59 @@
 #let ti-transition-top-filled = tabler-icon.with("\u{fdcd}")
 #let ti-trash-filled = tabler-icon.with("\u{f783}")
 #let ti-trash-x-filled = tabler-icon.with("\u{f784}")
+#let ti-treasure-chest-filled = tabler-icon.with("\u{1043e}")
 #let ti-triangle-filled = tabler-icon.with("\u{f6ad}")
 #let ti-triangle-inverted-filled = tabler-icon.with("\u{f6ae}")
+#let ti-triangle-minus-filled = tabler-icon.with("\u{1043d}")
+#let ti-triangle-plus-filled = tabler-icon.with("\u{1043c}")
 #let ti-triangle-square-circle-filled = tabler-icon.with("\u{fb42}")
 #let ti-trolley-filled = tabler-icon.with("\u{100f4}")
 #let ti-trophy-filled = tabler-icon.with("\u{f6af}")
 #let ti-truck-filled = tabler-icon.with("\u{100f3}")
+#let ti-typeface-filled = tabler-icon.with("\u{1043b}")
 #let ti-ufo-filled = tabler-icon.with("\u{10165}")
 #let ti-umbrella-filled = tabler-icon.with("\u{f6b0}")
 #let ti-user-filled = tabler-icon.with("\u{fd19}")
+#let ti-user-pentagon-filled = tabler-icon.with("\u{1043a}")
+#let ti-user-square-filled = tabler-icon.with("\u{10438}")
+#let ti-user-square-rounded-filled = tabler-icon.with("\u{10439}")
+#let ti-ux-circle-filled = tabler-icon.with("\u{10437}")
+#let ti-vacuum-cleaner-filled = tabler-icon.with("\u{10436}")
+#let ti-vault-filled = tabler-icon.with("\u{10435}")
 #let ti-versions-filled = tabler-icon.with("\u{f6b1}")
 #let ti-video-filled = tabler-icon.with("\u{1009b}")
 #let ti-video-minus-filled = tabler-icon.with("\u{1018e}")
 #let ti-video-plus-filled = tabler-icon.with("\u{1018d}")
+#let ti-viewfinder-filled = tabler-icon.with("\u{10434}")
+#let ti-vignette-filled = tabler-icon.with("\u{10433}")
+#let ti-vocabulary-filled = tabler-icon.with("\u{10432}")
+#let ti-volume-4-filled = tabler-icon.with("\u{10431}")
+#let ti-wall-filled = tabler-icon.with("\u{10430}")
+#let ti-wand-filled = tabler-icon.with("\u{1042f}")
+#let ti-wash-dry-1-filled = tabler-icon.with("\u{1042e}")
+#let ti-wash-dry-2-filled = tabler-icon.with("\u{1042d}")
+#let ti-wash-dry-3-filled = tabler-icon.with("\u{1042c}")
+#let ti-wash-dry-a-filled = tabler-icon.with("\u{1042b}")
+#let ti-wash-dry-dip-filled = tabler-icon.with("\u{1042a}")
+#let ti-wash-dry-f-filled = tabler-icon.with("\u{10429}")
+#let ti-wash-dry-flat-filled = tabler-icon.with("\u{10428}")
+#let ti-wash-dry-hang-filled = tabler-icon.with("\u{10427}")
+#let ti-wash-dry-p-filled = tabler-icon.with("\u{10426}")
+#let ti-wash-dry-shade-filled = tabler-icon.with("\u{10425}")
+#let ti-wash-dry-w-filled = tabler-icon.with("\u{10424}")
+#let ti-wash-machine-filled = tabler-icon.with("\u{10423}")
+#let ti-wash-tumble-dry-filled = tabler-icon.with("\u{10422}")
+#let ti-wheel-filled = tabler-icon.with("\u{10421}")
 #let ti-windmill-filled = tabler-icon.with("\u{f6b2}")
+#let ti-window-filled = tabler-icon.with("\u{10420}")
 #let ti-windsock-filled = tabler-icon.with("\u{1009a}")
 #let ti-woman-filled = tabler-icon.with("\u{fdcc}")
 #let ti-world-filled = tabler-icon.with("\u{101c7}")
+#let ti-world-latitude-filled = tabler-icon.with("\u{1041f}")
 #let ti-writing-filled = tabler-icon.with("\u{1018b}")
 #let ti-writing-sign-filled = tabler-icon.with("\u{1018c}")
 #let ti-x-filled = tabler-icon.with("\u{101c6}")
+#let ti-x-mark-filled = tabler-icon.with("\u{1041e}")
 #let ti-xbox-a-filled = tabler-icon.with("\u{fdcb}")
 #let ti-xbox-b-filled = tabler-icon.with("\u{fdca}")
 #let ti-xbox-x-filled = tabler-icon.with("\u{fdc9}")
@@ -12297,3 +13836,4 @@
 #let ti-zoom-pan-filled = tabler-icon.with("\u{fdc1}")
 #let ti-zoom-question-filled = tabler-icon.with("\u{fdc0}")
 #let ti-zoom-scan-filled = tabler-icon.with("\u{fdbf}")
+#let ti-zsh-filled = tabler-icon.with("\u{1041d}")
